@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-11-28T19:40+07:00",
+ "generated_for": "2026-11-29T01:51+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 408,
- "kept": 99,
- "dropped_noise": 9,
+ "scanned": 372,
+ "kept": 85,
+ "dropped_noise": 8,
  "items": [
   {
    "published": "2026-11-28T16:00+07:00",
@@ -19,38 +19,6 @@
     "global",
     "pasar",
     "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T11:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Tak Cuma Beri Sanksi, BEI Juga Gembok 5 Saham Ini Gegara Free Float",
-   "link": "https://www.cnbcindonesia.com/market/20261127103029-17-788986/tak-cuma-beri-sanksi-bei-juga-gembok-5-saham-ini-gegara-free-float",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T09:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Data Free Float Tak Akurat, BEI Sanksi 5 Emitan Ini",
-   "link": "https://www.cnbcindonesia.com/market/20261127091911-17-788952/data-free-float-tak-akurat-bei-sanksi-5-emitan-ini",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
    ],
    "tickers": [],
    "flags": [],
@@ -75,23 +43,23 @@
    "also_in": []
   },
   {
-   "published": "2026-11-27T10:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-11-27T21:54+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Data Free Float Tidak Sesuai, BEI Suspensi FIRE hingga KPIG",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129077/data-free-float-tidak-sesuai-bei-suspensi-fire-hingga-kpig",
+   "title": "Wall Street Menguat, Didukung Rebound Saham Terkait AI",
+   "link": "https://investasi.kontan.co.id/news/wall-street-menguat-didukung-rebound-saham-terkait-ai",
    "score": 8,
    "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
+    "global",
+    "pasar"
    ],
-   "tickers": [
-    "FIRE",
-    "KPIG"
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
    ],
-   "flags": [],
-   "also_in": []
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   },
   {
    "published": "2026-11-28T17:30+07:00",
@@ -111,6 +79,24 @@
    "also_in": [
     "kontan_keuangan"
    ]
+  },
+  {
+   "published": "2026-11-28T10:42+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Incar Landbank 572 Ha, DMS Propertindo (KOTA) Gelar Rights Issue 100 Miliar Saham",
+   "link": "https://investasi.kontan.co.id/news/incar-landbank-572-ha-dms-propertindo-kota-gelar-rights-issue-100-miliar-saham",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "KOTA"
+   ],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-11-28T08:53+07:00",
@@ -150,6 +136,78 @@
    "also_in": []
   },
   {
+   "published": "2026-11-28T20:07+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "OJK Luncurkan Portal Transparansi, Data Kepemilikan Saham hingga Free Float Terbuka",
+   "link": "https://investasi.kontan.co.id/news/ojk-luncurkan-portal-transparansi-data-kepemilikan-saham-hingga-free-float-terbuka",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-28T12:44+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Krakatau Steel (KRAS) Raup Laba US$ 83,1 Juta hingga Kuartal III-2026",
+   "link": "https://investasi.kontan.co.id/news/krakatau-steel-kras-raup-laba-us-831-juta-hingga-kuartal-iii-2026",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "KRAS"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-11-28T09:50+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
+   "link": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "KRAS"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-11-28T05:14+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Saham Non-HSC Menguat 1,92%, HSC Naik Tipis 0,16% di BEI pada 27 November 2026",
+   "link": "https://investasi.kontan.co.id/news/saham-non-hsc-menguat-192-hsc-naik-tipis-016-di-bei-pada-27-november-2026",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-11-28T00:03+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -176,6 +234,23 @@
     "kurs"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-28T17:26+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Pan Brothers (PBRX) Pangkas Nilai OWK, Jumlah Maksimal Saham Baru Ikut Turun",
+   "link": "https://investasi.kontan.co.id/news/pan-brothers-pbrx-pangkas-nilai-owk-jumlah-maksimal-saham-baru-ikut-turun",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "PBRX"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -357,71 +432,6 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-11-27T13:54+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Saham Dian Swastatika Sentosa (DSSA) Anjlok 6,7%, Ada Pemeriksaan?",
-   "link": "https://www.cnbcindonesia.com/market/20261127135001-17-789051/saham-dian-swastatika-sentosa--dssa--anjlok-67-ada-pemeriksaan",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Ekspor Gas ke Singapura Dibuka Lagi, RI Hadapi Dilema HGBT",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129089/ekspor-gas-ke-singapura-dibuka-lagi-ri-hadapi-dilema-hgbt",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T12:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Harga Minyak Naik Lagi - Harga Batu Bara Tembus USD 150 Per Ton",
-   "link": "https://www.cnbcindonesia.com/market/20261127114708-19-789015/video-harga-minyak-naik-lagi--harga-batu-bara-tembus-usd-150-per-ton",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T11:56+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Rupiah Sentuh Rekor Terlemah Sepanjang Masa Rp18.370 per USD",
-   "link": "https://www.cnbcindonesia.com/market/20261127114714-19-789016/video-rupiah-sentuh-rekor-terlemah-sepanjang-masa-rp18370-per-usd",
-   "score": 5,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
   }
  ],
  "watchlist_hits": []
