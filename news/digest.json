@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-11-29T17:07+07:00",
+ "generated_for": "2026-11-29T22:42+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 217,
- "kept": 56,
- "dropped_noise": 8,
+ "scanned": 225,
+ "kept": 42,
+ "dropped_noise": 10,
  "items": [
   {
    "published": "2026-11-28T16:00+07:00",
@@ -62,23 +62,19 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T08:53+07:00",
+   "published": "2026-11-29T17:22+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "OJK Proyeksi Bakal Ada 3-5 Bank Umum Syariah Baru 2027, Hasil Spin Off dan Merger",
-   "link": "https://keuangan.kontan.co.id/news/ojk-proyeksi-bakal-ada-3-5-bank-umum-syariah-baru-2027-hasil-spin-off-dan-merger",
-   "score": 7,
+   "title": "Saham Big Banks Kompak Menguat, Masih Menarik Dibeli saat Rupiah Melemah?",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-kompak-menguat-masih-menarik-dibeli-saat-rupiah-melemah",
+   "score": 6,
    "categories": [
-    "kebijakan",
-    "korporasi"
+    "pasar",
+    "kurs"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-11-28T20:07+07:00",
@@ -117,38 +113,34 @@
    ]
   },
   {
-   "published": "2026-11-28T09:50+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-11-29T18:28+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
-   "link": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
-   "score": 6,
+   "title": "Pelemahan Rupiah Belum Tekan Likuiditas Valas Perbankan",
+   "link": "https://keuangan.kontan.co.id/news/pelemahan-rupiah-belum-tekan-likuiditas-valas-perbankan",
+   "score": 5,
    "categories": [
-    "korporasi",
+    "kurs",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T18:08+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Transfer Lewat BI-FAST Bakal Melonjak pada 2027, Ini Proyeksi Bank Indonesia",
+   "link": "https://keuangan.kontan.co.id/news/transfer-lewat-bi-fast-bakal-melonjak-pada-2027-ini-proyeksi-bank-indonesia",
+   "score": 5,
+   "categories": [
+    "kebijakan",
     "emiten"
    ],
    "tickers": [
-    "KRAS"
+    "FAST"
    ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-28T05:14+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Saham Non-HSC Menguat 1,92%, HSC Naik Tipis 0,16% di BEI pada 27 November 2026",
-   "link": "https://investasi.kontan.co.id/news/saham-non-hsc-menguat-192-hsc-naik-tipis-016-di-bei-pada-27-november-2026",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -200,56 +192,21 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T08:15+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-11-29T17:42+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "KPK Geruduk Kantor Pusat Djarum, Saham BCA Bakal Diambil Alih?",
-   "link": "https://www.cnbcindonesia.com/market/20261127222118-17-789251/kpk-geruduk-kantor-pusat-djarum-saham-bca-bakal-diambil-alih",
-   "score": 5,
+   "title": "BRI Dampingi 25.000 UMKM di Bandung, Ada yang Sukses Tembus Pasar Ekspor",
+   "link": "https://keuangan.kontan.co.id/news/bri-dampingi-25000-umkm-di-bandung-ada-yang-sukses-tembus-pasar-ekspor",
+   "score": 4,
    "categories": [
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BBCA"
+    "BBRI"
    ],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-11-28T08:01+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sebut 60 Orang Diperiksa Polisi dalam Kasus DSSA",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129154/ojk-sebut-60-orang-diperiksa-polisi-dalam-kasus-dssa",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-28T07:45+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Prabowo: Sudah Kaya Masih Goreng-Goreng Saham, Rakyat Jadi Korban!",
-   "link": "https://www.cnbcindonesia.com/news/20261128061150-4-789262/prabowo-sudah-kaya-masih-goreng-goreng-saham-rakyat-jadi-korban",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
   },
   {
    "published": "2026-11-29T14:00+07:00",
@@ -345,19 +302,72 @@
    ]
   },
   {
-   "published": "2026-11-28T09:00+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-11-29T21:45+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Harga Emas Antam Logam Mulia Hari Ini (27/11): Tak Bergerak di Rp 2.514.000 Per Gram",
-   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-logam-mulia-hari-ini-2711-tak-bergerak-di-rp-2514000-per-gram",
-   "score": 4,
+   "title": "OPEC+ Sepakat  Pertahankan Kuota Produksi Minyak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129201/opec-sepakat-pertahankan-kuota-produksi-minyak",
+   "score": 3,
    "categories": [
-    "komoditas",
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "ANTM"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T19:33+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Rupiah Melemah, Rasio Klaim Asuransi Umum Terancam Naik",
+   "link": "https://keuangan.kontan.co.id/news/rupiah-melemah-rasio-klaim-asuransi-umum-terancam-naik",
+   "score": 3,
+   "categories": [
+    "kurs"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T18:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Binance Ekspansi ke Layanan Trading Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129198/binance-ekspansi-ke-layanan-trading-saham",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T17:43+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Kenaikan Imbal Hasil SBN Bisa Tekan Intermediasi Perbankan",
+   "link": "https://keuangan.kontan.co.id/news/kenaikan-imbal-hasil-sbn-bisa-tekan-intermediasi-perbankan",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T17:25+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Hadapi Tekanan Rupiah, Asuransi Asei Siapkan Sejumlah Strategi Bisnis",
+   "link": "https://keuangan.kontan.co.id/news/hadapi-tekanan-rupiah-asuransi-asei-siapkan-sejumlah-strategi-bisnis",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -395,34 +405,6 @@
    "tier": 3,
    "title": "Pekan Depan Rupiah Berpotensi Melemah ke Rp18.550, Ini Pemicunya",
    "link": "https://www.bloombergtechnoz.com/detail-news/129192/pekan-depan-rupiah-berpotensi-melemah-ke-rp18-550-ini-pemicunya",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-29T15:49+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Berkat Ini, 11 Perusahaan Pertamina Group Raih Gold Rating ASRRAT 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261129154105-4-789487/berkat-ini-11-perusahaan-pertamina-group-raih-gold-rating-asrrat-2026",
-   "score": 3,
-   "categories": [
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-29T15:04+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "WOM Finance Diversifikasi Pendanaan, Andalkan Pinjaman Bank dan Penerbitan Obligasi",
-   "link": "https://keuangan.kontan.co.id/news/wom-finance-diversifikasi-pendanaan-andalkan-pinjaman-bank-dan-penerbitan-obligasi",
    "score": 3,
    "categories": [
     "kurs"
