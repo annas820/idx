@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-11-29T08:46+07:00",
+ "generated_for": "2026-11-29T17:07+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 199,
- "kept": 57,
- "dropped_noise": 4,
+ "scanned": 217,
+ "kept": 56,
+ "dropped_noise": 8,
  "items": [
   {
    "published": "2026-11-28T16:00+07:00",
@@ -23,43 +23,6 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-11-27T22:54+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "3 Orang Ditahan di Kasus Goreng Saham DSSA, Ini Kata OJK",
-   "link": "https://www.cnbcindonesia.com/market/20261127225210-17-789255/3-orang-ditahan-di-kasus-goreng-saham-dssa-ini-kata-ojk",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T21:54+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Wall Street Menguat, Didukung Rebound Saham Terkait AI",
-   "link": "https://investasi.kontan.co.id/news/wall-street-menguat-didukung-rebound-saham-terkait-ai",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
   },
   {
    "published": "2026-11-28T17:30+07:00",
@@ -190,21 +153,6 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T00:03+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Demi Selamatkan Status Bursa RI, OJK Sudah 20 Kali Temui MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261128000155-17-789260/demi-selamatkan-status-bursa-ri-ojk-sudah-20-kali-temui-msci",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-11-29T07:36+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -304,51 +252,96 @@
    ]
   },
   {
-   "published": "2026-11-27T21:46+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu Suahasil Buka Suara soal Subsidi BBM Jadi Beban APBN",
-   "link": "https://www.cnbcindonesia.com/news/20261127213603-4-789248/menkeu-suahasil-buka-suara-soal-subsidi-bbm-jadi-beban-apbn",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T21:00+07:00",
+   "published": "2026-11-29T14:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Pasokan Bahan Bakar Global Pulih, Laba Kilang Minyak Anjlok",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129145/pasokan-bahan-bakar-global-pulih-laba-kilang-minyak-anjlok",
-   "score": 5,
+   "title": "KRAS Masih Catat Rugi Operasi, Bergantung Utang Danantara",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129188/kras-masih-catat-rugi-operasi-bergantung-utang-danantara",
+   "score": 4,
    "categories": [
-    "global",
-    "korporasi"
+    "korporasi",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "KRAS"
+   ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-27T20:46+07:00",
+   "published": "2026-11-29T11:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Unilever (UNVR) Jual Bisnis Makanan Rp20,5 Triliun ke McCormick",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129183/unilever-unvr-jual-bisnis-makanan-rp20-5-triliun-ke-mccormick",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "UNVR"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_industri"
+   ]
+  },
+  {
+   "published": "2026-11-29T09:59+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Prabowo: Sudah Kaya Masih Main Goreng Saham, Rakyat Kecil Jadi Korban",
-   "link": "https://www.cnbcindonesia.com/market/20261127204333-17-789238/prabowo-sudah-kaya-masih-main-goreng-saham-rakyat-kecil-jadi-korban",
-   "score": 5,
+   "title": "Laba Bersih SMF Melesat 31,71% Jadi Rp 569 M di Kuartal III-2026",
+   "link": "https://www.cnbcindonesia.com/market/20261128224951-17-789390/laba-bersih-smf-melesat-3171-jadi-rp-569-m-di-kuartal-iii-2026",
+   "score": 4,
    "categories": [
-    "pasar"
+    "korporasi"
    ],
    "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
-    "cnbc_indonesia_news"
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-11-28T22:41+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Laba Bersih SMF Tumbuh 31,71% Jadi Rp 569 Miliar hingga Kuartal III-2026",
+   "link": "https://keuangan.kontan.co.id/news/laba-bersih-smf-tumbuh-3171-jadi-rp-569-miliar-hingga-kuartal-iii-2026",
+   "score": 4,
+   "categories": [
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-11-28T13:17+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Unilever (UNVR) Jual Bisnis Makanan ke McCormick, Nilai Transaksi Rp 20,5 Triliun",
+   "link": "https://industri.kontan.co.id/news/unilever-unvr-jual-bisnis-makanan-ke-mccormick-nilai-transaksi-rp-205-triliun",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "UNVR"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
    ]
   },
   {
@@ -369,11 +362,11 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T21:15+07:00",
+   "published": "2026-11-29T16:30+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Perang Drone Menggila! 1.246 Drone Ukraina Ditembak Jatuh Rusia",
-   "link": "https://www.cnbcindonesia.com/news/20261128193904-4-789371/perang-drone-menggila-1246-drone-ukraina-ditembak-jatuh-rusia",
+   "title": "Respons Elon Musk Saat Tahu Starlink Dipakai Iran Serang Amerika",
+   "link": "https://www.cnbcindonesia.com/news/20261129124002-4-789466/respons-elon-musk-saat-tahu-starlink-dipakai-iran-serang-amerika",
    "score": 3,
    "categories": [
     "global"
@@ -383,42 +376,56 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T20:00+07:00",
+   "published": "2026-11-29T16:12+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Rupiah Tertekan, Ini Risiko yang Mengintai Bisnis Asuransi Asei",
+   "link": "https://keuangan.kontan.co.id/news/rupiah-tertekan-ini-risiko-yang-mengintai-bisnis-asuransi-asei",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T16:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Peta Ekonomi Global: Konsumsi AS Tertahan, Suku Bunga Global Naik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129176/peta-ekonomi-global-konsumsi-as-tertahan-suku-bunga-global-naik",
+   "title": "Pekan Depan Rupiah Berpotensi Melemah ke Rp18.550, Ini Pemicunya",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129192/pekan-depan-rupiah-berpotensi-melemah-ke-rp18-550-ini-pemicunya",
    "score": 3,
    "categories": [
-    "kebijakan"
+    "kurs"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-28T19:00+07:00",
+   "published": "2026-11-29T15:49+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Video: BKPM Jawab Persoalan Tumpang Tindih Regulasi dan Izin Investasi",
-   "link": "https://www.cnbcindonesia.com/news/20261127111502-8-788994/video-bkpm-jawab-persoalan-tumpang-tindih-regulasi-izin-investasi",
+   "title": "Berkat Ini, 11 Perusahaan Pertamina Group Raih Gold Rating ASRRAT 2026",
+   "link": "https://www.cnbcindonesia.com/news/20261129154105-4-789487/berkat-ini-11-perusahaan-pertamina-group-raih-gold-rating-asrrat-2026",
    "score": 3,
    "categories": [
-    "kebijakan"
+    "kredit"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-28T17:51+07:00",
-   "source": "kontan_industri",
+   "published": "2026-11-29T15:04+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Integrasi Tarif Tol Disiapkan, Pemerintah Bidik Pemerataan Beban Lalu Lintas",
-   "link": "https://industri.kontan.co.id/news/integrasi-tarif-tol-disiapkan-pemerintah-bidik-pemerataan-beban-lalu-lintas",
+   "title": "WOM Finance Diversifikasi Pendanaan, Andalkan Pinjaman Bank dan Penerbitan Obligasi",
+   "link": "https://keuangan.kontan.co.id/news/wom-finance-diversifikasi-pendanaan-andalkan-pinjaman-bank-dan-penerbitan-obligasi",
    "score": 3,
    "categories": [
-    "global"
+    "kurs"
    ],
    "tickers": [],
    "flags": [],
