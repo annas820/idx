@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-11-29T01:51+07:00",
+ "generated_for": "2026-11-29T08:46+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 372,
- "kept": 85,
- "dropped_noise": 8,
+ "scanned": 199,
+ "kept": 57,
+ "dropped_noise": 4,
  "items": [
   {
    "published": "2026-11-28T16:00+07:00",
@@ -118,24 +118,6 @@
    ]
   },
   {
-   "published": "2026-11-27T18:38+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Allo Bank (BBHI) Telah Buyback Saham Rp 293 Miliar, Segini Dana yang Tersisa",
-   "link": "https://keuangan.kontan.co.id/news/allo-bank-bbhi-telah-buyback-saham-rp-293-miliar-segini-dana-yang-tersisa",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBHI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-11-28T20:07+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -223,15 +205,30 @@
    "also_in": []
   },
   {
-   "published": "2026-11-27T17:45+07:00",
+   "published": "2026-11-29T07:36+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Saham Big Caps & Apresiasi Rupiah Jadi Pendorong Penguatan IHSG",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129128/saham-big-caps-apresiasi-rupiah-jadi-pendorong-penguatan-ihsg",
-   "score": 6,
+   "title": "Lapangan Kerja AS Tetap Solid, Fokus The Fed Beralih ke Inflasi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129177/lapangan-kerja-as-tetap-solid-fokus-the-fed-beralih-ke-inflasi",
+   "score": 5,
+   "categories": [
+    "global",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-29T06:53+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Aturan Free Float Menghimpit Bank, Delisting Jadi Opsi Sejumlah Emiten",
+   "link": "https://keuangan.kontan.co.id/news/aturan-free-float-menghimpit-bank-delisting-jadi-opsi-sejumlah-emiten",
+   "score": 5,
    "categories": [
     "pasar",
-    "kurs"
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -355,79 +352,73 @@
    ]
   },
   {
-   "published": "2026-11-27T18:55+07:00",
+   "published": "2026-11-28T09:00+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Emas Antam Logam Mulia Hari Ini (27/11): Tak Bergerak di Rp 2.514.000 Per Gram",
+   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-logam-mulia-hari-ini-2711-tak-bergerak-di-rp-2514000-per-gram",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-28T21:15+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "RI Kena Tarif Trump 18%, Kenapa Mendag Pede Ekspor ke AS Terus Naik?",
-   "link": "https://www.cnbcindonesia.com/news/20261127180031-4-789182/ri-kena-tarif-trump-18-kenapa-mendag-pede-ekspor-ke-as-terus-naik",
-   "score": 5,
+   "title": "Perang Drone Menggila! 1.246 Drone Ukraina Ditembak Jatuh Rusia",
+   "link": "https://www.cnbcindonesia.com/news/20261128193904-4-789371/perang-drone-menggila-1246-drone-ukraina-ditembak-jatuh-rusia",
+   "score": 3,
    "categories": [
-    "global",
-    "komoditas"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-27T18:52+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-11-28T20:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "KBank Indonesia (BMAS) Terima Pinjaman US$5 Juta dari Pemegang Saham Utama",
-   "link": "https://keuangan.kontan.co.id/news/kbank-indonesia-bmas-terima-pinjaman-us5-juta-dari-pemegang-saham-utama",
-   "score": 5,
+   "title": "Peta Ekonomi Global: Konsumsi AS Tertahan, Suku Bunga Global Naik",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129176/peta-ekonomi-global-konsumsi-as-tertahan-suku-bunga-global-naik",
+   "score": 3,
    "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BMAS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T16:22+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bareskrim Tetapkan 3 Pelaku Penggorengan Saham DSSA, Kerugian Rp16 T",
-   "link": "https://www.cnbcindonesia.com/market/20261127161057-17-789136/bareskrim-tetapkan-3-pelaku-penggorengan-saham-dssa-kerugian-rp16-t",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-27T16:20+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Trump Ancam Naikkan Tarif Impor China 40%, Ini Alasannya",
-   "link": "https://www.cnbcindonesia.com/news/20261127144329-8-789090/video-trump-ancam-naikkan-tarif-impor-china-40-ini-alasannya",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
+    "kebijakan"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-27T14:10+07:00",
+   "published": "2026-11-28T19:00+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Video: Tekan Candu Impor Minyak -BBM, Transisi Energi RI Kian Mendesak",
-   "link": "https://www.cnbcindonesia.com/news/20261127102732-8-788969/video-tekan-candu-impor-minyak-bbm-transisi-energi-ri-kian-mendesak",
-   "score": 5,
+   "title": "Video: BKPM Jawab Persoalan Tumpang Tindih Regulasi dan Izin Investasi",
+   "link": "https://www.cnbcindonesia.com/news/20261127111502-8-788994/video-bkpm-jawab-persoalan-tumpang-tindih-regulasi-izin-investasi",
+   "score": 3,
    "categories": [
-    "global",
-    "komoditas"
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-28T17:51+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Integrasi Tarif Tol Disiapkan, Pemerintah Bidik Pemerataan Beban Lalu Lintas",
+   "link": "https://industri.kontan.co.id/news/integrasi-tarif-tol-disiapkan-pemerintah-bidik-pemerataan-beban-lalu-lintas",
+   "score": 3,
+   "categories": [
+    "global"
    ],
    "tickers": [],
    "flags": [],
