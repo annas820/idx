@@ -1,0 +1,639 @@
+{
+  "schema": "idx.market.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-11-30T23:29:44Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "42 of 955 tickers returned no quote and were skipped"
+  ],
+  "data": {
+    "as_of": "2026-11-30T16:15:00+07:00",
+    "market_state": "PREPRE",
+    "index": {
+      "symbol": "^JKSE",
+      "name": "IDX COMPOSITE",
+      "price": 5394.297,
+      "change": 55.839844,
+      "change_pct": 1.0459921,
+      "volume": null,
+      "value": null,
+      "market_cap": null
+    },
+    "universe": 955,
+    "quoted": 911,
+    "advancing": 383,
+    "declining": 263,
+    "unchanged": 265,
+    "turnover": 16390530889976.0,
+    "liquid_min_market_cap": 1000000000000.0,
+    "gainers": [
+      {
+        "symbol": "KRAS",
+        "name": "PT Krakatau Steel (Persero) Tbk",
+        "price": 197.0,
+        "change": 40.0,
+        "change_pct": 25.477707,
+        "volume": 83659600,
+        "value": 16480941200.0,
+        "market_cap": 3811240312832.0
+      },
+      {
+        "symbol": "TFCO",
+        "name": "PT Tifico Fiber Indonesia Tbk",
+        "price": 1360.0,
+        "change": 270.0,
+        "change_pct": 24.770643,
+        "volume": 128600,
+        "value": 174896000.0,
+        "market_cap": 6559383945216.0
+      },
+      {
+        "symbol": "ENRG",
+        "name": "PT Energi Mega Persada Tbk",
+        "price": 715.0,
+        "change": 130.0,
+        "change_pct": 22.222223,
+        "volume": 490593300,
+        "value": 350774209500.0,
+        "market_cap": 28490472620032.0
+      },
+      {
+        "symbol": "BREN",
+        "name": "PT Barito Renewables Energy Tbk",
+        "price": 2570.0,
+        "change": 400.0,
+        "change_pct": 18.43318,
+        "volume": 53137300,
+        "value": 136562861000.0,
+        "market_cap": 343813373558784.0
+      },
+      {
+        "symbol": "DNET",
+        "name": "PT Indoritel Makmur Internasional Tbk.",
+        "price": 11150.0,
+        "change": 1200.0,
+        "change_pct": 12.060302,
+        "volume": 109700,
+        "value": 1223155000.0,
+        "market_cap": 158151601029120.0
+      },
+      {
+        "symbol": "CENT",
+        "name": "PT Centratama Telekomunikasi Indonesia Tbk",
+        "price": 81.0,
+        "change": 8.0,
+        "change_pct": 10.958904,
+        "volume": 22565800,
+        "value": 1827829800.0,
+        "market_cap": 2525860724736.0
+      },
+      {
+        "symbol": "PTRO",
+        "name": "PT Petrosea Tbk",
+        "price": 2570.0,
+        "change": 250.0,
+        "change_pct": 10.775862,
+        "volume": 88538800,
+        "value": 227544716000.0,
+        "market_cap": 25921148944384.0
+      },
+      {
+        "symbol": "PNGO",
+        "name": "PT AEP Pinago Plantations Tbk",
+        "price": 3470.0,
+        "change": 330.0,
+        "change_pct": 10.509554,
+        "volume": 29200,
+        "value": 101324000.0,
+        "market_cap": 2710937534464.0
+      },
+      {
+        "symbol": "VISI",
+        "name": "PT Satu Visi Putra Tbk",
+        "price": 590.0,
+        "change": 55.0,
+        "change_pct": 10.280374,
+        "volume": 123000,
+        "value": 72570000.0,
+        "market_cap": 1885477273600.0
+      },
+      {
+        "symbol": "MDKA",
+        "name": "PT Merdeka Copper Gold Tbk",
+        "price": 2050.0,
+        "change": 190.0,
+        "change_pct": 10.215054,
+        "volume": 113392100,
+        "value": 232453805000.0,
+        "market_cap": 50063590031360.0
+      },
+      {
+        "symbol": "INPS",
+        "name": "PT Indah Prakasa Sentosa Tbk",
+        "price": 1705.0,
+        "change": 155.0,
+        "change_pct": 10.0,
+        "volume": 192400,
+        "value": 328042000.0,
+        "market_cap": 1108249935872.0
+      },
+      {
+        "symbol": "WIFI",
+        "name": "PT Solusi Sinergi Digital Tbk",
+        "price": 890.0,
+        "change": 80.0,
+        "change_pct": 9.876543,
+        "volume": 153096400,
+        "value": 136255796000.0,
+        "market_cap": 4724608729088.0
+      },
+      {
+        "symbol": "PWON",
+        "name": "PT Pakuwon Jati Tbk",
+        "price": 338.0,
+        "change": 26.0,
+        "change_pct": 8.333334,
+        "volume": 128629700,
+        "value": 43476838600.0,
+        "market_cap": 16277944926208.0
+      },
+      {
+        "symbol": "MSJA",
+        "name": "PT Multi Spunindo Jaya Tbk",
+        "price": 348.0,
+        "change": 26.0,
+        "change_pct": 8.074533,
+        "volume": 18155800,
+        "value": 6318218400.0,
+        "market_cap": 1994814128128.0
+      },
+      {
+        "symbol": "KETR",
+        "name": "PT Ketrosden Triasmitra",
+        "price": 490.0,
+        "change": 32.0,
+        "change_pct": 6.9869,
+        "volume": 23485700,
+        "value": 11507993000.0,
+        "market_cap": 1392218734592.0
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "MMIX",
+        "name": "PT Multi Medika Internasional Tbk",
+        "price": 266.0,
+        "change": -20.0,
+        "change_pct": -6.9930067,
+        "volume": 21138600,
+        "value": 5622867600.0,
+        "market_cap": 1276913123328.0
+      },
+      {
+        "symbol": "SMIL",
+        "name": "PT Sarana Mitra Luas Tbk",
+        "price": 376.0,
+        "change": -28.0,
+        "change_pct": -6.930693,
+        "volume": 177720400,
+        "value": 66822870400.0,
+        "market_cap": 3274835492864.0
+      },
+      {
+        "symbol": "MKPI",
+        "name": "PT Metropolitan Kentjana Tbk",
+        "price": 17875.0,
+        "change": -1325.0,
+        "change_pct": -6.9010415,
+        "volume": 29900,
+        "value": 534462500.0,
+        "market_cap": 16948967505920.0
+      },
+      {
+        "symbol": "OMRE",
+        "name": "PT Indonesia Prima Property Tbk",
+        "price": 950.0,
+        "change": -70.0,
+        "change_pct": -6.8627453,
+        "volume": 21800,
+        "value": 20710000.0,
+        "market_cap": 2327700570112.0
+      },
+      {
+        "symbol": "SMMT",
+        "name": "PT Golden Eagle Energy Tbk",
+        "price": 2250.0,
+        "change": -150.0,
+        "change_pct": -6.25,
+        "volume": 428500,
+        "value": 964125000.0,
+        "market_cap": 7706249789440.0
+      },
+      {
+        "symbol": "DCII",
+        "name": "PT DCI Indonesia Tbk",
+        "price": 135000.0,
+        "change": -8900.0,
+        "change_pct": -6.1848507,
+        "volume": 3000,
+        "value": 405000000.0,
+        "market_cap": 321805692698624.0
+      },
+      {
+        "symbol": "NETV",
+        "name": "PT MDTV Media Technologies Tbk",
+        "price": 33.0,
+        "change": -2.0,
+        "change_pct": -5.714286,
+        "volume": 71166400,
+        "value": 2348491200.0,
+        "market_cap": 1364897169408.0
+      },
+      {
+        "symbol": "CBRE",
+        "name": "PT Cakra Buana Resources Energi Tbk",
+        "price": 342.0,
+        "change": -18.0,
+        "change_pct": -5.0,
+        "volume": 5519300,
+        "value": 1887600600.0,
+        "market_cap": 1552019095552.0
+      },
+      {
+        "symbol": "BCIC",
+        "name": "PT Bank JTrust Indonesia Tbk",
+        "price": 110.0,
+        "change": -5.0,
+        "change_pct": -4.347826,
+        "volume": 134900,
+        "value": 14839000.0,
+        "market_cap": 1992091369472.0
+      },
+      {
+        "symbol": "IMPC",
+        "name": "PT Impack Pratama Industri Tbk",
+        "price": 685.0,
+        "change": -30.0,
+        "change_pct": -4.195804,
+        "volume": 13314600,
+        "value": 9120501000.0,
+        "market_cap": 37459417104384.0
+      },
+      {
+        "symbol": "SSMS",
+        "name": "PT Sawit Sumbermas Sarana Tbk.",
+        "price": 930.0,
+        "change": -40.0,
+        "change_pct": -4.123711,
+        "volume": 5405400,
+        "value": 5027022000.0,
+        "market_cap": 8858250510336.0
+      },
+      {
+        "symbol": "SMGR",
+        "name": "PT Semen Indonesia (Persero) Tbk",
+        "price": 1535.0,
+        "change": -65.0,
+        "change_pct": -4.0625,
+        "volume": 21379400,
+        "value": 32817379000.0,
+        "market_cap": 10339060023296.0
+      },
+      {
+        "symbol": "DSNG",
+        "name": "PT Dharma Satya Nusantara Tbk",
+        "price": 1300.0,
+        "change": -55.0,
+        "change_pct": -4.0590405,
+        "volume": 4725400,
+        "value": 6143020000.0,
+        "market_cap": 13779795443712.0
+      },
+      {
+        "symbol": "TRGU",
+        "name": "PT Cerestar Indonesia Tbk",
+        "price": 147.0,
+        "change": -6.0,
+        "change_pct": -3.9215689,
+        "volume": 292500,
+        "value": 42997500.0,
+        "market_cap": 1167975645184.0
+      },
+      {
+        "symbol": "SKRN",
+        "name": "PT Superkrane Mitra Utama Tbk",
+        "price": 296.0,
+        "change": -12.0,
+        "change_pct": -3.8961039,
+        "volume": 149400,
+        "value": 44222400.0,
+        "market_cap": 2106927874048.0
+      }
+    ],
+    "most_active": [
+      {
+        "symbol": "BBCA",
+        "name": "PT Bank Central Asia Tbk",
+        "price": 5950.0,
+        "change": -15.0,
+        "change_pct": -0.2514669,
+        "volume": 398424800,
+        "value": 2370627560000.0,
+        "market_cap": 730908407627776.0
+      },
+      {
+        "symbol": "BRPT",
+        "name": "PT Barito Pacific Tbk",
+        "price": 770.0,
+        "change": -20.0,
+        "change_pct": -2.5316455,
+        "volume": 1945180400,
+        "value": 1497788908000.0,
+        "market_cap": 72156113272832.0
+      },
+      {
+        "symbol": "BMRI",
+        "name": "PT Bank Mandiri (Persero) Tbk",
+        "price": 4130.0,
+        "change": 110.0,
+        "change_pct": 2.7363186,
+        "volume": 299074600,
+        "value": 1235178098000.0,
+        "market_cap": 385466671038464.0
+      },
+      {
+        "symbol": "BBRI",
+        "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+        "price": 3070.0,
+        "change": -30.0,
+        "change_pct": -0.96774197,
+        "volume": 352740800,
+        "value": 1082914256000.0,
+        "market_cap": 462569588391936.0
+      },
+      {
+        "symbol": "TLKM",
+        "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+        "price": 2080.0,
+        "change": 40.0,
+        "change_pct": 1.9607844,
+        "volume": 321447700,
+        "value": 668611216000.0,
+        "market_cap": 204813098811392.0
+      },
+      {
+        "symbol": "BRMS",
+        "name": "PT Bumi Resources Minerals Tbk",
+        "price": 320.0,
+        "change": -4.0,
+        "change_pct": -1.2345679,
+        "volume": 1561788104,
+        "value": 499772193280.0,
+        "market_cap": 45370893664256.0
+      },
+      {
+        "symbol": "ASII",
+        "name": "PT Astra International Tbk",
+        "price": 5750.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "volume": 74374700,
+        "value": 427654525000.0,
+        "market_cap": 228203692032000.0
+      },
+      {
+        "symbol": "BUMI",
+        "name": "PT Bumi Resources Tbk",
+        "price": 149.0,
+        "change": 8.0,
+        "change_pct": 5.6737585,
+        "volume": 2865980104,
+        "value": 427031035496.0,
+        "market_cap": 55328972472320.0
+      },
+      {
+        "symbol": "BBNI",
+        "name": "PT Bank Negara Indonesia (Persero) Tbk",
+        "price": 3670.0,
+        "change": 60.0,
+        "change_pct": 1.6620498,
+        "volume": 112398100,
+        "value": 412501027000.0,
+        "market_cap": 136829017784320.0
+      },
+      {
+        "symbol": "ENRG",
+        "name": "PT Energi Mega Persada Tbk",
+        "price": 715.0,
+        "change": 130.0,
+        "change_pct": 22.222223,
+        "volume": 490593300,
+        "value": 350774209500.0,
+        "market_cap": 28490472620032.0
+      },
+      {
+        "symbol": "DEWA",
+        "name": "PT Darma Henwa Tbk",
+        "price": 266.0,
+        "change": 4.0,
+        "change_pct": 1.5267175,
+        "volume": 1181914500,
+        "value": 314389257000.0,
+        "market_cap": 10386938003456.0
+      },
+      {
+        "symbol": "MDKA",
+        "name": "PT Merdeka Copper Gold Tbk",
+        "price": 2050.0,
+        "change": 190.0,
+        "change_pct": 10.215054,
+        "volume": 113392100,
+        "value": 232453805000.0,
+        "market_cap": 50063590031360.0
+      },
+      {
+        "symbol": "PTRO",
+        "name": "PT Petrosea Tbk",
+        "price": 2570.0,
+        "change": 250.0,
+        "change_pct": 10.775862,
+        "volume": 88538800,
+        "value": 227544716000.0,
+        "market_cap": 25921148944384.0
+      },
+      {
+        "symbol": "TPIA",
+        "name": "PT Chandra Asri Pacific Tbk",
+        "price": 1360.0,
+        "change": 55.0,
+        "change_pct": 4.2145596,
+        "volume": 165503600,
+        "value": 225084896000.0,
+        "market_cap": 117591716659200.0
+      },
+      {
+        "symbol": "AMMN",
+        "name": "PT Amman Mineral Internasional Tbk",
+        "price": 3550.0,
+        "change": 180.0,
+        "change_pct": 5.341246,
+        "volume": 60711700,
+        "value": 215526535000.0,
+        "market_cap": 257064077099008.0
+      }
+    ],
+    "heavyweights": [
+      {
+        "symbol": "BBCA",
+        "name": "PT Bank Central Asia Tbk",
+        "price": 5950.0,
+        "change": -15.0,
+        "change_pct": -0.2514669,
+        "volume": 398424800,
+        "value": 2370627560000.0,
+        "market_cap": 730908407627776.0
+      },
+      {
+        "symbol": "BBRI",
+        "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+        "price": 3070.0,
+        "change": -30.0,
+        "change_pct": -0.96774197,
+        "volume": 352740800,
+        "value": 1082914256000.0,
+        "market_cap": 462569588391936.0
+      },
+      {
+        "symbol": "BMRI",
+        "name": "PT Bank Mandiri (Persero) Tbk",
+        "price": 4130.0,
+        "change": 110.0,
+        "change_pct": 2.7363186,
+        "volume": 299074600,
+        "value": 1235178098000.0,
+        "market_cap": 385466671038464.0
+      },
+      {
+        "symbol": "BREN",
+        "name": "PT Barito Renewables Energy Tbk",
+        "price": 2570.0,
+        "change": 400.0,
+        "change_pct": 18.43318,
+        "volume": 53137300,
+        "value": 136562861000.0,
+        "market_cap": 343813373558784.0
+      },
+      {
+        "symbol": "BYAN",
+        "name": "PT Bayan Resources Tbk.",
+        "price": 9675.0,
+        "change": 25.0,
+        "change_pct": 0.25906736,
+        "volume": 1029800,
+        "value": 9963315000.0,
+        "market_cap": 322500001005568.0
+      },
+      {
+        "symbol": "DCII",
+        "name": "PT DCI Indonesia Tbk",
+        "price": 135000.0,
+        "change": -8900.0,
+        "change_pct": -6.1848507,
+        "volume": 3000,
+        "value": 405000000.0,
+        "market_cap": 321805692698624.0
+      },
+      {
+        "symbol": "AMMN",
+        "name": "PT Amman Mineral Internasional Tbk",
+        "price": 3550.0,
+        "change": 180.0,
+        "change_pct": 5.341246,
+        "volume": 60711700,
+        "value": 215526535000.0,
+        "market_cap": 257064077099008.0
+      },
+      {
+        "symbol": "ASII",
+        "name": "PT Astra International Tbk",
+        "price": 5750.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "volume": 74374700,
+        "value": 427654525000.0,
+        "market_cap": 228203692032000.0
+      },
+      {
+        "symbol": "TLKM",
+        "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+        "price": 2080.0,
+        "change": 40.0,
+        "change_pct": 1.9607844,
+        "volume": 321447700,
+        "value": 668611216000.0,
+        "market_cap": 204813098811392.0
+      },
+      {
+        "symbol": "DNET",
+        "name": "PT Indoritel Makmur Internasional Tbk.",
+        "price": 11150.0,
+        "change": 1200.0,
+        "change_pct": 12.060302,
+        "volume": 109700,
+        "value": 1223155000.0,
+        "market_cap": 158151601029120.0
+      },
+      {
+        "symbol": "BBNI",
+        "name": "PT Bank Negara Indonesia (Persero) Tbk",
+        "price": 3670.0,
+        "change": 60.0,
+        "change_pct": 1.6620498,
+        "volume": 112398100,
+        "value": 412501027000.0,
+        "market_cap": 136829017784320.0
+      },
+      {
+        "symbol": "SMMA",
+        "name": "PT Sinar Mas Multiartha Tbk",
+        "price": 21150.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "volume": 1400,
+        "value": 29610000.0,
+        "market_cap": 134676106706944.0
+      },
+      {
+        "symbol": "SRAJ",
+        "name": "PT Sejahteraraya Anugrahjaya Tbk",
+        "price": 10500.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "volume": 1400,
+        "value": 14700000.0,
+        "market_cap": 128509078929408.0
+      },
+      {
+        "symbol": "TPIA",
+        "name": "PT Chandra Asri Pacific Tbk",
+        "price": 1360.0,
+        "change": 55.0,
+        "change_pct": 4.2145596,
+        "volume": 165503600,
+        "value": 225084896000.0,
+        "market_cap": 117591716659200.0
+      },
+      {
+        "symbol": "MPRO",
+        "name": "PT Maha Properti Indonesia Tbk",
+        "price": 11425.0,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "volume": 300,
+        "value": 3427500.0,
+        "market_cap": 113593068552192.0
+      }
+    ]
+  }
+}

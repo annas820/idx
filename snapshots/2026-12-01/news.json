@@ -1,0 +1,287 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-11-30T23:29:46Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Efektif Hari Ini! 9 Saham Didepak MSCI, Waspadai Tekanan Jual",
+        "url": "https://www.cnbcindonesia.com/market/20261201054747-17-789882/efektif-hari-ini-9-saham-didepak-msci-waspadai-tekanan-jual",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-01T06:20:48+07:00",
+        "summary": "MSCI merilis rebalancing indeks global. Investor diimbau waspada terhadap volatilitas saham terkait.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "jual",
+          "tekanan jual"
+        ]
+      },
+      {
+        "title": "Terjepit Setoran Dividen dan Kredit Program, Ruang Modal Bank Himbara Kian Terbatas",
+        "url": "https://keuangan.kontan.co.id/news/terjepit-setoran-dividen-dan-kredit-program-ruang-modal-bank-himbara-kian-terbatas",
+        "source": "kontan/keuangan",
+        "published": "2026-12-01T06:00:03+07:00",
+        "summary": "Kinerja empat bank pelat merah tetap tumbuh positif hingga kuartal III-2026, tetapi ruang permodalan dan likuiditas mereka kian terimpit.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "positif",
+          "dividen"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Selamat Datang Desember! 11 Kabar Genting Sudah Menanti RI Hari Ini",
+        "url": "https://www.cnbcindonesia.com/research/20261130152059-128-789769/selamat-datang-desember-11-kabar-genting-sudah-menanti-ri-hari-ini",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-01T05:59:26+07:00",
+        "summary": "Rilis data inflasi, neraca perdagangan, serta PMI manufaktur Indonesia dan China menjadi perhatian pelaku pasar hari ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Persaingan Bunga Deposito Masih Ketat Meski LPS Naikkan Bunga Penjaminan",
+        "url": "https://keuangan.kontan.co.id/news/persaingan-bunga-deposito-masih-ketat-meski-lps-naikkan-bunga-penjaminan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-01T05:55:10+07:00",
+        "summary": "Pertumbuhan kredit yang lebih tinggi dari DPK membuat bank masih mengandalkan special rate untuk menjaga pendanaan di tengah ketatnya likuiditas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Amartha Jaga Penyaluran Pinjaman Produktif UMKM di Tengah Risiko Kredit Pindar",
+        "url": "https://keuangan.kontan.co.id/news/amartha-jaga-penyaluran-pinjaman-produktif-umkm-di-tengah-risiko-kredit-pindar",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T22:30:29+07:00",
+        "summary": "Amartha tetap melihat pembiayaan produktif UMKM sebagai peluang yang perlu dijaga, termasuk pada periode akhir tahun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "PT SMI Salurkan Pembiayaan Rp 35,15 Triliun hingga September 2026",
+        "url": "https://keuangan.kontan.co.id/news/pt-smi-salurkan-pembiayaan-rp-3515-triliun-hingga-september-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T21:35:06+07:00",
+        "summary": "PT SMI menyalurkan pembiayaan dan investasi sebesar Rp 35,15 triliun sepanjang Januari-September 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ciputra Life Utamakan Penguatan Produk di Tengah Dinamika Repricing Premi Asuransi",
+        "url": "https://keuangan.kontan.co.id/news/ciputra-life-utamakan-penguatan-produk-di-tengah-dinamika-repricing-premi-asuransi",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T21:33:28+07:00",
+        "summary": "PT Asuransi Ciputra Indonesia (Ciputra Life) memandang penyesuaian premi atau repricing sebagai bagian dari pengelolaan risiko.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Menanti Aturan OJK, Bank KBMI 2 Masih Menahan Target Naik Kelas ke KBMI 3",
+        "url": "https://keuangan.kontan.co.id/news/menanti-aturan-ojk-bank-kbmi-2-masih-tahan-target-naik-kelas-ke-kbmi-3",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T21:24:30+07:00",
+        "summary": "Bank kelompok modal inti (KBMI) 2 masih bersikap hati-hati sebelum memasang target naik kelas ke KBMI 3.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Makin Banyak Negara Meninggalkan Tuhan, Penganut Agama Menyusut",
+        "url": "https://www.cnbcindonesia.com/research/20261130154321-128-789791/makin-banyak-negara-meninggalkan-tuhan-penganut-agama-menyusut",
+        "source": "cnbcindonesia/research",
+        "published": "2026-11-30T20:50:28+07:00",
+        "summary": "Jumlah warga dunia yang mempercayai agama diperkirakan menyusut tajam ke depan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Jelang Aktivasi Penjaminan Polis 2027, LPS Siapkan 100 Pegawai",
+        "url": "https://www.cnbcindonesia.com/market/20261130175828-17-789843/jelang-aktivasi-penjaminan-polis-2027-lps-siapkan-100-pegawai",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T20:11:29+07:00",
+        "summary": "LPS siapkan program penjaminan polis asuransi yang aktif pada semester II-2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bunga Penjaminan Naik, Persaingan Bunga Deposito Bank Masih Ketat",
+        "url": "https://keuangan.kontan.co.id/news/bunga-penjaminan-naik-persaingan-bunga-deposito-bank-masih-ketat",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T19:54:41+07:00",
+        "summary": "Kenaikan Tingkat Bunga Penjaminan (TBP) simpanan rupiah bank umum belum mengakhiri persaingan bunga deposito di industri perbankan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Himbara Dihadapkan Dilema Dividen 2027, Antara Setoran Danantara dan Ekspansi Kredit",
+        "url": "https://keuangan.kontan.co.id/news/himbara-dihadapkan-dilema-dividen-2027-antara-setoran-danantara-dan-ekspansi-kredit",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T19:49:40+07:00",
+        "summary": "Himbara menghadapi dilema pembagian dividen 2027 karena harus menyeimbangkan setoran ke Danantara dengan kebutuhan modal untuk ekspansi kredit.&#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi",
+          "dividen"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Ramai! Begini Kondisi Listyo Sigit di Rutan Mako Brimob",
+        "url": "https://www.cnbcindonesia.com/market/20261130191520-19-789861/video-ramai-begini-kondisi-listyo-sigit-di-rutan-mako-brimob",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T19:36:36+07:00",
+        "summary": "Beredar Foto Kondisi Listyo Sigit di Rutan Mako Brimob",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Woori Saudara Rombak Jajaran Komisaris, Ini Susunan Lengkapnya",
+        "url": "https://keuangan.kontan.co.id/news/bank-woori-saudara-rombak-jajaran-komisaris-ini-susunan-lengkapnya",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T19:32:38+07:00",
+        "summary": "PT Bank Woori Saudara Indonesia 1906 Tbk (SDRA) merombak jajaran Dewan Komisaris melalui Rapat Umum Pemegang Saham Luar Biasa (RUPSLB).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video:Strategi Baja Lokal Pangkas Impor Baja RI dan Saingi Baja China Cs",
+        "url": "https://www.cnbcindonesia.com/market/20261130181222-19-789850/videostrategi-baja-lokal-pangkas-impor-baja-ri-saingi-baja-china-cs",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T19:23:08+07:00",
+        "summary": "Strategi Produsen Baja Lokal Pangkas Impor Baja RI hingga Saingi Baja China Cs",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dikepung Risiko Global, Begini Gambaran Ketahanan Perbankan RI",
+        "url": "https://www.cnbcindonesia.com/market/20261130171844-17-789834/dikepung-risiko-global-begini-gambaran-ketahanan-perbankan-ri",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T19:07:16+07:00",
+        "summary": "LPS menilai ketahanan perbankan Indonesia tetap terjaga meski ada ketidakpastian global.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: SPINDO Raih Outstanding Achievement in Downstream Manufacturing",
+        "url": "https://www.cnbcindonesia.com/market/20261130125947-19-789695/video-spindo-raih-outstanding-achievement-in-downstream-manufacturing",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T19:01:06+07:00",
+        "summary": "SPINDO Raih Penghargaan \"Outstanding Achievement in Downstream Manufacturing\"",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Mutuagung Lestari: Global TIC dan Green Industry Excellence Award",
+        "url": "https://www.cnbcindonesia.com/market/20261130125949-19-789693/video-mutuagung-lestari-global-tic-green-industry-excellence-award",
+        "source": "cnbcindonesia/market",
+        "published": "2026-11-30T18:56:00+07:00",
+        "summary": "PT Mutuagung Lestari Raih \"Global TIC dan Green Industry Excellence Award\"",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "LPS Catat Pertumbuhan Tabungan Nasabah Kecil Makin Kencang",
+        "url": "https://keuangan.kontan.co.id/news/lps-catat-pertumbuhan-tabungan-nasabah-kecil-makin-kencang",
+        "source": "kontan/keuangan",
+        "published": "2026-11-30T18:55:50+07:00",
+        "summary": "Lembaga Penjamin Simpanan (LPS) mencatat, simpanan nasabah di bawah Rp 100 juta tumbuh 6,86% secara tahunan",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Sebut 70% Perdagangan Dunia Lewat RI, Sepenting Apa Indonesia?",
+        "url": "https://www.cnbcindonesia.com/research/20261130104543-128-789659/prabowo-sebut-70-perdagangan-dunia-lewat-ri-sepenting-apa-indonesia",
+        "source": "cnbcindonesia/research",
+        "published": "2026-11-30T18:50:24+07:00",
+        "summary": "Prabowo menyebut 70% perdagangan dunia melewati selat Indonesia. Data OECD dan CSIS memperlihatkan besarnya peran jalur pelayaran tersebut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

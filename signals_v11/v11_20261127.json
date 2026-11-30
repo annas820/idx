@@ -1,0 +1,326 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261127",
+ "sessions": 33,
+ "signals": [
+  {
+   "symbol": "BBCA",
+   "signal_date": "20261127",
+   "close": 6000.0,
+   "atr": 202.46,
+   "limit": 5898.77,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.259,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "signal_date": "20261127",
+   "close": 1045.0,
+   "atr": 52.25,
+   "limit": 1018.88,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.32,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ENRG",
+   "signal_date": "20261127",
+   "close": 585.0,
+   "atr": 49.19,
+   "limit": 560.41,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.129,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "UNVR",
+   "signal_date": "20261127",
+   "close": 1665.0,
+   "atr": 46.27,
+   "limit": 1641.86,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.159,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "INDY",
+   "signal_date": "20261127",
+   "close": 1510.0,
+   "atr": 113.12,
+   "limit": 1453.44,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.187,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261127",
+   "close": 820.0,
+   "atr": 25.97,
+   "limit": 807.01,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.159,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261127",
+   "close": 312.0,
+   "atr": 9.88,
+   "limit": 307.06,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.537,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PANI",
+   "signal_date": "20261127",
+   "close": 3430.0,
+   "atr": 237.73,
+   "limit": 3311.13,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.132,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INTP",
+   "signal_date": "20261127",
+   "close": 6300.0,
+   "atr": 203.61,
+   "limit": 6198.19,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.164,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "signal_date": "20261127",
+   "close": 875.0,
+   "atr": 33.86,
+   "limit": 858.07,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.167,
+   "positive_sessions": 4
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "AKRA",
+   "signal_date": "20261127",
+   "close": 1295.0,
+   "atr": 50.01,
+   "limit": 1269.99,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PSAB",
+   "signal_date": "20261127",
+   "close": 402.0,
+   "atr": 19.57,
+   "limit": 392.22,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CYBR",
+   "signal_date": "20261127",
+   "close": 380.0,
+   "atr": 19.08,
+   "limit": 370.46,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "EMTK",
+   "signal_date": "20261127",
+   "close": 268.0,
+   "atr": 17.14,
+   "limit": 259.43,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "NCKL",
+   "signal_date": "20261127",
+   "close": 725.0,
+   "atr": 30.02,
+   "limit": 709.99,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BMRI",
+   "signal_date": "20261127",
+   "close": 4020.0,
+   "atr": 103.8,
+   "limit": 3968.1,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BRIS",
+   "signal_date": "20261127",
+   "close": 1195.0,
+   "atr": 56.0,
+   "limit": 1167.0,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "DSSA",
+   "signal_date": "20261127",
+   "close": 565.0,
+   "atr": 54.81,
+   "limit": 537.6,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "INET",
+   "signal_date": "20261127",
+   "close": 178.0,
+   "atr": 14.39,
+   "limit": 170.8,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CSMI",
+   "signal_date": "20261127",
+   "close": 216.0,
+   "atr": 33.49,
+   "limit": 199.25,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.61,
+ "breadth_1d": 0.71,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.537,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.32,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.259,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.187,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.167,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INTP",
+   "ratio_5d": 0.164,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "UNVR",
+   "ratio_5d": 0.159,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "KLBF",
+   "ratio_5d": 0.159,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PANI",
+   "ratio_5d": 0.132,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ENRG",
+   "ratio_5d": 0.129,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "ok"
+}
