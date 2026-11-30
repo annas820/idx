@@ -1,63 +1,88 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-11-29T22:42+07:00",
+ "generated_for": "2026-11-30T08:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 225,
- "kept": 42,
- "dropped_noise": 10,
+ "scanned": 181,
+ "kept": 43,
+ "dropped_noise": 7,
  "items": [
   {
-   "published": "2026-11-28T16:00+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-11-30T07:20+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Video: Jika Suku Bunga the Fed Naik, Efek Ini Dirasakan IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261125105701-19-788221/video-jika-suku-bunga-the-fed-naik-efek-ini-dirasakan-ihsg-rupiah",
-   "score": 12,
+   "title": "IHSG Dibayangi Rebalancing MSCI & Arah Kebijakan The Fed",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129218/ihsg-dibayangi-rebalancing-msci-arah-kebijakan-the-fed",
+   "score": 9,
    "categories": [
     "kebijakan",
     "global",
-    "pasar",
-    "kurs"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-28T17:30+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-11-30T08:45+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK: Akan Ada 5 Bank Syariah Baru 2027, Hasil Spin Off & Merger",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129172/ojk-akan-ada-5-bank-syariah-baru-2027-hasil-spin-off-merger",
-   "score": 7,
+   "title": "Tak Cuma RI, MSCI Juga Rombak Indeks Saham AS-Brasil, Efektif Besok",
+   "link": "https://www.cnbcindonesia.com/market/20261130082419-17-789571/tak-cuma-ri-msci-juga-rombak-indeks-saham-as-brasil-efektif-besok",
+   "score": 6,
    "categories": [
     "kebijakan",
-    "korporasi"
+    "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-11-28T10:42+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-11-30T08:44+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Incar Landbank 572 Ha, DMS Propertindo (KOTA) Gelar Rights Issue 100 Miliar Saham",
-   "link": "https://investasi.kontan.co.id/news/incar-landbank-572-ha-dms-propertindo-kota-gelar-rights-issue-100-miliar-saham",
-   "score": 7,
+   "title": "Harga Emas Antam Hari Ini Naik Rp5.000, Buyback Lebih Nanjak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129231/harga-emas-antam-hari-ini-naik-rp5-000-buyback-lebih-nanjak",
+   "score": 6,
    "categories": [
-    "pasar",
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "KOTA"
+    "ANTM"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-30T08:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Asia Kompak Menguat Awal Pekan, Ikuti Reli Wall Street",
+   "link": "https://www.cnbcindonesia.com/market/20261130073042-17-789554/bursa-asia-kompak-menguat-awal-pekan-ikuti-reli-wall-street",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-30T06:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Hasil Rebalancing MSCI Efektif 1 Desember 2026, Cermati Saham Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261130003714-17-789538/hasil-rebalancing-msci-efektif-1-desember-2026-cermati-saham-ini",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -77,39 +102,51 @@
    "also_in": []
   },
   {
-   "published": "2026-11-28T20:07+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-11-30T08:25+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Luncurkan Portal Transparansi, Data Kepemilikan Saham hingga Free Float Terbuka",
-   "link": "https://investasi.kontan.co.id/news/ojk-luncurkan-portal-transparansi-data-kepemilikan-saham-hingga-free-float-terbuka",
-   "score": 6,
+   "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
+   "link": "https://www.cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-28T12:44+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-11-30T07:56+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Krakatau Steel (KRAS) Raup Laba US$ 83,1 Juta hingga Kuartal III-2026",
-   "link": "https://investasi.kontan.co.id/news/krakatau-steel-kras-raup-laba-us-831-juta-hingga-kuartal-iii-2026",
-   "score": 6,
+   "title": "Rupiah Diproyeksi Melemah, Pasar Cermati Data Inflasi November",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129224/rupiah-diproyeksi-melemah-pasar-cermati-data-inflasi-november",
+   "score": 5,
    "categories": [
-    "korporasi",
-    "emiten"
+    "kurs",
+    "makro"
    ],
-   "tickers": [
-    "KRAS"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-11-30T06:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Tenang! OJK Sebut Bank Tak Agresif Kerek Bunga Kredit usai BI Rate 6%",
+   "link": "https://www.cnbcindonesia.com/market/20261130004503-17-789539/tenang-ojk-sebut-bank-tak-agresif-kerek-bunga-kredit-usai-bi-rate-6",
+   "score": 5,
+   "categories": [
+    "kebijakan"
    ],
+   "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
-    "cnbc_indonesia_market"
+    "bloomberg_technoz"
    ]
   },
   {
@@ -171,23 +208,6 @@
     "korporasi"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-28T17:26+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Pan Brothers (PBRX) Pangkas Nilai OWK, Jumlah Maksimal Saham Baru Ikut Turun",
-   "link": "https://investasi.kontan.co.id/news/pan-brothers-pbrx-pangkas-nilai-owk-jumlah-maksimal-saham-baru-ikut-turun",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "PBRX"
-   ],
    "flags": [],
    "also_in": []
   },
@@ -282,31 +302,11 @@
    ]
   },
   {
-   "published": "2026-11-28T13:17+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Unilever (UNVR) Jual Bisnis Makanan ke McCormick, Nilai Transaksi Rp 20,5 Triliun",
-   "link": "https://industri.kontan.co.id/news/unilever-unvr-jual-bisnis-makanan-ke-mccormick-nilai-transaksi-rp-205-triliun",
-   "score": 4,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "UNVR"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-11-29T21:45+07:00",
+   "published": "2026-11-30T08:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "OPEC+ Sepakat  Pertahankan Kuota Produksi Minyak",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129201/opec-sepakat-pertahankan-kuota-produksi-minyak",
+   "title": "OPEC+ Tunda 2 Keputusan Sulit Soal Produksi dan Kapasitas Minyak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129228/opec-tunda-2-keputusan-sulit-soal-produksi-dan-kapasitas-minyak",
    "score": 3,
    "categories": [
     "global"
@@ -316,25 +316,25 @@
    "also_in": []
   },
   {
-   "published": "2026-11-29T19:33+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-11-30T08:20+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Rupiah Melemah, Rasio Klaim Asuransi Umum Terancam Naik",
-   "link": "https://keuangan.kontan.co.id/news/rupiah-melemah-rasio-klaim-asuransi-umum-terancam-naik",
+   "title": "Citra Satelit Tunjukkan Saudi Mulai Minyak di Teluk Persia Lagi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129226/citra-satelit-tunjukkan-saudi-mulai-minyak-di-teluk-persia-lagi",
    "score": 3,
    "categories": [
-    "kurs"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-29T18:30+07:00",
+   "published": "2026-11-30T08:17+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Binance Ekspansi ke Layanan Trading Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129198/binance-ekspansi-ke-layanan-trading-saham",
+   "title": "Masuk Daftar HSC, Investor Tetap Perlu Cermati Fundamental Emiten",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129229/masuk-daftar-hsc-investor-tetap-perlu-cermati-fundamental-emiten",
    "score": 3,
    "categories": [
     "pasar"
@@ -344,11 +344,11 @@
    "also_in": []
   },
   {
-   "published": "2026-11-29T17:43+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-11-30T07:48+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Kenaikan Imbal Hasil SBN Bisa Tekan Intermediasi Perbankan",
-   "link": "https://keuangan.kontan.co.id/news/kenaikan-imbal-hasil-sbn-bisa-tekan-intermediasi-perbankan",
+   "title": "Ada yang Bilang Rupiah Bisa Rp18.500/US$ Bulan Depan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129223/ada-yang-bilang-rupiah-bisa-rp18-500-us-bulan-depan",
    "score": 3,
    "categories": [
     "kurs"
@@ -358,25 +358,25 @@
    "also_in": []
   },
   {
-   "published": "2026-11-29T17:25+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-11-30T07:35+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Hadapi Tekanan Rupiah, Asuransi Asei Siapkan Sejumlah Strategi Bisnis",
-   "link": "https://keuangan.kontan.co.id/news/hadapi-tekanan-rupiah-asuransi-asei-siapkan-sejumlah-strategi-bisnis",
+   "title": "Meski Dana Asing Masuk Rp 1 T di Bursa RI, Asing Lepas 10 Saham Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261130065540-17-789551/meski-dana-asing-masuk-rp-1-t-di-bursa-ri-asing-lepas-10-saham-ini",
    "score": 3,
    "categories": [
-    "kurs"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-29T16:30+07:00",
+   "published": "2026-11-30T07:30+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Respons Elon Musk Saat Tahu Starlink Dipakai Iran Serang Amerika",
-   "link": "https://www.cnbcindonesia.com/news/20261129124002-4-789466/respons-elon-musk-saat-tahu-starlink-dipakai-iran-serang-amerika",
+   "title": "Breaking! Houthi Serang Pelabuhan Jeddah, Arab Saudi Memanas",
+   "link": "https://www.cnbcindonesia.com/news/20261130063304-4-789542/breaking-houthi-serang-pelabuhan-jeddah-arab-saudi-memanas",
    "score": 3,
    "categories": [
     "global"
@@ -386,28 +386,14 @@
    "also_in": []
   },
   {
-   "published": "2026-11-29T16:12+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-11-30T07:25+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Rupiah Tertekan, Ini Risiko yang Mengintai Bisnis Asuransi Asei",
-   "link": "https://keuangan.kontan.co.id/news/rupiah-tertekan-ini-risiko-yang-mengintai-bisnis-asuransi-asei",
+   "title": "Dana Asing masuk Rp 1 T di Akhir Pekan, Borong 10 Saham Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261130065109-17-789544/dana-asing-masuk-rp-1-t-di-akhir-pekan-borong-10-saham-ini",
    "score": 3,
    "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-29T16:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pekan Depan Rupiah Berpotensi Melemah ke Rp18.550, Ini Pemicunya",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129192/pekan-depan-rupiah-berpotensi-melemah-ke-rp18-550-ini-pemicunya",
-   "score": 3,
-   "categories": [
-    "kurs"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
