@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-01T08:40+07:00",
+ "generated_for": "2026-12-01T22:09+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 668,
- "kept": 183,
- "dropped_noise": 20,
+ "scanned": 826,
+ "kept": 211,
+ "dropped_noise": 22,
  "items": [
   {
    "published": "2026-12-01T08:30+07:00",
@@ -26,18 +26,54 @@
    "also_in": []
   },
   {
-   "published": "2026-11-30T07:20+07:00",
+   "published": "2026-12-01T11:54+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Dibayangi Rebalancing MSCI & Arah Kebijakan The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129218/ihsg-dibayangi-rebalancing-msci-arah-kebijakan-the-fed",
-   "score": 9,
+   "title": "Respons Inflasi: Rupiah Stabil, Surat Utang Dilepas, IHSG Naik",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129388/respons-inflasi-rupiah-stabil-surat-utang-dilepas-ihsg-naik",
+   "score": 8,
    "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
+    "pasar",
+    "kurs",
+    "makro"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-01T11:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Cecar CUAN, Pertanyakan Aksi Korporasi hingga Gerak Pemegang Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261201113232-17-790039/bei-cecar-cuan-pertanyakan-aksi-korporasi-hingga-gerak-pemegang-saham",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "CUAN"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-01T09:58+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Ungkap Alasan Saham BSI (BRIS) Tak Masuk Indeks Saham Syariah",
+   "link": "https://www.cnbcindonesia.com/market/20261201095546-17-789979/bei-ungkap-alasan-saham-bsi--bris--tak-masuk-indeks-saham-syariah",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BRIS"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -135,42 +171,40 @@
    "also_in": []
   },
   {
-   "published": "2026-11-30T08:15+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-01T20:32+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Bursa Asia Kompak Menguat Awal Pekan, Ikuti Reli Wall Street",
-   "link": "https://www.cnbcindonesia.com/market/20261130073042-17-789554/bursa-asia-kompak-menguat-awal-pekan-ikuti-reli-wall-street",
-   "score": 8,
+   "title": "PTPP Divestasi Saham Air Batam Senilai Rp63,5 Miliar",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129461/ptpp-divestasi-saham-air-batam-senilai-rp63-5-miliar",
+   "score": 7,
    "categories": [
-    "global",
-    "pasar"
+    "pasar",
+    "korporasi",
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
+   "tickers": [
+    "PTPP"
    ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-11-30T08:15+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-01T11:30+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Bursa Asia Kompak Menguat Awal Pekan, Ikuti Reli Wall Street",
-   "link": "https://www.cnbcindonesia.com/market/20261130073042-17-789554/bursa-asia-kompak-menguat-awal-pekan-ikuti-reli-wall-street",
-   "score": 8,
+   "title": "Emiten Boy Thohir (ADRO) Akan Bagi Dividen Interim US$350 Juta",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129382/emiten-boy-thohir-adro-akan-bagi-dividen-interim-us-350-juta",
+   "score": 7,
    "categories": [
-    "global",
-    "pasar"
+    "pasar",
+    "korporasi",
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
+   "tickers": [
+    "ADRO"
    ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-01T08:35+07:00",
@@ -352,6 +386,51 @@
    "also_in": []
   },
   {
+   "published": "2026-12-01T21:50+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Pelemahan Rupiah dan Kenaikan BI Rate Berpotensi Menekan Asuransi Properti pada 2027",
+   "link": "https://keuangan.kontan.co.id/news/pelemahan-rupiah-dan-kenaikan-bi-rate-berpotensi-menekan-asuransi-properti-pada-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-01T20:51+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Fitch Beri Rating AAA(idn) Obligasi dan Sukuk Pegadaian, Total Emisi Rp 1,5 Triliun",
+   "link": "https://keuangan.kontan.co.id/news/fitch-beri-rating-aaaidn-obligasi-dan-sukuk-pegadaian-total-emisi-rp-15-triliun",
+   "score": 6,
+   "categories": [
+    "kurs",
+    "kredit"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-01T20:20+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Diminta Tiru Australia Tidak Pidana Finfluencer Goreng Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129448/ojk-diminta-tiru-australia-tidak-pidana-finfluencer-goreng-saham",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-01T08:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -381,85 +460,6 @@
    "tickers": [
     "ANTM"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T06:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Efektif Hari Ini! 9 Saham Didepak MSCI, Waspadai Tekanan Jual",
-   "link": "https://www.cnbcindonesia.com/market/20261201054747-17-789882/efektif-hari-ini-9-saham-didepak-msci-waspadai-tekanan-jual",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T05:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Obligasi AS Melemah Jelang Data Tenaga Kerja & Keputusan The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129334/obligasi-as-melemah-jelang-data-tenaga-kerja-keputusan-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-30T16:42+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "DXY Menguat ke 104 dan Outflow Asing Bikin Rupiah Tertekan Paling Dalam di Asia",
-   "link": "https://investasi.kontan.co.id/news/dxy-menguat-ke-104-dan-outflow-asing-bikin-rupiah-tertekan-paling-dalam-di-asia",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-30T14:04+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Momentum Nataru, Simak Proyeksi Kinerja dan Rekomendasi Saham Garuda (GIAA)",
-   "link": "https://investasi.kontan.co.id/news/momentum-nataru-simak-proyeksi-kinerja-dan-rekomendasi-saham-garuda-giaa",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "GIAA"
-   ],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-30T11:42+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Ramai Pidato Prabowo di HUT Golkar, IHSG Reli dan Rupiah Anjlok",
-   "link": "https://www.cnbcindonesia.com/market/20261130111436-19-789652/video-ramai-pidato-prabowo-di-hut-golkar-ihsg-reli-rupiah-anjlok",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   }
