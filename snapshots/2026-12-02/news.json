@@ -1,0 +1,309 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-02T08:07:23Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Allo Bank Siapkan Strategi Penguatan Ketahanan Siber pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/allo-bank-siapkan-strategi-penguatan-ketahanan-siber-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T15:01:18+07:00",
+        "summary": "Allo Bank Indonesia Tbk menyiapkan sejumlah strategi untuk memperkuat ketahanan siber pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Literasi Keuangan Syariah Masih Rendah, Asuransi Jiwa Masih Berpeluang Tumbuh",
+        "url": "https://keuangan.kontan.co.id/news/literasi-keuangan-syariah-masih-rendah-asuransi-jiwa-masih-berpeluang-tumbuh",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T14:55:29+07:00",
+        "summary": "Pemahaman masyarakat mengenai keuangan syariah perlu diperluas. Tak hanya mencakup tabungan dan pembiayaan, juga perlindungan jiwa dan kesehatan.&#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Penghasilan Tak Menentu, Ini Tips Atur Keuangan Buat Freelancer",
+        "url": "https://www.cnbcindonesia.com/market/20261202143939-17-790504/penghasilan-tak-menentu-ini-tips-atur-keuangan-buat-freelancer",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T14:43:37+07:00",
+        "summary": "Freelancer perlu strategi keuangan khusus. Gunakan pendapatan terendah untuk alokasi kebutuhan dan pentingnya dana darurat dan asuransi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "terendah"
+        ]
+      },
+      {
+        "title": "Saham Bank Menguat Seiring Masuknya Dana Asing dan Pertumbuhan Laba",
+        "url": "https://keuangan.kontan.co.id/news/saham-bank-menguat-seiring-masuknya-dana-asing-dan-pertumbuhan-laba",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T14:38:47+07:00",
+        "summary": "Kenaikan saham bank didorong kembalinya minat investor asing, potensi window dressing, serta fundamental perbankan yang masih cukup solid.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat",
+          "laba",
+          "pertumbuhan",
+          "kenaikan",
+          "solid"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Sebut RI Ekonomi Terbesar ke-7 Dunia, Begini Faktanya",
+        "url": "https://www.cnbcindonesia.com/research/20261202125938-128-790468/prabowo-sebut-ri-ekonomi-terbesar-ke-7-dunia-begini-faktanya",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-02T14:37:49+07:00",
+        "summary": "Prabowo mengakui kekayaan Indonesia belum merata meski menjadi ekonomi terbesar ketujuh dunia berdasarkan paritas daya beli.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "beli"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "SMBC (BTPN) Siap Delisting, Ini Daftar Bank yang Hengkang dari Bursa",
+        "url": "https://www.cnbcindonesia.com/market/20261202141249-17-790496/smbc--btpn--siap-delisting-ini-daftar-bank-yang-hengkang-dari-bursa",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T14:32:25+07:00",
+        "summary": "PT Bank SMBC Indonesia (BTPN) umumkan rencana delisting dari BEI untuk menjadi perusahaan tertutup.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "delisting"
+        ]
+      },
+      {
+        "title": "Laba Bank Besar Tumbuh 10% hingga Oktober 2026, Margin Bunga Masih Tertekan",
+        "url": "https://keuangan.kontan.co.id/news/laba-bank-besar-tumbuh-10-hingga-oktober-2026-margin-bunga-masih-tertekan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T14:19:19+07:00",
+        "summary": "Kinerja perbankan besar masih menunjukkan pertumbuhan hingga Oktober 2026. Namun, tekanan terhadap margin bunga bersih masih membayangi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.5,
+        "positive_terms": [
+          "laba",
+          "tumbuh",
+          "pertumbuhan"
+        ],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Ini Gurita Bisnis Warren Buffett: Bos 200 Perusahaan, CEO Enam Dekade",
+        "url": "https://www.cnbcindonesia.com/market/20261202133340-17-790475/ini-gurita-bisnis-warren-buffett-bos-200-perusahaan-ceo-enam-dekade",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T13:55:00+07:00",
+        "summary": "Ini gurita bisnis Warren Buffett. Ia memiliki 200 perusahaan dan menjadi CEO untuk enam dekade.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Saham Big Banks Berpeluang Lanjut Menguat",
+        "url": "https://keuangan.kontan.co.id/news/saham-big-banks-berpeluang-lanjut-menguat",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T13:20:59+07:00",
+        "summary": "Para analis memberikan prospek saham bank besar di tengah sejumlah sentimen seperti pelemahan rupiah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "15 Bank Tutup, LPS Bayar Klaim Simpanan Nasabah Rp655 Miliar",
+        "url": "https://www.cnbcindonesia.com/market/20261202124356-17-790460/15-bank-tutup-lps-bayar-klaim-simpanan-nasabah-rp655-miliar",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T13:10:57+07:00",
+        "summary": "LPS telah membayarkan klaim simpanan Rp655,76 miliar untuk 60.889 rekening nasabah dari 15 BPR/BPRS yang dicabut izin usahanya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: IHSG Bergerak Labil dan Rupiah Sentuh Rp 18.400 per Dolar AS",
+        "url": "https://www.cnbcindonesia.com/market/20261202122039-19-790446/video-ihsg-bergerak-labil-rupiah-sentuh-rp-18400-per-dolar-as",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T12:55:02+07:00",
+        "summary": "IHSG Bergerak Labil dan Rupiah Sentuh Rp 18.400 per Dolar AS",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Meski IHSG Turun 0,24% di Sesi I, Tapi Asing Borong 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261202123956-17-790459/meski-ihsg-turun-024-di-sesi-i-tapi-asing-borong-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T12:47:57+07:00",
+        "summary": "IHSG melemah 0,24% di sesi I perdagangan, mencapai 5.462,99. Investor asing mencatat net sell Rp634,29 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah",
+          "sell"
+        ]
+      },
+      {
+        "title": "Dana Asing Kabur Rp634,29 M di Sesi I, 10 Saham Ini Dilepas Asing",
+        "url": "https://www.cnbcindonesia.com/market/20261202123346-17-790457/dana-asing-kabur-rp63429-m-di-sesi-i-10-saham-ini-dilepas-asing",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T12:38:38+07:00",
+        "summary": "IHSG melemah 0,24% di level 5.462,99 pada akhir sesi I. Investor asing mencatat net sell Rp634,29 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah",
+          "sell"
+        ]
+      },
+      {
+        "title": "Video:Hormuz Memanas, Harga Minyak Naik dan Harga Emas Tertekan Dolar AS",
+        "url": "https://www.cnbcindonesia.com/market/20261202122034-19-790445/videohormuz-memanas-harga-minyak-naik-harga-emas-tertekan-dolar-as",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T12:33:50+07:00",
+        "summary": "Selat Hormuz Memanas, Harga Minyak Naik dan Harga Emas Tertekan Dolar AS",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Setoran Pajak Raksasa Nikel Indonesia, Siapa Terbesar?",
+        "url": "https://www.cnbcindonesia.com/research/20261201095402-128-789978/setoran-pajak-raksasa-nikel-indonesia-siapa-terbesar",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-02T12:30:28+07:00",
+        "summary": "Emiten nikel di BEI alami kenaikan beban pajak PPh Badan di 2025, meski harga nikel global turun. Total beban pajak capai Rp2,30 triliun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": [
+          "turun"
+        ]
+      },
+      {
+        "title": "Akhir Sesi I, IHSG Turun 0,24% ke Level 5.462",
+        "url": "https://www.cnbcindonesia.com/market/20261202120008-17-790429/akhir-sesi-i-ihsg-turun-024-ke-level-5462",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-02T12:06:37+07:00",
+        "summary": "IHSG melemah di level 5.462,99 pada 2 Desember 2026. Sentimen dipengaruhi oleh inflasi, pengunduran Pandu Sjahrir, dan data ekonomi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah"
+        ]
+      },
+      {
+        "title": "HSBC Indonesia Pastikan Likuiditas Valas Tetap Terjaga di Tengah Volatilitas Rupiah",
+        "url": "https://keuangan.kontan.co.id/news/hsbc-indonesia-pastikan-likuiditas-valas-tetap-terjaga-di-tengah-volatilitas-rupiah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T11:28:50+07:00",
+        "summary": "HSBC Indonesia memastikan kondisi likuiditas valuta asing (valas) tetap terjaga dan terkendali di tengah volatilitas nilai tukar rupiah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Perluas Bisnis, Bank BJB Bidik Pembiayaan Pertanian hingga Pengelolaan Dana Korporasi",
+        "url": "https://keuangan.kontan.co.id/news/perluas-bisnis-bank-bjb-bidik-pembiayaan-pertanian-hingga-pengelolaan-dana-korporasi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T11:19:16+07:00",
+        "summary": "Bank bjb menjajaki pembiayaan ekosistem rantai dingin HKTI serta pengelolaan dana dan transaksi keuangan PT Garam untuk memperluas bisnis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Warren Buffett Meninggal, Warisan Rp3.000 Triliun Dibagi ke Mana Saja?",
+        "url": "https://www.cnbcindonesia.com/research/20261202093017-128-790363/warren-buffett-meninggal-warisan-rp3000-triliun-dibagi-ke-mana-saja",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-02T11:15:08+07:00",
+        "summary": "Warren Buffett, investor legendaris, berpulang di usia 96 tahun. Artikel ini mengulas warisan, perjalanan hidup, dan filosofi investasi yang ditinggalkannya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Maybank Indonesia Pastikan Likuiditas Valas Tetap Terjaga",
+        "url": "https://keuangan.kontan.co.id/news/maybank-indonesia-pastikan-likuiditas-valas-tetap-terjaga",
+        "source": "kontan/keuangan",
+        "published": "2026-12-02T11:00:39+07:00",
+        "summary": "Bank Maybank Indonesia memastikan likuiditas valas tetap terjaga dengan pertumbuhan dana valas masih mencukupi kebutuhan penyaluran pinjaman",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      }
+    ]
+  }
+}
