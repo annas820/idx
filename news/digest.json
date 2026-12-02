@@ -1,28 +1,46 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-01T22:09+07:00",
+ "generated_for": "2026-12-02T22:28+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 826,
- "kept": 211,
- "dropped_noise": 22,
+ "scanned": 513,
+ "kept": 127,
+ "dropped_noise": 26,
  "items": [
   {
-   "published": "2026-12-01T08:30+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-02T10:05+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Arah IHSG Menunggu Data Inflasi, Dibayangi Rebalancing MSCI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129353/arah-ihsg-menunggu-data-inflasi-dibayangi-rebalancing-msci",
-   "score": 9,
+   "title": "Harga Saham Turun Tajam, BEI Gembok Perdagangan Ekamas Mora (MORA)",
+   "link": "https://www.cnbcindonesia.com/market/20261202095323-17-790348/harga-saham-turun-tajam-bei-gembok-perdagangan-ekamas-mora--mora-",
+   "score": 8,
    "categories": [
     "kebijakan",
     "pasar",
-    "makro"
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
+   "tickers": [
+    "MORA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T06:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Penjelasan Bareskrim-OJK Soal Kasus Goreng Saham DSSA Milik Sinar Mas",
+   "link": "https://www.cnbcindonesia.com/market/20261201172854-17-790218/penjelasan-bareskrim-ojk-soal-kasus-goreng-saham-dssa-milik-sinar-mas",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
    "also_in": []
   },
   {
@@ -60,112 +78,56 @@
    "also_in": []
   },
   {
-   "published": "2026-12-01T09:58+07:00",
+   "published": "2026-12-02T14:32+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "BEI Ungkap Alasan Saham BSI (BRIS) Tak Masuk Indeks Saham Syariah",
-   "link": "https://www.cnbcindonesia.com/market/20261201095546-17-789979/bei-ungkap-alasan-saham-bsi--bris--tak-masuk-indeks-saham-syariah",
-   "score": 8,
+   "title": "SMBC (BTPN) Siap Delisting, Ini Daftar Bank yang Hengkang dari Bursa",
+   "link": "https://www.cnbcindonesia.com/market/20261202141249-17-790496/smbc--btpn--siap-delisting-ini-daftar-bank-yang-hengkang-dari-bursa",
+   "score": 7,
    "categories": [
-    "kebijakan",
     "pasar",
+    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "BRIS"
+    "BTPN"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-01T07:00+07:00",
+   "published": "2026-12-02T10:50+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Didorong Reli Saham AI di Wall Street, Bursa Asia Siap Menguat",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129339/didorong-reli-saham-ai-di-wall-street-bursa-asia-siap-menguat",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-30T14:13+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Jika Bunga the Fed Naik, Rupiah Bisa Tembus Rp 18.500 per USD",
-   "link": "https://www.cnbcindonesia.com/news/20261130140058-8-789737/video-jika-bunga-the-fed-naik-rupiah-bisa-tembus-rp-18500-per-usd",
-   "score": 8,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-30T14:13+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Jika Bunga the Fed Naik, Rupiah Bisa Tembus Rp 18.500 per USD",
-   "link": "https://www.cnbcindonesia.com/news/20261130140058-8-789737/video-jika-bunga-the-fed-naik-rupiah-bisa-tembus-rp-18500-per-usd",
-   "score": 8,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-30T11:42+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Emiten Prajogo CDIA Dicecar BEI Soal Aksi Korporasi dan Pemegang Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261130113854-17-789664/emiten-prajogo-cdia-dicecar-bei-soal-aksi-korporasi-dan-pemegang-saham",
-   "score": 8,
+   "title": "ESDM Ungkap 3 Sektor Utama buat 200 Juta Ton Batu Bara DMO 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129503/esdm-ungkap-3-sektor-utama-buat-200-juta-ton-batu-bara-dmo-2027",
+   "score": 7,
    "categories": [
     "kebijakan",
-    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-02T09:26+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Adhi Karya (ADHI) Digugat PKPU, Manajemen Buka Suara",
+   "link": "https://www.cnbcindonesia.com/market/20261202092422-17-790331/adhi-karya--adhi--digugat-pkpu-manajemen-buka-suara",
+   "score": 7,
+   "categories": [
+    "kredit",
+    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "CDIA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-11-30T11:42+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Emiten Prajogo CDIA Dicecar BEI Soal Aksi Korporasi dan Pemegang Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261130113854-17-789664/emiten-prajogo-cdia-dicecar-bei-soal-aksi-korporasi-dan-pemegang-saham",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "CDIA"
+    "ADHI"
    ],
    "flags": [],
    "also_in": []
@@ -207,182 +169,112 @@
    "also_in": []
   },
   {
-   "published": "2026-12-01T08:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bakal Delisting, SMBC Indonesia Siapkan Tender Offer Rp4.500 per Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261201065927-17-789893/bakal-delisting-smbc-indonesia-siapkan-tender-offer-rp4500-per-saham",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-11-30T18:19+07:00",
+   "published": "2026-12-02T22:21+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "SMBC Indonesia Bidik Go Private, Siapkan Tender Offer Saham di Harga Rp 4.500",
-   "link": "https://keuangan.kontan.co.id/news/smbc-indonesia-bidik-go-private-siapkan-tender-offer-saham-di-harga-rp-4500",
-   "score": 7,
+   "title": "Fitch Beri Rating AAA untuk Obligasi IIF Tahap II Senilai Rp 1,7 Triliun",
+   "link": "https://keuangan.kontan.co.id/news/fitch-beri-rating-aaa-untuk-obligasi-iif-tahap-ii-senilai-rp-17-triliun",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi"
+    "kurs",
+    "kredit"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-30T18:19+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "SMBC Indonesia Bidik Go Private, Siapkan Tender Offer Saham di Harga Rp 4.500",
-   "link": "https://keuangan.kontan.co.id/news/smbc-indonesia-bidik-go-private-siapkan-tender-offer-saham-di-harga-rp-4500",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-11-30T14:39+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Tok! LPS Naikkan Tingkat Bunga Penjaminan Simpanan Rupiah Bank Umum Jadi 4,25%",
-   "link": "https://keuangan.kontan.co.id/news/tok-lps-naikkan-tingkat-bunga-penjaminan-simpanan-rupiah-bank-umum-jadi-425",
-   "score": 7,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "cnbc_indonesia_market",
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-11-30T14:16+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Saham Ambles 73,79%, Bangun Kosambi (CBDK) Siapkan Dana Rp 150 Miliar untuk Buyback",
-   "link": "https://investasi.kontan.co.id/news/saham-ambles-7379-bangun-kosambi-cbdk-siapkan-dana-rp-150-miliar-untuk-buyback",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "CBDK"
-   ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-11-30T14:05+07:00",
+   "published": "2026-12-02T21:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Pengendali Lepas 25% Saham DGIK",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129298/pengendali-lepas-25-saham-dgik",
-   "score": 7,
+   "title": "Menkeu Suahasil Waspadai Kebijakan Moneter AS Kerek Yield SBN",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129582/menkeu-suahasil-waspadai-kebijakan-moneter-as-kerek-yield-sbn",
+   "score": 6,
    "categories": [
-    "pasar",
-    "emiten"
+    "kebijakan",
+    "kurs"
    ],
-   "tickers": [
-    "DGIK"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-11-30T14:05+07:00",
+   "published": "2026-12-02T18:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Pengendali Lepas 25% Saham DGIK",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129298/pengendali-lepas-25-saham-dgik",
-   "score": 7,
+   "title": "IHSG Ditutup Melemah, Tertekan Depresiasi Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129586/ihsg-ditutup-melemah-tertekan-depresiasi-rupiah",
+   "score": 6,
    "categories": [
     "pasar",
-    "emiten"
+    "kurs"
    ],
-   "tickers": [
-    "DGIK"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-11-30T13:10+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-02T15:11+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Pengendali Lepas 25% Saham Nusa Konstruksi (DGIK) di Harga Rp 199 Per Saham",
-   "link": "https://investasi.kontan.co.id/news/pengendali-lepas-25-saham-nusa-konstruksi-dgik-di-harga-rp-199-per-saham",
-   "score": 7,
+   "title": "Investor Asing Terus Jual Surat Utang RI, Ini Sebabnya",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129523/investor-asing-terus-jual-surat-utang-ri-ini-sebabnya",
+   "score": 6,
    "categories": [
     "pasar",
-    "emiten"
+    "kurs"
    ],
-   "tickers": [
-    "DGIK"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-11-30T12:10+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-02T13:10+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Naik 0,97% ke 5.390 Sesi I, Senin (30/11), Top Gainers LQ45:INCO, EXCL, MDKA",
-   "link": "https://investasi.kontan.co.id/news/ihsg-naik-097-ke-5390-sesi-i-senin-3011-top-gainers-lq45inco-excl-mdka",
-   "score": 7,
+   "title": "Vale Berambisi Masuk Klub Raksasa Penambang Tembaga Dunia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129525/vale-berambisi-masuk-klub-raksasa-penambang-tembaga-dunia",
+   "score": 6,
    "categories": [
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "EXCL",
-    "INCO",
-    "MDKA"
+    "INCO"
    ],
    "flags": [
     "watchlist"
    ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T12:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: IHSG Bergerak Labil dan Rupiah Sentuh Rp 18.400 per Dolar AS",
+   "link": "https://www.cnbcindonesia.com/market/20261202122039-19-790446/video-ihsg-bergerak-labil-rupiah-sentuh-rp-18400-per-dolar-as",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T11:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Lawan OPEC, Irak Bakal Pacu Produksi Minyak dari Operator Asing",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129504/lawan-opec-irak-bakal-pacu-produksi-minyak-dari-operator-asing",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -431,55 +323,117 @@
    "also_in": []
   },
   {
-   "published": "2026-12-01T08:40+07:00",
+   "published": "2026-12-02T22:28+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Mandiri (BMRI) Siapkan Rp 1 Triliun untuk Lunasi Obligasi Desember 2026",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-bmri-siapkan-rp-1-triliun-untuk-lunasi-obligasi-desember-2026",
+   "score": 5,
+   "categories": [
+    "kurs",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T21:27+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BI Rate Naik 125 Basis Poin, BRI Finance Mengaku Belum Naikkan Suku Bunga Kredit",
+   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-125-basis-poin-bri-finance-mengaku-belum-naikkan-suku-bunga-kredit",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T19:55+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Surplus Dagang Oktober Diramal Susut Imbas Harga Minyak & Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129346/surplus-dagang-oktober-diramal-susut-imbas-harga-minyak-rupiah",
-   "score": 6,
+   "title": "Bahlil Mau Izinkan Ekspor Listrik ke Singapura, Tapi Tarif 27 Sen",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129588/bahlil-mau-izinkan-ekspor-listrik-ke-singapura-tapi-tarif-27-sen",
+   "score": 5,
    "categories": [
     "global",
-    "kurs"
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-01T08:35+07:00",
+   "published": "2026-12-02T16:50+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Awali Desember, Harga Emas Antam & Buyback Kompak Jatuh",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129357/awali-desember-harga-emas-antam-buyback-kompak-jatuh",
-   "score": 6,
+   "title": "Vitol: Perang Iran Ciptakan Premi Risiko Berkelanjutan bagi LNG",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129561/vitol-perang-iran-ciptakan-premi-risiko-berkelanjutan-bagi-lng",
+   "score": 5,
    "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
+    "global",
+    "komoditas"
    ],
-   "tickers": [
-    "ANTM"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-02T15:50+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Gegara Impor Minyak, Bahlil Ungkap Devisa RI Lenyap Rp500-an T/Tahun",
+   "link": "https://www.cnbcindonesia.com/news/20261202141631-4-790498/gegara-impor-minyak-bahlil-ungkap-devisa-ri-lenyap-rp500-an-t-tahun",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-02T15:23+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Top! Pertamina NRE Kembali Raih Gold Rating pada ASRRAT 2026",
+   "link": "https://www.cnbcindonesia.com/news/20261202151857-4-790524/top-pertamina-nre-kembali-raih-gold-rating-pada-asrrat-2026",
+   "score": 5,
+   "categories": [
+    "kredit"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   }
  ],
  "watchlist_hits": [
   {
-   "published": "2026-11-30T12:10+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-02T13:10+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Naik 0,97% ke 5.390 Sesi I, Senin (30/11), Top Gainers LQ45:INCO, EXCL, MDKA",
-   "link": "https://investasi.kontan.co.id/news/ihsg-naik-097-ke-5390-sesi-i-senin-3011-top-gainers-lq45inco-excl-mdka",
-   "score": 7,
+   "title": "Vale Berambisi Masuk Klub Raksasa Penambang Tembaga Dunia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129525/vale-berambisi-masuk-klub-raksasa-penambang-tembaga-dunia",
+   "score": 6,
    "categories": [
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "EXCL",
-    "INCO",
-    "MDKA"
+    "INCO"
    ],
    "flags": [
     "watchlist"
