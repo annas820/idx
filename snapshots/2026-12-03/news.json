@@ -1,0 +1,286 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-03T12:44:39Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Suku Bunga Tinggi Batasi Pendapatan Bunga, Maybank & BSI Perkuat Bisnis Berbasis Fee",
+        "url": "https://keuangan.kontan.co.id/news/suku-bunga-tinggi-batasi-pendapatan-bunga-maybank-bsi-perkuat-bisnis-berbasis-fee",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T19:40:07+07:00",
+        "summary": "Perbankan terus mencari sumber pendapatan alternatif di tengah iklim suku bunga tinggi yang membatasi ruang pertumbuhan pendapatan bunga.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "CNAF: Kenaikan BI Rate Dapat Pengaruhi Kebijakan Suku Bunga Pembiayaan",
+        "url": "https://keuangan.kontan.co.id/news/cnaf-kenaikan-bi-rate-dapat-pengaruhi-kebijakan-suku-bunga-pembiayaan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T19:32:26+07:00",
+        "summary": "CNAF menilai kenaikan suku bunga acuan dapat menjadi salah satu faktor yang memengaruhi kebijakan suku bunga pembiayaan di industri multifinance.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Syarat Masuk dan Keluar Daftar HSC Beda, BEI Ungkap Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261203163506-17-790950/syarat-masuk-dan-keluar-daftar-hsc-beda-bei-ungkap-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T19:25:32+07:00",
+        "summary": "Bursa Efek Indonesia menetapkan ambang batas berbeda untuk emiten masuk dan keluar High Shareholding Concentration (HSC).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "high"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Rupiah Melemah dan Suku Bunga Naik, ACA Waspadai Tekanan Asuransi Ritel pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/rupiah-melemah-dan-suku-bunga-naik-aca-waspadai-tekanan-asuransi-ritel-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T19:19:36+07:00",
+        "summary": "Kondisi ini berpotensi membuat pembelian produk asuransi yang bersifat sukarela ditunda atau disesuaikan dengan anggaran rumah tangga",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "AAUI Sebut Prospek Asuransi Umum Segmen Ritel Bakal Hadapi Tantangan Berat pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/aaui-sebut-prospek-asuransi-umum-segmen-ritel-bakal-hadapi-tantangan-berat-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T18:42:14+07:00",
+        "summary": "AAUI menyebut prospek asuransi umum segmen ritel bakal menghadapi tantangan berat pada 2027 karena pelemahan rupiah dan kenaikan BI rate.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN Perluas Jaringan Bale Agen, Gandeng Artajasa dan Nusacita",
+        "url": "https://keuangan.kontan.co.id/news/btn-perluas-jaringan-bale-agen-gandeng-artajasa-dan-nusacita",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T18:36:26+07:00",
+        "summary": "BTN memperluas jaringan Bale Agen dan juga mengembangkan mini ATM berbasis EDC dengan menggandeng Artajasa dan Nusacita.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BOPO Fintech Lending di Level 90,05%, AFPI Beberkan Faktor yang Pengaruhi Pergerakan",
+        "url": "https://keuangan.kontan.co.id/news/bopo-fintech-lending-di-level-9005-afpi-beberkan-faktor-yang-pengaruhi-pergerakan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T18:24:11+07:00",
+        "summary": "BOPO fintech lending di level 90,05%, Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) membeberkan faktor yang mempengaruhi pergerakannya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Kasikorn Indonesia Tambah 2,57 Miliar Saham dari right issue",
+        "url": "https://keuangan.kontan.co.id/news/bank-kasikorn-indonesia-tambah-257-miliar-saham-dari-right-issue",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T18:10:32+07:00",
+        "summary": "Bank Kasikorn Indonesia Tbk (BMAS) telah merealisasikan pelaksanaan hak memesan efek terlebih dahulu (HMETD) sebanyak 2,57 miliar &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "KB Bank Umumkan Penghentian Penawaran Dua Obligasi Berkelanjutan",
+        "url": "https://keuangan.kontan.co.id/news/kb-bank-umumkan-penghentian-penawaran-dua-obligasi-berkelanjutan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T18:07:55+07:00",
+        "summary": "KB Bank mengumumkan penghentian penawaran dua obligasi berkelanjutan II dan IV Tahun 2025 kepada OJK.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BI Sulap Limbah Uang Rupiah Jadi Listrik, Bisa Terangi 30.624 Rumah",
+        "url": "https://www.cnbcindonesia.com/market/20261203155730-17-790924/bi-sulap-limbah-uang-rupiah-jadi-listrik-bisa-terangi-30624-rumah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T18:00:22+07:00",
+        "summary": "BI mengolah limbah uang Rupiah menjadi energi listrik untuk 30.624 rumah tangga. Inisiatif ini mendukung pengelolaan lingkungan berkelanjutan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Danantara Minta Telkom Segera Garap Bisnis Data Center, Ini Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261203175555-17-790974/danantara-minta-telkom-segera-garap-bisnis-data-center-ini-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T17:58:32+07:00",
+        "summary": "BPI Danantara mendorong Telkom untuk percepat transformasi bisnis, fokus pada data center dan kualitas layanan, demi daya saing di industri telekomunikasi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Ina Perdana (BINA) Siapkan Private Placement Maksimal 350 Juta Saham",
+        "url": "https://keuangan.kontan.co.id/news/bank-ina-perdana-bina-siapkan-private-placement-maksimal-350-juta-saham",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T17:53:59+07:00",
+        "summary": "PT Bank Ina Perdana Tbk (BINA) berencana menerbitkan maksimal 350 juta saham baru melalui skema &#8203;private placement.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "2027 Bakal Jadi Tahun Panas Politik Dunia, 51 Negara Gelar Pemilu",
+        "url": "https://www.cnbcindonesia.com/research/20261203152606-128-790922/2027-bakal-jadi-tahun-panas-politik-dunia-51-negara-gelar-pemilu",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-03T17:50:04+07:00",
+        "summary": "Panggung politik dunia akan diramaikan oleh serangkaian pemilihan umum sepanjang 2027",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Prudential Indonesia Kembangkan Chatbot AI untuk Permudah Layanan Nasabah",
+        "url": "https://keuangan.kontan.co.id/news/prudential-indonesia-kembangkan-chatbot-ai-untuk-permudah-layanan-nasabah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T17:27:48+07:00",
+        "summary": "Prudential Indonesia mengembangkan layanan digital berbasis kecerdasan buatan atau artificial intelligence (AI).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kalender Hari Besar Islam 2027: Isra Mikraj, Lebaran hingga Iduladha",
+        "url": "https://www.cnbcindonesia.com/research/20261203150317-128-790896/kalender-hari-besar-islam-2027-isra-mikraj-lebaran-hingga-iduladha",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-03T17:15:00+07:00",
+        "summary": "Pemerintah menetapkan jadwal libur nasional dan cuti bersama hari besar Islam 2027. Terdapat tujuh hari libur dan empat cuti bersama sepanjang tahun tersebut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Perkuat Bisnis Bancassurance, Zurich Life dan Bank Mayapada Hadirkan ZPP Pro",
+        "url": "https://keuangan.kontan.co.id/news/perkuat-bisnis-bancassurance-zurich-life-dan-bank-mayapada-hadirkan-zpp-pro",
+        "source": "kontan/keuangan",
+        "published": "2026-12-03T16:51:49+07:00",
+        "summary": "Produk ini menawarkan perlindungan jiwa hingga usia 100 tahun serta manfaat tahapan untuk mendukung perencanaan keuangan nasabah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pencairan Klaim 2026 Diramal Dekati Rp68 T, BPJS TK Tegaskan Dana Aman",
+        "url": "https://www.cnbcindonesia.com/market/20261203151515-17-790901/pencairan-klaim-2026-diramal-dekati-rp68-t-bpjs-tk-tegaskan-dana-aman",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T16:50:10+07:00",
+        "summary": "BPJS Ketenagakerjaan mencairkan klaim JKP dan JHT mencapai Rp68 triliun tahun lalu. Tahun ini, pencairan diperkirakan mendekati angka tersebut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Waskita Karya (WSKT) Likuidasi Anak Usaha, Ini Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261203162813-17-790947/waskita-karya--wskt--likuidasi-anak-usaha-ini-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T16:38:13+07:00",
+        "summary": "Waskita Karya resmi membubarkan anak usaha Waskita Bali Mandara karena status dormant. Langkah ini bagian dari strategi restrukturisasi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Cuan Bisnis Layanan Katering dan Logistik Tambang Nikel-Batu Bara",
+        "url": "https://www.cnbcindonesia.com/market/20261203144501-19-790887/video-cuan-bisnis-layanan-katering-logistik-tambang-nikel-batu-bara",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-03T16:20:05+07:00",
+        "summary": "Cuan Bisnis Layanan Katering - Logistik Tambang Nikel hingga Batu Bara di Pedalaman",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "cuan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Adu Kuat Manufaktur ASEAN: RI Melesat, Vietnam Melambat-Filipina Jelek",
+        "url": "https://www.cnbcindonesia.com/research/20261203130624-128-790838/adu-kuat-manufaktur-asean-ri-melesat-vietnam-melambat-filipina-jelek",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-03T16:15:01+07:00",
+        "summary": "Manufaktur Indonesia semakin ekspansif di tengah perlambatan Vietnam dan Malaysia, sementara Filipina dan Myanmar semakin dalam terkontraksi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "melesat"
+        ],
+        "negative_terms": [
+          "melambat",
+          "perlambatan"
+        ]
+      }
+    ]
+  }
+}

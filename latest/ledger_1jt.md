@@ -1,6 +1,6 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261201
-- Modal awal Rp1.000.000; nilai sekarang **Rp994.162** (-0.58%); kas Rp827.662
-- Posisi terbuka 2, order menunggu 2, transaksi selesai 3 (menang 1)
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261202
+- Modal awal Rp1.000.000; nilai sekarang **Rp996.662** (-0.33%); kas Rp827.662
+- Posisi terbuka 2, order menunggu 0, transaksi selesai 3 (menang 1)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
 - Biaya: 0,7% pulang-pergi (asumsi spec, biaya IPOT sebenarnya belum diverifikasi). Tick harga dan pengisian sebagian diabaikan.
@@ -13,9 +13,9 @@
 | 20261113 | MYOR | 1 | 1481.36 | tahan_habis | 1481.36 | 1520.0 | +1.91% |
 | 20261113 | DKFT | 1 | 778.11 | kena_stop | 778.11 | 710.55 | -9.38% |
 | 20261113 | ESSA | 2 | 532.82 | tahan_habis | 532.82 | 520.0 | -3.11% |
-| 20261127 | PWON | 4 | 307.06 | menunggu_isi |  |  |  |
-| 20261127 | AMRT | 1 | 1018.88 | menunggu_isi |  |  |  |
-| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 870.0 | +3.49% |
+| 20261127 | PWON | 4 | 307.06 | tidak_terisi |  |  |  |
+| 20261127 | AMRT | 1 | 1018.88 | tidak_terisi |  |  |  |
+| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 895.0 | +6.49% |
 | 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 795.0 | -1.94% |
 
 ## Pick yang dilewati
@@ -25,3 +25,4 @@
 - 20261118: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261127: ok; BBCA (1 lot melebihi batas 15% modal), INDY (rugi di stop 1 lot melebihi 2% modal), INTP (1 lot melebihi batas 15% modal), UNVR (slot penuh), PANI (slot penuh), ENRG (slot penuh)
 - 20261201: ok; PWON (slot penuh), MAPA (slot penuh), AMRT (slot penuh), PGEO (slot penuh), TOWR (slot penuh), ASII (slot penuh), BBNI (slot penuh), BBCA (slot penuh), PTBA (slot penuh), PTRO (slot penuh), INTP (slot penuh), BMRI (slot penuh), INDY (slot penuh), ICBP (slot penuh), ANTM (slot penuh), PGAS (slot penuh), INDF (slot penuh)
+- 20261202: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
