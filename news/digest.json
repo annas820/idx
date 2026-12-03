@@ -1,36 +1,69 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-02T22:28+07:00",
+ "generated_for": "2026-12-03T22:49+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 513,
- "kept": 127,
- "dropped_noise": 26,
+ "scanned": 497,
+ "kept": 139,
+ "dropped_noise": 25,
  "items": [
   {
-   "published": "2026-12-02T10:05+07:00",
+   "published": "2026-12-03T15:55+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Harga Saham Turun Tajam, BEI Gembok Perdagangan Ekamas Mora (MORA)",
-   "link": "https://www.cnbcindonesia.com/market/20261202095323-17-790348/harga-saham-turun-tajam-bei-gembok-perdagangan-ekamas-mora--mora-",
-   "score": 8,
+   "title": "Tunda Bayar Bunga Obligasi, BEI Lanjut Gembok Saham WIKA",
+   "link": "https://www.cnbcindonesia.com/market/20261203150530-17-790892/tunda-bayar-bunga-obligasi-bei-lanjut-gembok-saham-wika",
+   "score": 11,
    "categories": [
     "kebijakan",
     "pasar",
+    "kurs",
     "emiten"
    ],
    "tickers": [
-    "MORA"
+    "WIKA"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-02T06:20+07:00",
+   "published": "2026-12-03T19:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Asing Beralih Ke SBN, Peringkat Utang Kunci Stabilitas Ekonomi 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261203191612-8-790992/asing-beralih-ke-sbn-peringkat-utang-kunci-stabilitas-ekonomi-2027",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "kurs",
+    "kredit"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T08:05+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Penjelasan Bareskrim-OJK Soal Kasus Goreng Saham DSSA Milik Sinar Mas",
-   "link": "https://www.cnbcindonesia.com/market/20261201172854-17-790218/penjelasan-bareskrim-ojk-soal-kasus-goreng-saham-dssa-milik-sinar-mas",
+   "title": "Bursa Asia Dibuka Menguat, Investor Cermati Arah Suku Bunga The Fed",
+   "link": "https://www.cnbcindonesia.com/market/20261203072206-17-790662/bursa-asia-dibuka-menguat-investor-cermati-arah-suku-bunga-the-fed",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T16:08+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Kasus Manipulasi Saham DSSA Masih Berlanjut, OJK Beri Kabar Terbaru",
+   "link": "https://www.cnbcindonesia.com/market/20261203160354-17-790928/kasus-manipulasi-saham-dssa-masih-berlanjut-ojk-beri-kabar-terbaru",
    "score": 8,
    "categories": [
     "kebijakan",
@@ -44,27 +77,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-01T11:54+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Respons Inflasi: Rupiah Stabil, Surat Utang Dilepas, IHSG Naik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129388/respons-inflasi-rupiah-stabil-surat-utang-dilepas-ihsg-naik",
-   "score": 8,
-   "categories": [
-    "pasar",
-    "kurs",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T11:35+07:00",
+   "published": "2026-12-03T15:25+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "BEI Cecar CUAN, Pertanyakan Aksi Korporasi hingga Gerak Pemegang Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261201113232-17-790039/bei-cecar-cuan-pertanyakan-aksi-korporasi-hingga-gerak-pemegang-saham",
+   "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
    "score": 8,
    "categories": [
     "kebijakan",
@@ -72,9 +89,63 @@
     "emiten"
    ],
    "tickers": [
-    "CUAN"
+    "DSSA"
    ],
    "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T21:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T17:53+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Ina Perdana (BINA) Siapkan Private Placement Maksimal 350 Juta Saham",
+   "link": "https://keuangan.kontan.co.id/news/bank-ina-perdana-bina-siapkan-private-placement-maksimal-350-juta-saham",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BINA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T08:50+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Prediksi IHSG: Waspadai Tekanan Rupiah, Cermati Support 5.300",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129608/prediksi-ihsg-waspadai-tekanan-rupiah-cermati-support-5-300",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
    "also_in": []
   },
   {
@@ -115,56 +186,170 @@
    ]
   },
   {
-   "published": "2026-12-02T09:26+07:00",
+   "published": "2026-12-03T19:19+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Rupiah Melemah dan Suku Bunga Naik, ACA Waspadai Tekanan Asuransi Ritel pada 2027",
+   "link": "https://keuangan.kontan.co.id/news/rupiah-melemah-dan-suku-bunga-naik-aca-waspadai-tekanan-asuransi-ritel-pada-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T16:35+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Tembus Rp18.400/US$, IHSG Ditutup Melemah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129663/rupiah-tembus-rp18-400-us-ihsg-ditutup-melemah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T15:05+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Berikan Relaksasi Penambahan Modal untuk Tujuan Free Float",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129651/ojk-berikan-relaksasi-penambahan-modal-untuk-tujuan-free-float",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T14:23+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Adhi Karya (ADHI) Digugat PKPU, Manajemen Buka Suara",
-   "link": "https://www.cnbcindonesia.com/market/20261202092422-17-790331/adhi-karya--adhi--digugat-pkpu-manajemen-buka-suara",
-   "score": 7,
+   "title": "Update Terbaru Kasus Manipulasi Saham, Ini Kabar Dari OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261203135236-17-790857/update-terbaru-kasus-manipulasi-saham-ini-kabar-dari-ojk",
+   "score": 6,
    "categories": [
-    "kredit",
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T13:31+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Larang BEI Melantai di Bursa Asing",
+   "link": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T11:27+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Tembus Rp18.400/US$, Saham Properti dan Farmasi Gigit Jari",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129629/rupiah-tembus-rp18-400-us-saham-properti-dan-farmasi-gigit-jari",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T10:01+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Investor Asing di Posisi Jual Kala Rupiah Tembus Rp18.400/US$",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129616/investor-asing-di-posisi-jual-kala-rupiah-tembus-rp18-400-us",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T09:06+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Dibuka Hijau Saat Rupiah Tembus Rp18.400/US$",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129609/ihsg-dibuka-hijau-saat-rupiah-tembus-rp18-400-us",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-03T08:37+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Naik Rp10.000, Buyback Lebih Tajam",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129607/harga-emas-antam-hari-ini-naik-rp10-000-buyback-lebih-tajam",
+   "score": 6,
+   "categories": [
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "ADHI"
+    "ANTM"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-01T20:32+07:00",
+   "published": "2026-12-03T06:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "PTPP Divestasi Saham Air Batam Senilai Rp63,5 Miliar",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129461/ptpp-divestasi-saham-air-batam-senilai-rp63-5-miliar",
-   "score": 7,
+   "title": "Wall Street Bervariasi, Bursa Saham Asia Bersiap Menguat Tipis",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129595/wall-street-bervariasi-bursa-saham-asia-bersiap-menguat-tipis",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
+    "global",
+    "pasar"
    ],
-   "tickers": [
-    "PTPP"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-01T11:30+07:00",
+   "published": "2026-12-03T05:13+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Emiten Boy Thohir (ADRO) Akan Bagi Dividen Interim US$350 Juta",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129382/emiten-boy-thohir-adro-akan-bagi-dividen-interim-us-350-juta",
-   "score": 7,
+   "title": "Wall Street Bergerak Variatif, Mulai Beralih dari Saham Teknologi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129591/wall-street-bergerak-variatif-mulai-beralih-dari-saham-teknologi",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
+    "global",
+    "pasar"
    ],
-   "tickers": [
-    "ADRO"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -227,200 +412,28 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
+  }
+ ],
+ "watchlist_hits": [
   {
-   "published": "2026-12-02T13:10+07:00",
+   "published": "2026-12-03T21:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Vale Berambisi Masuk Klub Raksasa Penambang Tembaga Dunia",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129525/vale-berambisi-masuk-klub-raksasa-penambang-tembaga-dunia",
-   "score": 6,
+   "title": "Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6",
+   "score": 7,
    "categories": [
-    "komoditas",
+    "pasar",
     "emiten"
    ],
    "tickers": [
-    "INCO"
+    "AADI"
    ],
    "flags": [
     "watchlist"
    ],
    "also_in": []
   },
-  {
-   "published": "2026-12-02T12:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: IHSG Bergerak Labil dan Rupiah Sentuh Rp 18.400 per Dolar AS",
-   "link": "https://www.cnbcindonesia.com/market/20261202122039-19-790446/video-ihsg-bergerak-labil-rupiah-sentuh-rp-18400-per-dolar-as",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T11:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Lawan OPEC, Irak Bakal Pacu Produksi Minyak dari Operator Asing",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129504/lawan-opec-irak-bakal-pacu-produksi-minyak-dari-operator-asing",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T21:50+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Pelemahan Rupiah dan Kenaikan BI Rate Berpotensi Menekan Asuransi Properti pada 2027",
-   "link": "https://keuangan.kontan.co.id/news/pelemahan-rupiah-dan-kenaikan-bi-rate-berpotensi-menekan-asuransi-properti-pada-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T20:51+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Fitch Beri Rating AAA(idn) Obligasi dan Sukuk Pegadaian, Total Emisi Rp 1,5 Triliun",
-   "link": "https://keuangan.kontan.co.id/news/fitch-beri-rating-aaaidn-obligasi-dan-sukuk-pegadaian-total-emisi-rp-15-triliun",
-   "score": 6,
-   "categories": [
-    "kurs",
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-01T20:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Diminta Tiru Australia Tidak Pidana Finfluencer Goreng Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129448/ojk-diminta-tiru-australia-tidak-pidana-finfluencer-goreng-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T22:28+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Mandiri (BMRI) Siapkan Rp 1 Triliun untuk Lunasi Obligasi Desember 2026",
-   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-bmri-siapkan-rp-1-triliun-untuk-lunasi-obligasi-desember-2026",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T21:27+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BI Rate Naik 125 Basis Poin, BRI Finance Mengaku Belum Naikkan Suku Bunga Kredit",
-   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-125-basis-poin-bri-finance-mengaku-belum-naikkan-suku-bunga-kredit",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T19:55+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Bahlil Mau Izinkan Ekspor Listrik ke Singapura, Tapi Tarif 27 Sen",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129588/bahlil-mau-izinkan-ekspor-listrik-ke-singapura-tapi-tarif-27-sen",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T16:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Vitol: Perang Iran Ciptakan Premi Risiko Berkelanjutan bagi LNG",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129561/vitol-perang-iran-ciptakan-premi-risiko-berkelanjutan-bagi-lng",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T15:50+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Gegara Impor Minyak, Bahlil Ungkap Devisa RI Lenyap Rp500-an T/Tahun",
-   "link": "https://www.cnbcindonesia.com/news/20261202141631-4-790498/gegara-impor-minyak-bahlil-ungkap-devisa-ri-lenyap-rp500-an-t-tahun",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T15:23+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Top! Pertamina NRE Kembali Raih Gold Rating pada ASRRAT 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261202151857-4-790524/top-pertamina-nre-kembali-raih-gold-rating-pada-asrrat-2026",
-   "score": 5,
-   "categories": [
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  }
- ],
- "watchlist_hits": [
   {
    "published": "2026-12-02T13:10+07:00",
    "source": "bloomberg_technoz",
