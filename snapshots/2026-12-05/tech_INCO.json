@@ -1,0 +1,72 @@
+{
+  "schema": "idx.technical.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-04T19:17:14Z",
+  "cached": true,
+  "stale": false,
+  "data": {
+    "symbol": "INCO",
+    "name": "PT Vale Indonesia Tbk",
+    "currency": "IDR",
+    "as_of": "2026-12-03T09:00:00+07:00",
+    "period": "1y",
+    "candles_used": 239,
+    "price": 3770.0,
+    "change_pct_1d": -1.3089005235602094,
+    "change_pct_1w": 10.882352941176471,
+    "change_pct_1m": 20.833333333333336,
+    "change_pct_3m": -23.83838383838384,
+    "high_52w": 7900.0,
+    "low_52w": 2960.0,
+    "moving_averages": {
+      "sma20": 3537.5,
+      "sma50": 3740.6,
+      "sma200": 5065.025,
+      "ema20": 3586.2871124069707,
+      "ema50": 3801.645969957446,
+      "ema200": 4821.1371862093965
+    },
+    "rsi14": 55.84437943900945,
+    "macd": {
+      "line": 3.5910852829351825,
+      "signal": -70.63556046664031,
+      "histogram": 74.2266457495755
+    },
+    "bollinger": {
+      "upper": 3912.566660741794,
+      "middle": 3537.5,
+      "lower": 3162.433339258206,
+      "percent_b": 0.8099449035808323,
+      "bandwidth_pct": 21.205182232751596
+    },
+    "atr14": 201.34067323015174,
+    "volume": {
+      "last": 10880300,
+      "avg20": 15165575,
+      "ratio": 0.7174340570667449
+    },
+    "levels": {
+      "support": [
+        3210.0,
+        3130.0,
+        2960.0
+      ],
+      "resistance": [
+        4560.0,
+        5275.0,
+        5700.0
+      ]
+    },
+    "trend": "sideways",
+    "signal": {
+      "label": "neutral",
+      "score": 0,
+      "reasons": [
+        "moving averages disagree: no clear trend",
+        "RSI 56 is neutral",
+        "MACD above its signal line (bullish momentum)",
+        "price below the 200-day average"
+      ]
+    }
+  }
+}

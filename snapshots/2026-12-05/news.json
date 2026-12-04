@@ -1,0 +1,289 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-04T19:16:41Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "BSI Membidik Nasabah Muda Lewat Layanan Tabungan Emas Digital",
+        "url": "https://keuangan.kontan.co.id/news/bsi-membidik-nasabah-muda-lewat-layanan-tabungan-emas-digital",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T22:39:25+07:00",
+        "summary": "Perencanaan keuangan dapat dimulai dari tujuan yang dekat dengan kehidupan sehari-hari, seperti biaya perjalanan atau mengembangkan hobi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Strategi WOM Finance Perkuat Loyalitas Pelanggan",
+        "url": "https://keuangan.kontan.co.id/news/strategi-wom-finance-perkuat-loyalitas-pelanggan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T22:28:30+07:00",
+        "summary": "WOM Finance terus berinovasi untuk memperkuat loyalitas pelanggan sekaligus memperluas jangkauan pasar di tengah ketatnya persaingan",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BCA Salurkan Kredit Senilai Total Rp8 Miliar bagi 3 Pelaku UMKM",
+        "url": "https://keuangan.kontan.co.id/news/bca-salurkan-kredit-senilai-total-rp8-miliar-bagi-3-pelaku-umkm",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T20:32:03+07:00",
+        "summary": "BCA menyalurkan kredit senilai total Rp 8 miliar bagi 3 pelaku UMKM di sektor industri padat karya yang bergerak di TPT dan mamin.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Inflasi Medis dan Klaim Naik, Prudential Sesuaikan Premi Produk Asuransi Kesehatan",
+        "url": "https://keuangan.kontan.co.id/news/inflasi-medis-dan-klaim-naik-prudential-sesuaikan-premi-produk-asuransi-kesehatan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T20:19:30+07:00",
+        "summary": "Prudential Indonesia melakukan penyesuaian Biaya Asuransi atau Premi pada sejumlah produk asuransi kesehatan pada 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN Andalkan Transaksi Digital untuk Memacu Pendapatan Nonbunga",
+        "url": "https://keuangan.kontan.co.id/news/btn-andalkan-transaksi-digital-untuk-memacu-pendapatan-nonbunga",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T20:06:53+07:00",
+        "summary": "BTN mengandalkan transaksi digital untuk memacu pendapatan nonbunga di tengah penurunan pendapatan bunga bersih.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "penurunan"
+        ]
+      },
+      {
+        "title": "DPLK AXA Mandiri Catat Penerimaan Iuran Mencapai Rp 2,05 Triliun hingga Oktober 2026",
+        "url": "https://keuangan.kontan.co.id/news/dplk-axa-mandiri-catat-penerimaan-iuran-mencapai-rp-205-triliun-hingga-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T19:53:49+07:00",
+        "summary": "DPLK AXA Mandiri mencatat penerimaan iuran mencapai Rp 2,05 triliun hingga Oktober 2026 dari peserta aktif sebanyak 238.774.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "GEGI Sebut Pelemahan Daya Beli Kelas Menengah Berpotensi Menekan Pasar Segmen Ritel",
+        "url": "https://keuangan.kontan.co.id/news/gegi-sebut-pelemahan-daya-beli-kelas-menengah-berpotensi-menekan-pasar-segmen-ritel",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T19:35:03+07:00",
+        "summary": "PT Great Eastern General Insurance Indonesia (GEGI) menyebut pelemahan daya beli kelas menengah berpotensi menekan pasar segmen ritel.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "beli"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Persaingan Bunga Deposito Nasabah Kakap Makin Ketat, Biaya Dana Bank Terancam Naik",
+        "url": "https://keuangan.kontan.co.id/news/persaingan-bunga-deposito-nasabah-kakap-makin-ketat-biaya-dana-bank-terancam-naik",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T19:24:59+07:00",
+        "summary": "Persaingan bunga deposito nasabah kakap makin ketat, biaya dana bank terancam naik. Kondisi ini mencerminkan perebutan likuiditas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Tenang Saja! Seabad Ekonomi Dunia, 93 Tahun Naik Cuma 7 Kali Kontraksi",
+        "url": "https://www.cnbcindonesia.com/research/20261204135932-128-791177/tenang-saja-seabad-ekonomi-dunia-93-tahun-naik-cuma-7-kali-kontraksi",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-04T19:17:56+07:00",
+        "summary": "Dalam 105 tahun terakhir, ekonomi dunia ternyata jauh lebih sering tumbuh dibandingkan mengalami kontraksi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Marak Aksi Korporasi, AAUI: 2027 Jadi Periode Transformasi Industri Asuransi Umum",
+        "url": "https://keuangan.kontan.co.id/news/marak-aksi-korporasi-aaui-2027-jadi-periode-transformasi-industri-asuransi-umum",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T19:15:42+07:00",
+        "summary": "Aksi korporasi asuransi marak dilakukan jelang akhir tahun seperti rencana konsolidasi asuransi umum BUMN hingga pemenuhan ekuitas minimum",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ramai-Ramai Bank Kerek Biaya Admin, Seberapa Besar Efeknya ke Pendapatan Non-Bunga?",
+        "url": "https://keuangan.kontan.co.id/news/ramai-ramai-bank-kerek-biaya-admin-seberapa-besar-efeknya-ke-pendapatan-non-bunga",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T18:44:47+07:00",
+        "summary": "Sejumlah bank mulai menyesuaikan tarif biaya administrasi tabungan dan kartu debit demi menjaga efisiensi operasional ritel.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
+        "url": "https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-04T18:42:01+07:00",
+        "summary": "Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "AAUI Sebut Bisnis Asuransi Rekayasa Dibayangi Kenaikan Klaim dan Penundaan Proyek",
+        "url": "https://keuangan.kontan.co.id/news/aaui-sebut-bisnis-asuransi-rekayasa-dibayangi-kenaikan-klaim-dan-penundaan-proyek",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T18:40:07+07:00",
+        "summary": "AAUI menyebut bisnis asuransi rekayasa masih dibayangi kenaikan klaim dan penundaan proyek terutama yang proyek yang masih perencanaan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN Jajaki Peluang Pembiayaan Properti di New Asia Forum 2026",
+        "url": "https://keuangan.kontan.co.id/news/btn-jajaki-peluang-pembiayaan-properti-di-new-asia-forum-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T18:37:19+07:00",
+        "summary": "BTN menjajaki peluang pembiayaan sektor properti melalui dialog dengan investor dan pelaku industri dalam ajang New Asia Forum (NAF) 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ciputra Life Optimistis Industri Asuransi Jiwa Masih Berpeluang Tumbuh pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/ciputra-life-optimistis-industri-asuransi-jiwa-masih-berpeluang-tumbuh-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T18:24:45+07:00",
+        "summary": "PT Asuransi Ciputra Indonesia (Ciputra Life) memandang prospek industri asuransi jiwa masih memiliki ruang pertumbuhan yang positif pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "pertumbuhan",
+          "positif",
+          "optimistis"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Rupiah Melemah, Asei Waspadai Tekanan Bisnis Asuransi Rekayasa pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/rupiah-melemah-asei-waspadai-tekanan-bisnis-asuransi-rekayasa-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T18:20:24+07:00",
+        "summary": "Asei menganggap pelemahan rupiah berpotensi menekan sektor konstruksi pada 2027, terutama proyek yang bergantung pada impor",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "Modus Eks Dirut Bank Terbongkar, Kredit Diduga Masuk Kantong Pribadi",
+        "url": "https://www.cnbcindonesia.com/market/20261204164839-17-791245/modus-eks-dirut-bank-terbongkar-kredit-diduga-masuk-kantong-pribadi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-04T17:55:39+07:00",
+        "summary": "OJK menyerahkan tersangka FPD dalam kasus dugaan tindak pidana perbankan terkait penyimpangan kredit Rp17,73 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AI Rebut Hati Jomblo, Kini Ikut Tentukan Keputusan CEO",
+        "url": "https://www.cnbcindonesia.com/research/20261127162306-128-789149/ai-rebut-hati-jomblo-kini-ikut-tentukan-keputusan-ceo",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-04T17:45:00+07:00",
+        "summary": "Kehadiran AI mengubah interaksi sosial, dengan aplikasi pendamping semakin populer di AS. ChatGPT jadi aplikasi tercepat capai 1 miliar pengguna aktif bulanan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Perbankan Perluas Layanan Remitansi",
+        "url": "https://keuangan.kontan.co.id/news/perbankan-perluas-layanan-remitansi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T17:15:16+07:00",
+        "summary": "Bank terus mengembangkan layanan remitansi atau pengiriman uang dari dan ke luar negeri seiring meningkatnya kebutuhan transaksi lintas negara.&#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Kian Selektif Menata Jaringan Kantor Cabang",
+        "url": "https://keuangan.kontan.co.id/news/bank-kian-selektif-menata-jaringan-kantor-cabang",
+        "source": "kontan/keuangan",
+        "published": "2026-12-04T17:14:22+07:00",
+        "summary": "Bank kian selektif menata jaringan kantor cabang. Bank tetap membuka kantor cabang di wilayah yang pelaku usaha perlu setoran tunai, kelola kas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

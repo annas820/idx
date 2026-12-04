@@ -1,12 +1,12 @@
 {
  "schema": "clo.ledger.v1",
- "as_of": "20261202",
+ "as_of": "20261203",
  "capital_start": 1000000,
  "cash": 827662,
- "equity": 996662,
- "return_pct": -0.33,
+ "equity": 996162,
+ "return_pct": -0.38,
  "open_positions": 2,
- "pending_orders": 0,
+ "pending_orders": 2,
  "closed_trades": 3,
  "wins": 1,
  "max_drawdown_pct": 1.86,
@@ -14,6 +14,8 @@
   "PWON@20261127",
   "AMRT@20261127",
   "PGEO@20261127",
-  "KLBF@20261127"
+  "KLBF@20261127",
+  "PWON@20261203",
+  "MAPA@20261203"
  ]
 }

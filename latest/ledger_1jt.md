@@ -1,10 +1,10 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261202
-- Modal awal Rp1.000.000; nilai sekarang **Rp996.662** (-0.33%); kas Rp827.662
-- Posisi terbuka 2, order menunggu 0, transaksi selesai 3 (menang 1)
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261203
+- Modal awal Rp1.000.000; nilai sekarang **Rp996.162** (-0.38%); kas Rp827.662
+- Posisi terbuka 2, order menunggu 2, transaksi selesai 3 (menang 1)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
 - Biaya: 0,7% pulang-pergi (asumsi spec, biaya IPOT sebenarnya belum diverifikasi). Tick harga dan pengisian sebagian diabaikan.
-- PERHATIAN: pick dibuat setelah sesi pertama dibuka (nilai dengan catatan): PWON@20261127, AMRT@20261127, PGEO@20261127, KLBF@20261127
+- PERHATIAN: pick dibuat setelah sesi pertama dibuka (nilai dengan catatan): PWON@20261127, AMRT@20261127, PGEO@20261127, KLBF@20261127, PWON@20261203, MAPA@20261203
 
 ## Order dan transaksi
 | Hari sinyal | Saham | Lot | Limit | Status | Masuk | Keluar | Bersih |
@@ -15,8 +15,10 @@
 | 20261113 | ESSA | 2 | 532.82 | tahan_habis | 532.82 | 520.0 | -3.11% |
 | 20261127 | PWON | 4 | 307.06 | tidak_terisi |  |  |  |
 | 20261127 | AMRT | 1 | 1018.88 | tidak_terisi |  |  |  |
-| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 895.0 | +6.49% |
+| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 890.0 | +5.89% |
 | 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 795.0 | -1.94% |
+| 20261203 | PWON | 4 | 318.56 | belum_ada_data |  |  |  |
+| 20261203 | MAPA | 2 | 601.99 | belum_ada_data |  |  |  |
 
 ## Pick yang dilewati
 - 20261113: ok; ASII (1 lot melebihi batas 15% modal), INKP (1 lot melebihi batas 15% modal), SMGR (1 lot melebihi batas 15% modal), BBCA (1 lot melebihi batas 15% modal), PGEO (slot penuh), PGAS (slot penuh), SGER (slot penuh), SSIA (slot penuh), CDIA (slot penuh), KLBF (slot penuh), LSIP (slot penuh)
@@ -26,3 +28,4 @@
 - 20261127: ok; BBCA (1 lot melebihi batas 15% modal), INDY (rugi di stop 1 lot melebihi 2% modal), INTP (1 lot melebihi batas 15% modal), UNVR (slot penuh), PANI (slot penuh), ENRG (slot penuh)
 - 20261201: ok; PWON (slot penuh), MAPA (slot penuh), AMRT (slot penuh), PGEO (slot penuh), TOWR (slot penuh), ASII (slot penuh), BBNI (slot penuh), BBCA (slot penuh), PTBA (slot penuh), PTRO (slot penuh), INTP (slot penuh), BMRI (slot penuh), INDY (slot penuh), ICBP (slot penuh), ANTM (slot penuh), PGAS (slot penuh), INDF (slot penuh)
 - 20261202: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261203: ok; ICBP (slot penuh), AMRT (slot penuh), PGEO (slot penuh), ANTM (slot penuh), ASII (slot penuh), TOWR (slot penuh), TINS (slot penuh), INDF (slot penuh), PTBA (slot penuh), GGRM (slot penuh), BBNI (slot penuh), AALI (slot penuh), AYAM (slot penuh), ESSA (slot penuh), CMRY (slot penuh)

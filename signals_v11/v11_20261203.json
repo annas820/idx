@@ -1,0 +1,543 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261203",
+ "sessions": 37,
+ "signals": [
+  {
+   "symbol": "ASII",
+   "signal_date": "20261203",
+   "close": 5575.0,
+   "atr": 200.57,
+   "limit": 5474.71,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.187,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ANTM",
+   "signal_date": "20261203",
+   "close": 2800.0,
+   "atr": 100.65,
+   "limit": 2749.68,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.225,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BBNI",
+   "signal_date": "20261203",
+   "close": 3620.0,
+   "atr": 93.21,
+   "limit": 3573.4,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.163,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "TINS",
+   "signal_date": "20261203",
+   "close": 3270.0,
+   "atr": 170.9,
+   "limit": 3184.55,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.183,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PTBA",
+   "signal_date": "20261203",
+   "close": 3200.0,
+   "atr": 109.84,
+   "limit": 3145.08,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.179,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "signal_date": "20261203",
+   "close": 7375.0,
+   "atr": 200.66,
+   "limit": 7274.67,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.181,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "signal_date": "20261203",
+   "close": 1055.0,
+   "atr": 48.2,
+   "limit": 1030.9,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.31,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "signal_date": "20261203",
+   "close": 7225.0,
+   "atr": 195.68,
+   "limit": 7127.16,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.314,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GGRM",
+   "signal_date": "20261203",
+   "close": 17400.0,
+   "atr": 592.39,
+   "limit": 17103.8,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.168,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ESSA",
+   "signal_date": "20261203",
+   "close": 530.0,
+   "atr": 22.4,
+   "limit": 518.8,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.115,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "CMRY",
+   "signal_date": "20261203",
+   "close": 4400.0,
+   "atr": 129.39,
+   "limit": 4335.31,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.114,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "signal_date": "20261203",
+   "close": 890.0,
+   "atr": 32.44,
+   "limit": 873.78,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.285,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AALI",
+   "signal_date": "20261203",
+   "close": 9550.0,
+   "atr": 295.46,
+   "limit": 9402.27,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.13,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AYAM",
+   "signal_date": "20261203",
+   "close": 595.0,
+   "atr": 21.42,
+   "limit": 584.29,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.123,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261203",
+   "close": 324.0,
+   "atr": 10.89,
+   "limit": 318.56,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.572,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MAPA",
+   "signal_date": "20261203",
+   "close": 615.0,
+   "atr": 26.02,
+   "limit": 601.99,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.402,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "TOWR",
+   "signal_date": "20261203",
+   "close": 374.0,
+   "atr": 14.84,
+   "limit": 366.58,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.187,
+   "positive_sessions": 3
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "BBRI",
+   "signal_date": "20261203",
+   "close": 3070.0,
+   "atr": 88.27,
+   "limit": 3025.86,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AMMN",
+   "signal_date": "20261203",
+   "close": 3740.0,
+   "atr": 187.62,
+   "limit": 3646.19,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BREN",
+   "signal_date": "20261203",
+   "close": 2800.0,
+   "atr": 212.13,
+   "limit": 2693.94,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "DSSA",
+   "signal_date": "20261203",
+   "close": 610.0,
+   "atr": 51.53,
+   "limit": 584.24,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CTRA",
+   "signal_date": "20261203",
+   "close": 462.0,
+   "atr": 19.12,
+   "limit": 452.44,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ASII",
+   "signal_date": "20261203",
+   "close": 5575.0,
+   "atr": 200.57,
+   "limit": 5474.71,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MTEL",
+   "signal_date": "20261203",
+   "close": 258.0,
+   "atr": 16.84,
+   "limit": 249.58,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "FUTR",
+   "signal_date": "20261203",
+   "close": 182.0,
+   "atr": 15.72,
+   "limit": 174.14,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AVIA",
+   "signal_date": "20261203",
+   "close": 338.0,
+   "atr": 10.91,
+   "limit": 332.54,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "RANS",
+   "signal_date": "20261203",
+   "close": 108.0,
+   "atr": 9.51,
+   "limit": 103.24,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MEDC",
+   "signal_date": "20261203",
+   "close": 1265.0,
+   "atr": 60.54,
+   "limit": 1234.73,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "INET",
+   "signal_date": "20261203",
+   "close": 179.0,
+   "atr": 12.69,
+   "limit": 172.65,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "IRSX",
+   "signal_date": "20261203",
+   "close": 244.0,
+   "atr": 22.01,
+   "limit": 233.0,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TEBE",
+   "signal_date": "20261203",
+   "close": 1690.0,
+   "atr": 148.53,
+   "limit": 1615.74,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TPIA",
+   "signal_date": "20261203",
+   "close": 1425.0,
+   "atr": 96.08,
+   "limit": 1376.96,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TAPG",
+   "signal_date": "20261203",
+   "close": 1730.0,
+   "atr": 53.12,
+   "limit": 1703.44,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BIPI",
+   "signal_date": "20261203",
+   "close": 91.0,
+   "atr": 5.93,
+   "limit": 88.04,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.68,
+ "breadth_1d": 0.44,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.572,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MAPA",
+   "ratio_5d": 0.402,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.314,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.31,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.285,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ANTM",
+   "ratio_5d": 0.225,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.187,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "TOWR",
+   "ratio_5d": 0.187,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "TINS",
+   "ratio_5d": 0.183,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.181,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PTBA",
+   "ratio_5d": 0.179,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "GGRM",
+   "ratio_5d": 0.168,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BBNI",
+   "ratio_5d": 0.163,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AALI",
+   "ratio_5d": 0.13,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.123,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ESSA",
+   "ratio_5d": 0.115,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "CMRY",
+   "ratio_5d": 0.114,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "ok"
+}
