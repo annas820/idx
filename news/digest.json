@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-03T22:49+07:00",
+ "generated_for": "2026-12-04T16:35+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 497,
- "kept": 139,
- "dropped_noise": 25,
+ "scanned": 480,
+ "kept": 161,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-03T15:55+07:00",
@@ -23,6 +23,22 @@
    "tickers": [
     "WIKA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T08:38+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Asia Kompak Menguat, Pasar Cermati Sinyal Suku Bunga The Fed",
+   "link": "https://www.cnbcindonesia.com/market/20261204075321-17-791038/bursa-asia-kompak-menguat-pasar-cermati-sinyal-suku-bunga-the-fed",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -53,6 +69,22 @@
     "kebijakan",
     "global",
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T10:21+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Genjot Free Float Saham, OJK Mau Permudah Private Placement",
+   "link": "https://www.cnbcindonesia.com/market/20261204101116-17-791099/genjot-free-float-saham-ojk-mau-permudah-private-placement",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -90,6 +122,42 @@
    ],
    "tickers": [
     "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T09:55+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "SMCB Berencana Delisting, Saham Disuspensi Sejak Januari 2025",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129710/smcb-berencana-delisting-saham-disuspensi-sejak-januari-2025",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "SMCB"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T09:53+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Gembok Perdagangan Efek SMCB usai Umumkan Rencana Delisting",
+   "link": "https://www.cnbcindonesia.com/market/20261204094241-17-791085/bei-gembok-perdagangan-efek-smcb-usai-umumkan-rencana-delisting",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "SMCB"
    ],
    "flags": [],
    "also_in": []
@@ -149,41 +217,97 @@
    "also_in": []
   },
   {
-   "published": "2026-12-02T14:32+07:00",
+   "published": "2026-12-04T15:10+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Video: Soal Suspensi 5 Saham Belum Dibuka, BEI Bilang Begini",
+   "link": "https://www.cnbcindonesia.com/news/20261203171022-8-790962/video-soal-suspensi-5-saham-belum-dibuka-bei-bilang-begini",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T10:45+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "SMBC (BTPN) Siap Delisting, Ini Daftar Bank yang Hengkang dari Bursa",
-   "link": "https://www.cnbcindonesia.com/market/20261202141249-17-790496/smbc--btpn--siap-delisting-ini-daftar-bank-yang-hengkang-dari-bursa",
-   "score": 7,
+   "title": "BEI Rilis Daftar Terbaru HSC, Kini Ada 386 Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261204102548-17-791102/bei-rilis-daftar-terbaru-hsc-kini-ada-386-saham",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T09:18+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: IHSG Dibuka di Zona Hijau dan Rupiah Menguat ke Rp 18.380 per USD",
+   "link": "https://www.cnbcindonesia.com/market/20261204090724-19-791068/video-ihsg-dibuka-di-zona-hijau-rupiah-menguat-ke-rp-18380-per-usd",
+   "score": 6,
    "categories": [
     "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T08:56+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Dibayangi Pelemahan Rupiah dan Arus Dana Asing",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129701/ihsg-dibayangi-pelemahan-rupiah-dan-arus-dana-asing",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T08:44+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Melonjak, Buyback Lebih Nanjak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129698/harga-emas-antam-hari-ini-melonjak-buyback-lebih-nanjak",
+   "score": 6,
+   "categories": [
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BTPN"
+    "ANTM"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-02T10:50+07:00",
+   "published": "2026-12-04T08:05+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "ESDM Ungkap 3 Sektor Utama buat 200 Juta Ton Batu Bara DMO 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129503/esdm-ungkap-3-sektor-utama-buat-200-juta-ton-batu-bara-dmo-2027",
-   "score": 7,
+   "title": "Investor Asing Lanjut Net Sell Kala Rupiah Tembus Rp18.400/US$",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129690/investor-asing-lanjut-net-sell-kala-rupiah-tembus-rp18-400-us",
+   "score": 6,
    "categories": [
-    "kebijakan",
-    "komoditas"
+    "pasar",
+    "kurs"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-03T19:19+07:00",
@@ -289,129 +413,6 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-03T09:06+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Dibuka Hijau Saat Rupiah Tembus Rp18.400/US$",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129609/ihsg-dibuka-hijau-saat-rupiah-tembus-rp18-400-us",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T08:37+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Naik Rp10.000, Buyback Lebih Tajam",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129607/harga-emas-antam-hari-ini-naik-rp10-000-buyback-lebih-tajam",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T06:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Wall Street Bervariasi, Bursa Saham Asia Bersiap Menguat Tipis",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129595/wall-street-bervariasi-bursa-saham-asia-bersiap-menguat-tipis",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T05:13+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Wall Street Bergerak Variatif, Mulai Beralih dari Saham Teknologi",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129591/wall-street-bergerak-variatif-mulai-beralih-dari-saham-teknologi",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T22:21+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Fitch Beri Rating AAA untuk Obligasi IIF Tahap II Senilai Rp 1,7 Triliun",
-   "link": "https://keuangan.kontan.co.id/news/fitch-beri-rating-aaa-untuk-obligasi-iif-tahap-ii-senilai-rp-17-triliun",
-   "score": 6,
-   "categories": [
-    "kurs",
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menkeu Suahasil Waspadai Kebijakan Moneter AS Kerek Yield SBN",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129582/menkeu-suahasil-waspadai-kebijakan-moneter-as-kerek-yield-sbn",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T18:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Ditutup Melemah, Tertekan Depresiasi Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129586/ihsg-ditutup-melemah-tertekan-depresiasi-rupiah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T15:11+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Investor Asing Terus Jual Surat Utang RI, Ini Sebabnya",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129523/investor-asing-terus-jual-surat-utang-ri-ini-sebabnya",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
@@ -428,25 +429,6 @@
    ],
    "tickers": [
     "AADI"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-02T13:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Vale Berambisi Masuk Klub Raksasa Penambang Tembaga Dunia",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129525/vale-berambisi-masuk-klub-raksasa-penambang-tembaga-dunia",
-   "score": 6,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "INCO"
    ],
    "flags": [
     "watchlist"
