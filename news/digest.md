@@ -1,24 +1,26 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-04T16:35+07:00 WIB | jendela 36 jam | dipindai 480, lolos 161, dibuang sebagai noise 6.
+Berita terbaru: 2026-12-04T22:39+07:00 WIB | jendela 36 jam | dipindai 522, lolos 158, dibuang sebagai noise 6.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
+- **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
 - **7** T3 12-03 21:00 bloomberg_technoz: Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6% [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6>
 
 ## Teratas
 - **11** T3 12-03 15:55 cnbc_indonesia_market: Tunda Bayar Bunga Obligasi, BEI Lanjut Gembok Saham WIKA [WIKA] (kebijakan/pasar/kurs/emiten) <https://www.cnbcindonesia.com/market/20261203150530-17-790892/tunda-bayar-bunga-obligasi-bei-lanjut-gembok-saham-wika>
 - **9** T3 12-04 08:38 cnbc_indonesia_market: Bursa Asia Kompak Menguat, Pasar Cermati Sinyal Suku Bunga The Fed (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261204075321-17-791038/bursa-asia-kompak-menguat-pasar-cermati-sinyal-suku-bunga-the-fed>
 - **9** T3 12-03 19:30 cnbc_indonesia_news: Asing Beralih Ke SBN, Peringkat Utang Kunci Stabilitas Ekonomi 2027 (pasar/kurs/kredit) <https://www.cnbcindonesia.com/news/20261203191612-8-790992/asing-beralih-ke-sbn-peringkat-utang-kunci-stabilitas-ekonomi-2027>
-- **9** T3 12-03 08:05 cnbc_indonesia_market: Bursa Asia Dibuka Menguat, Investor Cermati Arah Suku Bunga The Fed (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261203072206-17-790662/bursa-asia-dibuka-menguat-investor-cermati-arah-suku-bunga-the-fed>
 - **8** T3 12-04 10:21 cnbc_indonesia_market: Genjot Free Float Saham, OJK Mau Permudah Private Placement (kebijakan/pasar/korporasi) <https://www.cnbcindonesia.com/market/20261204101116-17-791099/genjot-free-float-saham-ojk-mau-permudah-private-placement>
 - **8** T3 12-03 16:08 cnbc_indonesia_market: Kasus Manipulasi Saham DSSA Masih Berlanjut, OJK Beri Kabar Terbaru [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261203160354-17-790928/kasus-manipulasi-saham-dssa-masih-berlanjut-ojk-beri-kabar-terbaru>
 - **8** T3 12-03 15:25 cnbc_indonesia_market: Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa>
+- **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
 - **7** T3 12-04 09:55 bloomberg_technoz: SMCB Berencana Delisting, Saham Disuspensi Sejak Januari 2025 [SMCB] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/129710/smcb-berencana-delisting-saham-disuspensi-sejak-januari-2025>
 - **7** T3 12-04 09:53 cnbc_indonesia_market: BEI Gembok Perdagangan Efek SMCB usai Umumkan Rencana Delisting [SMCB] (kebijakan/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261204094241-17-791085/bei-gembok-perdagangan-efek-smcb-usai-umumkan-rencana-delisting>
 - **7** T3 12-03 21:00 bloomberg_technoz: Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6% [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6>
 - **7** T3 12-03 17:53 kontan_keuangan: Bank Ina Perdana (BINA) Siapkan Private Placement Maksimal 350 Juta Saham [BINA] (pasar/korporasi/emiten) <https://keuangan.kontan.co.id/news/bank-ina-perdana-bina-siapkan-private-placement-maksimal-350-juta-saham>
-- **7** T3 12-03 08:50 bloomberg_technoz: Prediksi IHSG: Waspadai Tekanan Rupiah, Cermati Support 5.300 (pasar/kurs; petunjuk) <https://www.bloombergtechnoz.com/detail-news/129608/prediksi-ihsg-waspadai-tekanan-rupiah-cermati-support-5-300>
+- **6** T3 12-04 18:42 cnbc_indonesia_market: Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD (pasar/kurs) <https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd>
+- **6** T3 12-04 16:35 cnbc_indonesia_market: Minggu II Desember Mulai Berkantor di BEI, Nasdaq Siapkan SDM (kebijakan/global) <https://www.cnbcindonesia.com/market/20261204145948-17-791200/minggu-ii-desember-mulai-berkantor-di-bei-nasdaq-siapkan-sdm>
 - **6** T3 12-04 15:10 cnbc_indonesia_news: Video: Soal Suspensi 5 Saham Belum Dibuka, BEI Bilang Begini (kebijakan/pasar) <https://www.cnbcindonesia.com/news/20261203171022-8-790962/video-soal-suspensi-5-saham-belum-dibuka-bei-bilang-begini>
 - **6** T3 12-04 10:45 cnbc_indonesia_market: BEI Rilis Daftar Terbaru HSC, Kini Ada 386 Saham (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261204102548-17-791102/bei-rilis-daftar-terbaru-hsc-kini-ada-386-saham>
 - **6** T3 12-04 09:18 cnbc_indonesia_market: Video: IHSG Dibuka di Zona Hijau dan Rupiah Menguat ke Rp 18.380 per USD (pasar/kurs) <https://www.cnbcindonesia.com/market/20261204090724-19-791068/video-ihsg-dibuka-di-zona-hijau-rupiah-menguat-ke-rp-18380-per-usd>
@@ -31,4 +33,3 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-03 14:23 cnbc_indonesia_market: Update Terbaru Kasus Manipulasi Saham, Ini Kabar Dari OJK (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261203135236-17-790857/update-terbaru-kasus-manipulasi-saham-ini-kabar-dari-ojk>
 - **6** T3 12-03 13:31 cnbc_indonesia_market: OJK Larang BEI Melantai di Bursa Asing (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing>
 - **6** T3 12-03 11:27 bloomberg_technoz: Rupiah Tembus Rp18.400/US$, Saham Properti dan Farmasi Gigit Jari (pasar/kurs) <https://www.bloombergtechnoz.com/detail-news/129629/rupiah-tembus-rp18-400-us-saham-properti-dan-farmasi-gigit-jari>
-- **6** T3 12-03 10:01 bloomberg_technoz: Investor Asing di Posisi Jual Kala Rupiah Tembus Rp18.400/US$ (pasar/kurs) <https://www.bloombergtechnoz.com/detail-news/129616/investor-asing-di-posisi-jual-kala-rupiah-tembus-rp18-400-us>

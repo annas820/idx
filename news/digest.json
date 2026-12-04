@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-04T16:35+07:00",
+ "generated_for": "2026-12-04T22:39+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 480,
- "kept": 161,
+ "scanned": 522,
+ "kept": 158,
  "dropped_noise": 6,
  "items": [
   {
@@ -53,22 +53,6 @@
     "pasar",
     "kurs",
     "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T08:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Asia Dibuka Menguat, Investor Cermati Arah Suku Bunga The Fed",
-   "link": "https://www.cnbcindonesia.com/market/20261203072206-17-790662/bursa-asia-dibuka-menguat-investor-cermati-arah-suku-bunga-the-fed",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
    ],
    "tickers": [],
    "flags": [],
@@ -124,6 +108,25 @@
     "DSSA"
    ],
    "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T18:50+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
    "also_in": []
   },
   {
@@ -200,20 +203,33 @@
    "also_in": []
   },
   {
-   "published": "2026-12-03T08:50+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-04T18:42+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Prediksi IHSG: Waspadai Tekanan Rupiah, Cermati Support 5.300",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129608/prediksi-ihsg-waspadai-tekanan-rupiah-cermati-support-5-300",
-   "score": 7,
+   "title": "Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
+   "link": "https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd",
+   "score": 6,
    "categories": [
     "pasar",
     "kurs"
    ],
    "tickers": [],
-   "flags": [
-    "petunjuk"
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T16:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Minggu II Desember Mulai Berkantor di BEI, Nasdaq Siapkan SDM",
+   "link": "https://www.cnbcindonesia.com/market/20261204145948-17-791200/minggu-ii-desember-mulai-berkantor-di-bei-nasdaq-siapkan-sdm",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
    ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -398,24 +414,28 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-03T10:01+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Investor Asing di Posisi Jual Kala Rupiah Tembus Rp18.400/US$",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129616/investor-asing-di-posisi-jual-kala-rupiah-tembus-rp18-400-us",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
+  {
+   "published": "2026-12-04T18:50+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
   {
    "published": "2026-12-03T21:00+07:00",
    "source": "bloomberg_technoz",
