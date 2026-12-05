@@ -1,31 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-04T22:39+07:00",
+ "generated_for": "2026-12-05T08:35+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 522,
- "kept": 158,
- "dropped_noise": 6,
+ "scanned": 342,
+ "kept": 100,
+ "dropped_noise": 4,
  "items": [
-  {
-   "published": "2026-12-03T15:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Tunda Bayar Bunga Obligasi, BEI Lanjut Gembok Saham WIKA",
-   "link": "https://www.cnbcindonesia.com/market/20261203150530-17-790892/tunda-bayar-bunga-obligasi-bei-lanjut-gembok-saham-wika",
-   "score": 11,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
   {
    "published": "2026-12-04T08:38+07:00",
    "source": "cnbc_indonesia_market",
@@ -37,22 +18,6 @@
     "kebijakan",
     "global",
     "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T19:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Asing Beralih Ke SBN, Peringkat Utang Kunci Stabilitas Ekonomi 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261203191612-8-790992/asing-beralih-ke-sbn-peringkat-utang-kunci-stabilitas-ekonomi-2027",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "kurs",
-    "kredit"
    ],
    "tickers": [],
    "flags": [],
@@ -71,42 +36,6 @@
     "korporasi"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T16:08+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Kasus Manipulasi Saham DSSA Masih Berlanjut, OJK Beri Kabar Terbaru",
-   "link": "https://www.cnbcindonesia.com/market/20261203160354-17-790928/kasus-manipulasi-saham-dssa-masih-berlanjut-ojk-beri-kabar-terbaru",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T15:25+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
-   "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
    "flags": [],
    "also_in": []
   },
@@ -185,20 +114,35 @@
    "also_in": []
   },
   {
-   "published": "2026-12-03T17:53+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-05T08:12+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Bank Ina Perdana (BINA) Siapkan Private Placement Maksimal 350 Juta Saham",
-   "link": "https://keuangan.kontan.co.id/news/bank-ina-perdana-bina-siapkan-private-placement-maksimal-350-juta-saham",
-   "score": 7,
+   "title": "Harga Emas Antam Hari Ini Naik, Buyback Lebih Drastis",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129795/harga-emas-antam-hari-ini-naik-buyback-lebih-drastis",
+   "score": 6,
    "categories": [
-    "pasar",
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BINA"
+    "ANTM"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T07:28+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "2 Faktor Pendorong Bursa AS Melemah Hingga Nasdaq Ditutup -2,6%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129792/2-faktor-pendorong-bursa-as-melemah-hingga-nasdaq-ditutup-2-6",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -326,94 +270,153 @@
    "also_in": []
   },
   {
-   "published": "2026-12-03T19:19+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-04T20:40+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Rupiah Melemah dan Suku Bunga Naik, ACA Waspadai Tekanan Asuransi Ritel pada 2027",
-   "link": "https://keuangan.kontan.co.id/news/rupiah-melemah-dan-suku-bunga-naik-aca-waspadai-tekanan-asuransi-ritel-pada-2027",
-   "score": 6,
+   "title": "Mendag soal Rupiah Tembus Rp18.411: Tingkatkan Ekspor",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129787/mendag-soal-rupiah-tembus-rp18-411-tingkatkan-ekspor",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "kurs"
+    "kurs",
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-03T16:35+07:00",
+   "published": "2026-12-04T19:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Rupiah Tembus Rp18.400/US$, IHSG Ditutup Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129663/rupiah-tembus-rp18-400-us-ihsg-ditutup-melemah",
-   "score": 6,
+   "title": "Kuota Ekspor Sawit 1,9 Juta Ton ke UE Belum Dibagi ke Pengusaha",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129781/kuota-ekspor-sawit-1-9-juta-ton-ke-ue-belum-dibagi-ke-pengusaha",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T17:57+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "DPLK BRI Buka Peluang Integrasi Saham Karyawan dan Dana Pensiun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129778/dplk-bri-buka-peluang-integrasi-saham-karyawan-dan-dana-pensiun",
+   "score": 5,
    "categories": [
     "pasar",
-    "kurs"
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "BBRI"
+   ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-03T15:05+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-04T17:10+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "OJK Berikan Relaksasi Penambahan Modal untuk Tujuan Free Float",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129651/ojk-berikan-relaksasi-penambahan-modal-untuk-tujuan-free-float",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T14:23+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Update Terbaru Kasus Manipulasi Saham, Ini Kabar Dari OJK",
-   "link": "https://www.cnbcindonesia.com/market/20261203135236-17-790857/update-terbaru-kasus-manipulasi-saham-ini-kabar-dari-ojk",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T13:31+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Larang BEI Melantai di Bursa Asing",
-   "link": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T11:27+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Tembus Rp18.400/US$, Saham Properti dan Farmasi Gigit Jari",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129629/rupiah-tembus-rp18-400-us-saham-properti-dan-farmasi-gigit-jari",
-   "score": 6,
+   "title": "Video: Pendapatan Mayoritas Emiten Sawit Naik di Januari-September",
+   "link": "https://www.cnbcindonesia.com/news/20261204151807-8-791207/video-pendapatan-mayoritas-emiten-sawit-naik-di-januari-september",
+   "score": 5,
    "categories": [
     "pasar",
-    "kurs"
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-04T15:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Free Float di Bawah 15%, Deretan Emiten Ini Pilih Delisting Sukarela",
+   "link": "https://www.cnbcindonesia.com/market/20261204144427-17-791194/free-float-di-bawah-15-deretan-emiten-ini-pilih-delisting-sukarela",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T11:46+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Andry Hakim Keluar, Saham Artha Mahiya Investama (AIMS) Anjlok",
+   "link": "https://www.cnbcindonesia.com/market/20261204113620-17-791120/andry-hakim-keluar-saham-artha-mahiya-investama--aims--anjlok",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AIMS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T10:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Tak Masuk Hitungan IHSG Gegara HSC, Ini Kata Bos Abadi Lestari (RLCO)",
+   "link": "https://www.cnbcindonesia.com/market/20261204092339-17-791076/tak-masuk-hitungan-ihsg-gegara-hsc-ini-kata-bos-abadi-lestari--rlco-",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "RLCO"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-04T08:05+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Minyak Sumur Rakyat Aceh Mulai Disalurkan ke Pertamina",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129693/minyak-sumur-rakyat-aceh-mulai-disalurkan-ke-pertamina",
+   "score": 5,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-04T10:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Perkuat Peran Indonesia, BRI Beri Dukungan New Asia Forum 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261204095202-17-791088/perkuat-peran-indonesia-bri-beri-dukungan-new-asia-forum-2026",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   }
  ],
  "watchlist_hits": [
