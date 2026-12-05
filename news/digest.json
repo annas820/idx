@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-05T08:35+07:00",
+ "generated_for": "2026-12-05T17:17+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 342,
- "kept": 100,
- "dropped_noise": 4,
+ "scanned": 373,
+ "kept": 103,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-04T08:38+07:00",
@@ -95,22 +95,18 @@
    "also_in": []
   },
   {
-   "published": "2026-12-03T21:00+07:00",
+   "published": "2026-12-05T09:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6",
-   "score": 7,
+   "title": "Tampilkan Nilai Kurs Rp18.800/US$, Komdigi Ancam Sanksi Google",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129800/tampilkan-nilai-kurs-rp18-800-us-komdigi-ancam-sanksi-google",
+   "score": 6,
    "categories": [
-    "pasar",
-    "emiten"
+    "global",
+    "kurs"
    ],
-   "tickers": [
-    "AADI"
-   ],
-   "flags": [
-    "watchlist"
-   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -426,25 +422,6 @@
    "tier": 3,
    "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat",
    "link": "https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "AADI"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-03T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6",
    "score": 7,
    "categories": [
     "pasar",

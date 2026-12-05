@@ -1,11 +1,10 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-05T08:35+07:00 WIB | jendela 36 jam | dipindai 342, lolos 100, dibuang sebagai noise 4.
+Berita terbaru: 2026-12-05T17:17+07:00 WIB | jendela 36 jam | dipindai 373, lolos 103, dibuang sebagai noise 6.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
 - **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
-- **7** T3 12-03 21:00 bloomberg_technoz: Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6% [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6>
 
 ## Teratas
 - **9** T3 12-04 08:38 cnbc_indonesia_market: Bursa Asia Kompak Menguat, Pasar Cermati Sinyal Suku Bunga The Fed (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261204075321-17-791038/bursa-asia-kompak-menguat-pasar-cermati-sinyal-suku-bunga-the-fed>
@@ -13,7 +12,7 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
 - **7** T3 12-04 09:55 bloomberg_technoz: SMCB Berencana Delisting, Saham Disuspensi Sejak Januari 2025 [SMCB] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/129710/smcb-berencana-delisting-saham-disuspensi-sejak-januari-2025>
 - **7** T3 12-04 09:53 cnbc_indonesia_market: BEI Gembok Perdagangan Efek SMCB usai Umumkan Rencana Delisting [SMCB] (kebijakan/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261204094241-17-791085/bei-gembok-perdagangan-efek-smcb-usai-umumkan-rencana-delisting>
-- **7** T3 12-03 21:00 bloomberg_technoz: Saratoga Beli Saham AADI Rp663 M, Kepemilikan Naik Jadi 18,6% [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129671/saratoga-beli-saham-aadi-rp663-m-kepemilikan-naik-jadi-18-6>
+- **6** T3 12-05 09:20 bloomberg_technoz: Tampilkan Nilai Kurs Rp18.800/US$, Komdigi Ancam Sanksi Google (global/kurs) <https://www.bloombergtechnoz.com/detail-news/129800/tampilkan-nilai-kurs-rp18-800-us-komdigi-ancam-sanksi-google>
 - **6** T3 12-05 08:12 bloomberg_technoz: Harga Emas Antam Hari Ini Naik, Buyback Lebih Drastis [ANTM] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/129795/harga-emas-antam-hari-ini-naik-buyback-lebih-drastis>
 - **6** T3 12-05 07:28 bloomberg_technoz: 2 Faktor Pendorong Bursa AS Melemah Hingga Nasdaq Ditutup -2,6% (global/pasar) <https://www.bloombergtechnoz.com/detail-news/129792/2-faktor-pendorong-bursa-as-melemah-hingga-nasdaq-ditutup-2-6>
 - **6** T3 12-04 18:42 cnbc_indonesia_market: Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD (pasar/kurs) <https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd>
