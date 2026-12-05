@@ -1,28 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-05T17:17+07:00",
+ "generated_for": "2026-12-05T21:20+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 373,
- "kept": 103,
- "dropped_noise": 6,
+ "scanned": 358,
+ "kept": 76,
+ "dropped_noise": 7,
  "items": [
-  {
-   "published": "2026-12-04T08:38+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Asia Kompak Menguat, Pasar Cermati Sinyal Suku Bunga The Fed",
-   "link": "https://www.cnbcindonesia.com/market/20261204075321-17-791038/bursa-asia-kompak-menguat-pasar-cermati-sinyal-suku-bunga-the-fed",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
   {
    "published": "2026-12-04T10:21+07:00",
    "source": "cnbc_indonesia_market",
@@ -36,6 +20,24 @@
     "korporasi"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T18:01+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BBKP Tuntaskan Divestasi 85% Saham KB Bukopin Finance Senilai Rp 339,97 Miliar",
+   "link": "https://keuangan.kontan.co.id/news/bbkp-tuntaskan-divestasi-85-saham-kb-bukopin-finance-senilai-rp-33997-miliar",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBKP"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -203,63 +205,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T09:18+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: IHSG Dibuka di Zona Hijau dan Rupiah Menguat ke Rp 18.380 per USD",
-   "link": "https://www.cnbcindonesia.com/market/20261204090724-19-791068/video-ihsg-dibuka-di-zona-hijau-rupiah-menguat-ke-rp-18380-per-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T08:56+07:00",
+   "published": "2026-12-05T20:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Dibayangi Pelemahan Rupiah dan Arus Dana Asing",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129701/ihsg-dibayangi-pelemahan-rupiah-dan-arus-dana-asing",
-   "score": 6,
+   "title": "Ekspor Dilarang Transit: Potensi Royalti Rp3 T, tetapi Kas Seret",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129814/ekspor-dilarang-transit-potensi-royalti-rp3-t-tetapi-kas-seret",
+   "score": 5,
    "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T08:44+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Melonjak, Buyback Lebih Nanjak",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129698/harga-emas-antam-hari-ini-melonjak-buyback-lebih-nanjak",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T08:05+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Investor Asing Lanjut Net Sell Kala Rupiah Tembus Rp18.400/US$",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129690/investor-asing-lanjut-net-sell-kala-rupiah-tembus-rp18-400-us",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
+    "kebijakan",
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
@@ -377,24 +331,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T08:05+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Minyak Sumur Rakyat Aceh Mulai Disalurkan ke Pertamina",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129693/minyak-sumur-rakyat-aceh-mulai-disalurkan-ke-pertamina",
-   "score": 5,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
    "published": "2026-12-04T10:00+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -413,6 +349,62 @@
    "also_in": [
     "bloomberg_technoz"
    ]
+  },
+  {
+   "published": "2026-12-05T20:12+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Perkuat Pengawasan Market Conduct dan Pelindungan Konsumen",
+   "link": "https://www.cnbcindonesia.com/market/20261205195938-17-791399/ojk-perkuat-pengawasan-market-conduct-dan-pelindungan-konsumen",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T20:05+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Menkeu Resmikan GKN Mamuju usai Rusak Parah Diguncang Gempa",
+   "link": "https://www.cnbcindonesia.com/news/20261205184958-4-791392/menkeu-resmikan-gkn-mamuju-usai-rusak-parah-diguncang-gempa",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T16:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Pesawat F-16 AS Jatuh di Hormuz, Trump Sebut Pilotnya Selamat",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129823/pesawat-f-16-as-jatuh-di-hormuz-trump-sebut-pilotnya-selamat",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T14:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Minat ke Luar Negeri Tak Berkurang Meski Rupiah Melemah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129806/minat-ke-luar-negeri-tak-berkurang-meski-rupiah-melemah",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": [

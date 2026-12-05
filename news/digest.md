@@ -1,14 +1,14 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-05T17:17+07:00 WIB | jendela 36 jam | dipindai 373, lolos 103, dibuang sebagai noise 6.
+Berita terbaru: 2026-12-05T21:20+07:00 WIB | jendela 36 jam | dipindai 358, lolos 76, dibuang sebagai noise 7.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
 - **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
 
 ## Teratas
-- **9** T3 12-04 08:38 cnbc_indonesia_market: Bursa Asia Kompak Menguat, Pasar Cermati Sinyal Suku Bunga The Fed (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261204075321-17-791038/bursa-asia-kompak-menguat-pasar-cermati-sinyal-suku-bunga-the-fed>
 - **8** T3 12-04 10:21 cnbc_indonesia_market: Genjot Free Float Saham, OJK Mau Permudah Private Placement (kebijakan/pasar/korporasi) <https://www.cnbcindonesia.com/market/20261204101116-17-791099/genjot-free-float-saham-ojk-mau-permudah-private-placement>
+- **7** T3 12-05 18:01 kontan_keuangan: BBKP Tuntaskan Divestasi 85% Saham KB Bukopin Finance Senilai Rp 339,97 Miliar [BBKP] (pasar/korporasi/emiten) <https://keuangan.kontan.co.id/news/bbkp-tuntaskan-divestasi-85-saham-kb-bukopin-finance-senilai-rp-33997-miliar>
 - **7** T3 12-04 18:50 bloomberg_technoz: IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat [AADI] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat>
 - **7** T3 12-04 09:55 bloomberg_technoz: SMCB Berencana Delisting, Saham Disuspensi Sejak Januari 2025 [SMCB] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/129710/smcb-berencana-delisting-saham-disuspensi-sejak-januari-2025>
 - **7** T3 12-04 09:53 cnbc_indonesia_market: BEI Gembok Perdagangan Efek SMCB usai Umumkan Rencana Delisting [SMCB] (kebijakan/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261204094241-17-791085/bei-gembok-perdagangan-efek-smcb-usai-umumkan-rencana-delisting>
@@ -19,10 +19,7 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-04 16:35 cnbc_indonesia_market: Minggu II Desember Mulai Berkantor di BEI, Nasdaq Siapkan SDM (kebijakan/global) <https://www.cnbcindonesia.com/market/20261204145948-17-791200/minggu-ii-desember-mulai-berkantor-di-bei-nasdaq-siapkan-sdm>
 - **6** T3 12-04 15:10 cnbc_indonesia_news: Video: Soal Suspensi 5 Saham Belum Dibuka, BEI Bilang Begini (kebijakan/pasar) <https://www.cnbcindonesia.com/news/20261203171022-8-790962/video-soal-suspensi-5-saham-belum-dibuka-bei-bilang-begini>
 - **6** T3 12-04 10:45 cnbc_indonesia_market: BEI Rilis Daftar Terbaru HSC, Kini Ada 386 Saham (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261204102548-17-791102/bei-rilis-daftar-terbaru-hsc-kini-ada-386-saham>
-- **6** T3 12-04 09:18 cnbc_indonesia_market: Video: IHSG Dibuka di Zona Hijau dan Rupiah Menguat ke Rp 18.380 per USD (pasar/kurs) <https://www.cnbcindonesia.com/market/20261204090724-19-791068/video-ihsg-dibuka-di-zona-hijau-rupiah-menguat-ke-rp-18380-per-usd>
-- **6** T3 12-04 08:56 bloomberg_technoz: IHSG Dibayangi Pelemahan Rupiah dan Arus Dana Asing (pasar/kurs) <https://www.bloombergtechnoz.com/detail-news/129701/ihsg-dibayangi-pelemahan-rupiah-dan-arus-dana-asing>
-- **6** T3 12-04 08:44 bloomberg_technoz: Harga Emas Antam Hari Ini Melonjak, Buyback Lebih Nanjak [ANTM] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/129698/harga-emas-antam-hari-ini-melonjak-buyback-lebih-nanjak>
-- **6** T3 12-04 08:05 bloomberg_technoz: Investor Asing Lanjut Net Sell Kala Rupiah Tembus Rp18.400/US$ (pasar/kurs) <https://www.bloombergtechnoz.com/detail-news/129690/investor-asing-lanjut-net-sell-kala-rupiah-tembus-rp18-400-us>
+- **5** T3 12-05 20:00 bloomberg_technoz: Ekspor Dilarang Transit: Potensi Royalti Rp3 T, tetapi Kas Seret (kebijakan/komoditas) <https://www.bloombergtechnoz.com/detail-news/129814/ekspor-dilarang-transit-potensi-royalti-rp3-t-tetapi-kas-seret>
 - **5** T3 12-04 20:40 bloomberg_technoz: Mendag soal Rupiah Tembus Rp18.411: Tingkatkan Ekspor (kurs/komoditas) <https://www.bloombergtechnoz.com/detail-news/129787/mendag-soal-rupiah-tembus-rp18-411-tingkatkan-ekspor>
 - **5** T3 12-04 19:40 bloomberg_technoz: Kuota Ekspor Sawit 1,9 Juta Ton ke UE Belum Dibagi ke Pengusaha (kebijakan/komoditas) <https://www.bloombergtechnoz.com/detail-news/129781/kuota-ekspor-sawit-1-9-juta-ton-ke-ue-belum-dibagi-ke-pengusaha>
 - **5** T3 12-04 17:57 bloomberg_technoz: DPLK BRI Buka Peluang Integrasi Saham Karyawan dan Dana Pensiun [BBRI] (pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/129778/dplk-bri-buka-peluang-integrasi-saham-karyawan-dan-dana-pensiun>
@@ -30,5 +27,8 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-04 15:50 cnbc_indonesia_market: Free Float di Bawah 15%, Deretan Emiten Ini Pilih Delisting Sukarela (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261204144427-17-791194/free-float-di-bawah-15-deretan-emiten-ini-pilih-delisting-sukarela>
 - **5** T3 12-04 11:46 cnbc_indonesia_market: Andry Hakim Keluar, Saham Artha Mahiya Investama (AIMS) Anjlok [AIMS] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261204113620-17-791120/andry-hakim-keluar-saham-artha-mahiya-investama--aims--anjlok>
 - **5** T3 12-04 10:05 cnbc_indonesia_market: Tak Masuk Hitungan IHSG Gegara HSC, Ini Kata Bos Abadi Lestari (RLCO) [RLCO] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261204092339-17-791076/tak-masuk-hitungan-ihsg-gegara-hsc-ini-kata-bos-abadi-lestari--rlco->
-- **5** T3 12-04 08:05 bloomberg_technoz: Minyak Sumur Rakyat Aceh Mulai Disalurkan ke Pertamina (global; terkonfirmasi, juga di cnbc_indonesia_news) <https://www.bloombergtechnoz.com/detail-news/129693/minyak-sumur-rakyat-aceh-mulai-disalurkan-ke-pertamina>
 - **4** T3 12-04 10:00 cnbc_indonesia_market: Perkuat Peran Indonesia, BRI Beri Dukungan New Asia Forum 2026 [BBRI] (emiten; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/market/20261204095202-17-791088/perkuat-peran-indonesia-bri-beri-dukungan-new-asia-forum-2026>
+- **3** T3 12-05 20:12 cnbc_indonesia_market: OJK Perkuat Pengawasan Market Conduct dan Pelindungan Konsumen (kebijakan) <https://www.cnbcindonesia.com/market/20261205195938-17-791399/ojk-perkuat-pengawasan-market-conduct-dan-pelindungan-konsumen>
+- **3** T3 12-05 20:05 cnbc_indonesia_news: Menkeu Resmikan GKN Mamuju usai Rusak Parah Diguncang Gempa (kebijakan) <https://www.cnbcindonesia.com/news/20261205184958-4-791392/menkeu-resmikan-gkn-mamuju-usai-rusak-parah-diguncang-gempa>
+- **3** T3 12-05 16:45 bloomberg_technoz: Pesawat F-16 AS Jatuh di Hormuz, Trump Sebut Pilotnya Selamat (global) <https://www.bloombergtechnoz.com/detail-news/129823/pesawat-f-16-as-jatuh-di-hormuz-trump-sebut-pilotnya-selamat>
+- **3** T3 12-05 14:00 bloomberg_technoz: Minat ke Luar Negeri Tak Berkurang Meski Rupiah Melemah (kurs) <https://www.bloombergtechnoz.com/detail-news/129806/minat-ke-luar-negeri-tak-berkurang-meski-rupiah-melemah>
