@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-06T08:30+07:00",
+ "generated_for": "2026-12-06T17:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 181,
- "kept": 48,
+ "scanned": 229,
+ "kept": 54,
  "dropped_noise": 5,
  "items": [
   {
@@ -99,6 +99,21 @@
    "tickers": [
     "CFIN"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-06T13:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
+   "link": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -261,6 +276,24 @@
    ]
   },
   {
+   "published": "2026-12-06T08:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-Tempe Bakal Naik!",
+   "link": "https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempe-bakal-naik",
+   "score": 5,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
    "published": "2026-12-06T05:21+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -293,17 +326,20 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T20:40+07:00",
+   "published": "2026-12-06T12:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Mendag soal Rupiah Tembus Rp18.411: Tingkatkan Ekspor",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129787/mendag-soal-rupiah-tembus-rp18-411-tingkatkan-ekspor",
-   "score": 5,
+   "title": "Cum Date Dividen Menumpuk Pekan Depan, ADRO hingga UNVR",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129841/cum-date-dividen-menumpuk-pekan-depan-adro-hingga-unvr",
+   "score": 4,
    "categories": [
-    "kurs",
-    "komoditas"
+    "korporasi",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "ADRO",
+    "UNVR"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -390,40 +426,6 @@
    "also_in": [
     "bloomberg_technoz",
     "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-12-05T17:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Kilang Balikpapan Kebakaran, Pertamina Sebut Tak Ada Korban Jiwa",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129827/kilang-balikpapan-kebakaran-pertamina-sebut-tak-ada-korban-jiwa",
-   "score": 4,
-   "categories": [],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news",
-    "kontan_industri"
-   ]
-  },
-  {
-   "published": "2026-12-05T17:11+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Pertamina Pastikan Tak Ada Korban Jiwa di Insiden Kilang Balikpapan",
-   "link": "https://www.cnbcindonesia.com/news/20261205170144-4-791368/pertamina-pastikan-tak-ada-korban-jiwa-di-insiden-kilang-balikpapan",
-   "score": 4,
-   "categories": [],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_industri"
    ]
   }
  ],
