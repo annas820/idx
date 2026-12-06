@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-06T17:00+07:00",
+ "generated_for": "2026-12-06T22:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 229,
- "kept": 54,
- "dropped_noise": 5,
+ "scanned": 237,
+ "kept": 47,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-05T15:53+07:00",
@@ -210,54 +210,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-05T09:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tampilkan Nilai Kurs Rp18.800/US$, Komdigi Ancam Sanksi Google",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129800/tampilkan-nilai-kurs-rp18-800-us-komdigi-ancam-sanksi-google",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-05T08:12+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Naik, Buyback Lebih Drastis",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129795/harga-emas-antam-hari-ini-naik-buyback-lebih-drastis",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-05T07:28+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "2 Faktor Pendorong Bursa AS Melemah Hingga Nasdaq Ditutup -2,6%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129792/2-faktor-pendorong-bursa-as-melemah-hingga-nasdaq-ditutup-2-6",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-06T08:30+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
@@ -427,6 +379,58 @@
     "bloomberg_technoz",
     "cnbc_indonesia_news"
    ]
+  },
+  {
+   "published": "2026-12-05T17:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kilang Balikpapan Kebakaran, Pertamina Sebut Tak Ada Korban Jiwa",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129827/kilang-balikpapan-kebakaran-pertamina-sebut-tak-ada-korban-jiwa",
+   "score": 4,
+   "categories": [],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news",
+    "kontan_industri"
+   ]
+  },
+  {
+   "published": "2026-12-05T17:11+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Pertamina Pastikan Tak Ada Korban Jiwa di Insiden Kilang Balikpapan",
+   "link": "https://www.cnbcindonesia.com/news/20261205170144-4-791368/pertamina-pastikan-tak-ada-korban-jiwa-di-insiden-kilang-balikpapan",
+   "score": 4,
+   "categories": [],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "kontan_industri"
+   ]
+  },
+  {
+   "published": "2026-12-05T12:45+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Lebih dari 6.000 Pelari Ramaikan Astra Half Marathon 2026",
+   "link": "https://industri.kontan.co.id/news/lebih-dari-6000-pelari-ramaikan-astra-half-marathon-2026",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
   }
  ],
  "watchlist_hits": [

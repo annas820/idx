@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-06T17:00+07:00 WIB | jendela 36 jam | dipindai 229, lolos 54, dibuang sebagai noise 5.
+Berita terbaru: 2026-12-06T22:00+07:00 WIB | jendela 36 jam | dipindai 237, lolos 47, dibuang sebagai noise 6.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -20,9 +20,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-05 16:13 kontan_investasi: BEI Siapkan Help Desk untuk Bantu Emiten Penuhi Aturan Free Float 15% (kebijakan/pasar) <https://investasi.kontan.co.id/news/bei-siapkan-help-desk-untuk-bantu-emiten-penuhi-aturan-free-float-15>
 - **6** T3 12-05 16:04 kontan_investasi: BEI Bakal Pakai AI untuk Awasi Perdagangan Saham, Mulai Awal 2027 (kebijakan/pasar) <https://investasi.kontan.co.id/news/bei-bakal-pakai-ai-untuk-awasi-perdagangan-saham-mulai-awal-2027>
 - **6** T3 12-05 15:33 kontan_investasi: Valuasi Saham RI Termurah di Kawasan, Dirut BEI Sebut Saham RI Paling Terdiskon, (kebijakan/pasar) <https://investasi.kontan.co.id/news/valuasi-saham-ri-termurah-di-kawasan-dirut-bei-sebut-saham-ri-paling-terdiskon>
-- **6** T3 12-05 09:20 bloomberg_technoz: Tampilkan Nilai Kurs Rp18.800/US$, Komdigi Ancam Sanksi Google (global/kurs) <https://www.bloombergtechnoz.com/detail-news/129800/tampilkan-nilai-kurs-rp18-800-us-komdigi-ancam-sanksi-google>
-- **6** T3 12-05 08:12 bloomberg_technoz: Harga Emas Antam Hari Ini Naik, Buyback Lebih Drastis [ANTM] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/129795/harga-emas-antam-hari-ini-naik-buyback-lebih-drastis>
-- **6** T3 12-05 07:28 bloomberg_technoz: 2 Faktor Pendorong Bursa AS Melemah Hingga Nasdaq Ditutup -2,6% (global/pasar) <https://www.bloombergtechnoz.com/detail-news/129792/2-faktor-pendorong-bursa-as-melemah-hingga-nasdaq-ditutup-2-6>
 - **5** T3 12-06 08:30 cnbc_indonesia_news: Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-TempeBakal Naik! (kurs; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempebakal-naik>
 - **5** T3 12-06 08:30 cnbc_indonesia_news: Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-Tempe Bakal Naik! (kurs; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempe-bakal-naik>
 - **5** T3 12-06 05:21 kontan_keuangan: Siapkan PUB Baru, BBKP Hentikan Sisa Emisi Obligasi Rp 962,49 Miliar [BBKP] (kurs/emiten) <https://keuangan.kontan.co.id/news/siapkan-pub-baru-bbkp-hentikan-sisa-emisi-obligasi-rp-96249-miliar>
@@ -33,3 +30,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **4** T3 12-06 05:40 kontan_investasi: Clipan Finance (CFIN) Bagikan Dividen Rp 151,41 Miliar Bulan Ini, Cek Jadwalnya [CFIN] (korporasi/emiten) <https://investasi.kontan.co.id/news/clipan-finance-cfin-bagikan-dividen-rp-15141-miliar-bulan-ini-cek-jadwalnya>
 - **4** T3 12-05 19:39 kontan_industri: Pertamina Sebut Penyaluran BBM di Balikpapan Tetap Normal Usai Kebakaran Kilang (; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_news) <https://industri.kontan.co.id/news/pertamina-sebut-penyaluran-bbm-di-balikpapan-tetap-normal-usai-kebakaran-kilang>
 - **4** T3 12-05 18:38 kontan_industri: Pertamina Pastikan Tak Ada Korban Jiwa dalam Kebakaran Kilang Balikpapan (; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_news) <https://industri.kontan.co.id/news/pertamina-pastikan-tak-ada-korban-jiwa-dalam-kebakaran-kilang-balikpapan>
+- **4** T3 12-05 17:15 bloomberg_technoz: Kilang Balikpapan Kebakaran, Pertamina Sebut Tak Ada Korban Jiwa (; terkonfirmasi, juga di cnbc_indonesia_news/kontan_industri) <https://www.bloombergtechnoz.com/detail-news/129827/kilang-balikpapan-kebakaran-pertamina-sebut-tak-ada-korban-jiwa>
+- **4** T3 12-05 17:11 cnbc_indonesia_news: Pertamina Pastikan Tak Ada Korban Jiwa di Insiden Kilang Balikpapan (; terkonfirmasi, juga di bloomberg_technoz/kontan_industri) <https://www.cnbcindonesia.com/news/20261205170144-4-791368/pertamina-pastikan-tak-ada-korban-jiwa-di-insiden-kilang-balikpapan>
+- **4** T3 12-05 12:45 kontan_industri: Lebih dari 6.000 Pelari Ramaikan Astra Half Marathon 2026 [ASII] (emiten; watchlist) <https://industri.kontan.co.id/news/lebih-dari-6000-pelari-ramaikan-astra-half-marathon-2026>
