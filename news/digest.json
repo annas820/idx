@@ -1,25 +1,50 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-05T21:20+07:00",
+ "generated_for": "2026-12-06T08:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 358,
- "kept": 76,
- "dropped_noise": 7,
+ "scanned": 181,
+ "kept": 48,
+ "dropped_noise": 5,
  "items": [
   {
-   "published": "2026-12-04T10:21+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-05T15:53+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Genjot Free Float Saham, OJK Mau Permudah Private Placement",
-   "link": "https://www.cnbcindonesia.com/market/20261204101116-17-791099/genjot-free-float-saham-ojk-mau-permudah-private-placement",
+   "title": "Prospek Saham Batubara 2027: AADI, ITMG, PTBA hingga ADMR Jadi Pilihan Analis",
+   "link": "https://investasi.kontan.co.id/news/prospek-saham-batubara-2027-aadi-itmg-ptba-hingga-admr-jadi-pilihan-analis",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI",
+    "ADMR",
+    "ITMG",
+    "PTBA"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T12:47+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "ASLI Lunasi Denda OJK Rp 2,7 Miliar, Tiga Mantan Direksi Juga Bayar Sanksi",
+   "link": "https://investasi.kontan.co.id/news/asli-lunasi-denda-ojk-rp-27-miliar-tiga-mantan-direksi-juga-bayar-sanksi",
    "score": 8,
    "categories": [
     "kebijakan",
-    "pasar",
-    "korporasi"
+    "global",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "ASLI"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -42,57 +67,130 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T18:50+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-05T14:11+07:00",
+   "source": "kontan_industri",
    "tier": 3,
-   "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat",
+   "title": "ASLI Siapkan Strategi Jaga Likuiditas, Andalkan Dukungan Pemegang Saham Pengendali",
+   "link": "https://industri.kontan.co.id/news/asli-siapkan-strategi-jaga-likuiditas-andalkan-dukungan-pemegang-saham-pengendali",
    "score": 7,
    "categories": [
     "pasar",
+    "makro",
     "emiten"
    ],
    "tickers": [
-    "AADI"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T09:55+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "SMCB Berencana Delisting, Saham Disuspensi Sejak Januari 2025",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129710/smcb-berencana-delisting-saham-disuspensi-sejak-januari-2025",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "SMCB"
+    "ASLI"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-04T09:53+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-05T13:18+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "BEI Gembok Perdagangan Efek SMCB usai Umumkan Rencana Delisting",
-   "link": "https://www.cnbcindonesia.com/market/20261204094241-17-791085/bei-gembok-perdagangan-efek-smcb-usai-umumkan-rencana-delisting",
+   "title": "Dividend Yield Tembus 11%, Ini Jadwal Pembagian Dividen Clipan Finance (CFIN)",
+   "link": "https://investasi.kontan.co.id/news/dividend-yield-tembus-11-ini-jadwal-pembagian-dividen-clipan-finance-cfin",
    "score": 7,
    "categories": [
-    "kebijakan",
+    "kurs",
     "korporasi",
     "emiten"
    ],
    "tickers": [
-    "SMCB"
+    "CFIN"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T17:49+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Rupiah Diprediksi Masih Tertekan Pekan Depan, Cermati Sentimen The Fed",
+   "link": "https://investasi.kontan.co.id/news/rupiah-diprediksi-masih-tertekan-pekan-depan-cermati-sentimen-the-fed",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T16:25+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "BEI Sebut Tim Nasdaq Mulai Berkantor di Jakarta Pekan Kedua Desember",
+   "link": "https://investasi.kontan.co.id/news/bei-sebut-tim-nasdaq-mulai-berkantor-di-jakarta-pekan-kedua-desember",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T16:24+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Produksi Nikel Dipangkas pada 2027, Ini Rekomendasi Saham Pilihan Mirae",
+   "link": "https://investasi.kontan.co.id/news/produksi-nikel-dipangkas-pada-2027-ini-rekomendasi-saham-pilihan-mirae",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T16:13+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "BEI Siapkan Help Desk untuk Bantu Emiten Penuhi Aturan Free Float 15%",
+   "link": "https://investasi.kontan.co.id/news/bei-siapkan-help-desk-untuk-bantu-emiten-penuhi-aturan-free-float-15",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T16:04+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "BEI Bakal Pakai AI untuk Awasi Perdagangan Saham, Mulai Awal 2027",
+   "link": "https://investasi.kontan.co.id/news/bei-bakal-pakai-ai-untuk-awasi-perdagangan-saham-mulai-awal-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T15:33+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Valuasi Saham RI Termurah di Kawasan, Dirut BEI Sebut Saham RI Paling Terdiskon,",
+   "link": "https://investasi.kontan.co.id/news/valuasi-saham-ri-termurah-di-kawasan-dirut-bei-sebut-saham-ri-paling-terdiskon",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -145,62 +243,37 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T18:42+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-06T08:30+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Video: Akhir Pekan IHSG Melemah dan Rupiah Tertahan di Rp 18.400 per USD",
-   "link": "https://www.cnbcindonesia.com/market/20261204181313-19-791272/video-akhir-pekan-ihsg-melemah-rupiah-tertahan-di-rp-18400-per-usd",
-   "score": 6,
+   "title": "Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-TempeBakal Naik!",
+   "link": "https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempebakal-naik",
+   "score": 5,
    "categories": [
-    "pasar",
     "kurs"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   },
   {
-   "published": "2026-12-04T16:35+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-06T05:21+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Minggu II Desember Mulai Berkantor di BEI, Nasdaq Siapkan SDM",
-   "link": "https://www.cnbcindonesia.com/market/20261204145948-17-791200/minggu-ii-desember-mulai-berkantor-di-bei-nasdaq-siapkan-sdm",
-   "score": 6,
+   "title": "Siapkan PUB Baru, BBKP Hentikan Sisa Emisi Obligasi Rp 962,49 Miliar",
+   "link": "https://keuangan.kontan.co.id/news/siapkan-pub-baru-bbkp-hentikan-sisa-emisi-obligasi-rp-96249-miliar",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "global"
+    "kurs",
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T15:10+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Soal Suspensi 5 Saham Belum Dibuka, BEI Bilang Begini",
-   "link": "https://www.cnbcindonesia.com/news/20261203171022-8-790962/video-soal-suspensi-5-saham-belum-dibuka-bei-bilang-begini",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
+   "tickers": [
+    "BBKP"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T10:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Rilis Daftar Terbaru HSC, Kini Ada 386 Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261204102548-17-791102/bei-rilis-daftar-terbaru-hsc-kini-ada-386-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -235,192 +308,161 @@
    "also_in": []
   },
   {
-   "published": "2026-12-04T19:40+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-06T07:59+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Kuota Ekspor Sawit 1,9 Juta Ton ke UE Belum Dibagi ke Pengusaha",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129781/kuota-ekspor-sawit-1-9-juta-ton-ke-ue-belum-dibagi-ke-pengusaha",
-   "score": 5,
+   "title": "Daftar Terbaru Harga Emas Batangan Antam, Minggu (6/12): Tetap Rp 2.540.000 Per Gram",
+   "link": "https://investasi.kontan.co.id/news/daftar-terbaru-harga-emas-batangan-antam-minggu-612-tetap-rp-2540000-per-gram",
+   "score": 4,
    "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T17:57+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "DPLK BRI Buka Peluang Integrasi Saham Karyawan dan Dana Pensiun",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129778/dplk-bri-buka-peluang-integrasi-saham-karyawan-dan-dana-pensiun",
-   "score": 5,
-   "categories": [
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BBRI"
+    "ANTM"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-04T17:10+07:00",
+   "published": "2026-12-06T06:55+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Jadwal Pembayaran Dividen Interim Unilever (UNVR), Cum Date 11 Desember",
+   "link": "https://investasi.kontan.co.id/news/jadwal-pembayaran-dividen-interim-unilever-unvr-cum-date-11-desember",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "UNVR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-06T05:40+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Clipan Finance (CFIN) Bagikan Dividen Rp 151,41 Miliar Bulan Ini, Cek Jadwalnya",
+   "link": "https://investasi.kontan.co.id/news/clipan-finance-cfin-bagikan-dividen-rp-15141-miliar-bulan-ini-cek-jadwalnya",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "CFIN"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-05T19:39+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Pertamina Sebut Penyaluran BBM di Balikpapan Tetap Normal Usai Kebakaran Kilang",
+   "link": "https://industri.kontan.co.id/news/pertamina-sebut-penyaluran-bbm-di-balikpapan-tetap-normal-usai-kebakaran-kilang",
+   "score": 4,
+   "categories": [],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-05T18:38+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Pertamina Pastikan Tak Ada Korban Jiwa dalam Kebakaran Kilang Balikpapan",
+   "link": "https://industri.kontan.co.id/news/pertamina-pastikan-tak-ada-korban-jiwa-dalam-kebakaran-kilang-balikpapan",
+   "score": 4,
+   "categories": [],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-05T17:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kilang Balikpapan Kebakaran, Pertamina Sebut Tak Ada Korban Jiwa",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129827/kilang-balikpapan-kebakaran-pertamina-sebut-tak-ada-korban-jiwa",
+   "score": 4,
+   "categories": [],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news",
+    "kontan_industri"
+   ]
+  },
+  {
+   "published": "2026-12-05T17:11+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Video: Pendapatan Mayoritas Emiten Sawit Naik di Januari-September",
-   "link": "https://www.cnbcindonesia.com/news/20261204151807-8-791207/video-pendapatan-mayoritas-emiten-sawit-naik-di-januari-september",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "komoditas"
-   ],
+   "title": "Pertamina Pastikan Tak Ada Korban Jiwa di Insiden Kilang Balikpapan",
+   "link": "https://www.cnbcindonesia.com/news/20261205170144-4-791368/pertamina-pastikan-tak-ada-korban-jiwa-di-insiden-kilang-balikpapan",
+   "score": 4,
+   "categories": [],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T15:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Free Float di Bawah 15%, Deretan Emiten Ini Pilih Delisting Sukarela",
-   "link": "https://www.cnbcindonesia.com/market/20261204144427-17-791194/free-float-di-bawah-15-deretan-emiten-ini-pilih-delisting-sukarela",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
+   "flags": [
+    "terkonfirmasi"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
+   "also_in": [
+    "bloomberg_technoz",
+    "kontan_industri"
+   ]
+  }
+ ],
+ "watchlist_hits": [
   {
-   "published": "2026-12-04T11:46+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-05T15:53+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Andry Hakim Keluar, Saham Artha Mahiya Investama (AIMS) Anjlok",
-   "link": "https://www.cnbcindonesia.com/market/20261204113620-17-791120/andry-hakim-keluar-saham-artha-mahiya-investama--aims--anjlok",
-   "score": 5,
+   "title": "Prospek Saham Batubara 2027: AADI, ITMG, PTBA hingga ADMR Jadi Pilihan Analis",
+   "link": "https://investasi.kontan.co.id/news/prospek-saham-batubara-2027-aadi-itmg-ptba-hingga-admr-jadi-pilihan-analis",
+   "score": 9,
    "categories": [
     "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "AIMS"
+    "AADI",
+    "ADMR",
+    "ITMG",
+    "PTBA"
    ],
-   "flags": [],
+   "flags": [
+    "watchlist"
+   ],
    "also_in": []
   },
   {
-   "published": "2026-12-04T10:05+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-05T12:45+07:00",
+   "source": "kontan_industri",
    "tier": 3,
-   "title": "Tak Masuk Hitungan IHSG Gegara HSC, Ini Kata Bos Abadi Lestari (RLCO)",
-   "link": "https://www.cnbcindonesia.com/market/20261204092339-17-791076/tak-masuk-hitungan-ihsg-gegara-hsc-ini-kata-bos-abadi-lestari--rlco-",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "RLCO"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-04T10:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Perkuat Peran Indonesia, BRI Beri Dukungan New Asia Forum 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261204095202-17-791088/perkuat-peran-indonesia-bri-beri-dukungan-new-asia-forum-2026",
+   "title": "Lebih dari 6.000 Pelari Ramaikan Astra Half Marathon 2026",
+   "link": "https://industri.kontan.co.id/news/lebih-dari-6000-pelari-ramaikan-astra-half-marathon-2026",
    "score": 4,
    "categories": [
     "emiten"
    ],
    "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-05T20:12+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Perkuat Pengawasan Market Conduct dan Pelindungan Konsumen",
-   "link": "https://www.cnbcindonesia.com/market/20261205195938-17-791399/ojk-perkuat-pengawasan-market-conduct-dan-pelindungan-konsumen",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-05T20:05+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu Resmikan GKN Mamuju usai Rusak Parah Diguncang Gempa",
-   "link": "https://www.cnbcindonesia.com/news/20261205184958-4-791392/menkeu-resmikan-gkn-mamuju-usai-rusak-parah-diguncang-gempa",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-05T16:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pesawat F-16 AS Jatuh di Hormuz, Trump Sebut Pilotnya Selamat",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129823/pesawat-f-16-as-jatuh-di-hormuz-trump-sebut-pilotnya-selamat",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-05T14:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Minat ke Luar Negeri Tak Berkurang Meski Rupiah Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129806/minat-ke-luar-negeri-tak-berkurang-meski-rupiah-melemah",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  }
- ],
- "watchlist_hits": [
-  {
-   "published": "2026-12-04T18:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129786/ihsg-fluktuatif-turun-tipis-0-05-saham-aadi-jadi-pemberat",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "AADI"
+    "ASII"
    ],
    "flags": [
     "watchlist"
