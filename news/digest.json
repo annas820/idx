@@ -1,12 +1,156 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-07T08:45+07:00",
+ "generated_for": "2026-12-07T18:12+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 162,
- "kept": 39,
- "dropped_noise": 2,
+ "scanned": 379,
+ "kept": 94,
+ "dropped_noise": 6,
  "items": [
+  {
+   "published": "2026-12-07T16:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Selidiki 21 Investor Kuasai 85% Perdagangan Saham BSML",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129931/bei-selidiki-21-investor-kuasai-85-perdagangan-saham-bsml",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BSML"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T15:56+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Bongkar Transaksi Saham BSML, 21 Investor Terlibat",
+   "link": "https://www.cnbcindonesia.com/market/20261207155414-17-791723/bei-bongkar-transaksi-saham-bsml-21-investor-terlibat",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BSML"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T09:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Naik di Awal 'Pekan The Fed'",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129881/harga-emas-antam-naik-di-awal-pekan-the-fed",
+   "score": 7,
+   "categories": [
+    "global",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T18:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Bos BEI: 77% Perusahaan di Bursa Cetak Untung",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129946/bos-bei-77-perusahaan-di-bursa-cetak-untung",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T17:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Bos BEI Jawab Soal Transparansi Bursa, Penilaian SdanP DJI dan MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261207160233-19-791729/video-bos-bei-jawab-soal-transparansi-bursa-penilaian-sp-dji-msci",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T16:49+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Beri Sanksi Pembatasan Kegiatan Usaha kepada PT Kokonut Pialang Asuransi",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-sanksi-pembatasan-kegiatan-usaha-kepada-pt-kokonut-pialang-asuransi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T14:42+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bos BEI Pede Bursa RI Bersaing di Asia, Fundamental Kuat Valuasi Murah",
+   "link": "https://www.cnbcindonesia.com/market/20261207143224-17-791698/bos-bei-pede-bursa-ri-bersaing-di-asia-fundamental-kuat-valuasi-murah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T11:39+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Yield SBN Dekati 8%, Investor Asing Serbu RI-Bawa Duit Rp167 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261207113808-17-791624/yield-sbn-dekati-8-investor-asing-serbu-ri-bawa-duit-rp167-triliun",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T09:25+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Ekonom: Menkeu Punya 3 Instrumen untuk Bantu Stabilkan Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129884/ekonom-menkeu-punya-3-instrumen-untuk-bantu-stabilkan-rupiah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-07T08:30+07:00",
    "source": "cnbc_indonesia_market",
@@ -68,6 +212,189 @@
    "also_in": []
   },
   {
+   "published": "2026-12-07T17:40+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Nobu Siapkan Buyback Saham Rp 50 Miliar hingga Maret 2027",
+   "link": "https://keuangan.kontan.co.id/news/bank-nobu-siapkan-buyback-saham-rp-50-miliar-hingga-maret-2027",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T16:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Denda Miliaran ALMI, Ini Deretan Pelanggarannya",
+   "link": "https://www.cnbcindonesia.com/market/20261207152546-17-791713/ojk-denda-miliaran-almi-ini-deretan-pelanggarannya",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "ALMI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T13:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BRPT & BRMS Lanjut Melemah Usai Keluar dari MSCI Global Standard",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129912/brpt-brms-lanjut-melemah-usai-keluar-dari-msci-global-standard",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BRMS",
+    "BRPT"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T12:38+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BI-Kemenkeu Kompak! Rupiah, Likuiditas hingga Inflasi Dibahas Bersama",
+   "link": "https://www.cnbcindonesia.com/market/20261207123423-17-791649/bi-kemenkeu-kompak-rupiah-likuiditas-hingga-inflasi-dibahas-bersama",
+   "score": 5,
+   "categories": [
+    "kurs",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T12:19+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Harga Saham Menguat Tajam, Permata Bank (BNLI) Buka Suara",
+   "link": "https://keuangan.kontan.co.id/news/harga-saham-menguat-tajam-permata-bank-bnli-buka-suara",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BNLI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T12:05+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Siap-Siap Smelter Cs Gak Akan Dapat Batu Bara Harga Patokan DMO",
+   "link": "https://www.cnbcindonesia.com/news/20261207101933-4-791596/siap-siap-smelter-cs-gak-akan-dapat-batu-bara-harga-patokan-dmo",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T10:43+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Didenda OJK Gegara Transaksi Afiliasi, Ini Profil GOOD dan MARK",
+   "link": "https://www.cnbcindonesia.com/market/20261207103318-17-791599/didenda-ojk-gegara-transaksi-afiliasi-ini-profil-good-dan-mark",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "GOOD",
+    "MARK"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T10:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Emiten Haji Isam (TEBE) Ekspansi Pelabuhan di Muara Jawa",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129893/emiten-haji-isam-tebe-ekspansi-pelabuhan-di-muara-jawa",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "TEBE"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T10:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "5 Emiten Cum Date Dividen Pekan Ini, Catat Jadwalnya!",
+   "link": "https://www.cnbcindonesia.com/market/20261207094654-17-791577/5-emiten-cum-date-dividen-pekan-ini-catat-jadwalnya",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T09:12+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Dibuka Menguat ke Rp18.392/US$",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129882/rupiah-dibuka-menguat-ke-rp18-392-us",
+   "score": 5,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-07T09:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Rupiah Dibuka Menguat, Dolar AS Turun ke Rp18.360",
+   "link": "https://www.cnbcindonesia.com/market/20261207085827-17-791563/rupiah-dibuka-menguat-dolar-as-turun-ke-rp18360",
+   "score": 5,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
    "published": "2026-12-07T08:44+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -82,315 +409,6 @@
     "BRPT",
     "MEDC"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Akhir Tahun Ada 7 Perusahaan Antre IPO, 3 Calon Emiten Beraset Jumbo",
-   "link": "https://www.cnbcindonesia.com/market/20261207054816-17-791533/akhir-tahun-ada-7-perusahaan-antre-ipo-3-calon-emiten-beraset-jumbo",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-06T08:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-TempeBakal Naik!",
-   "link": "https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempebakal-naik",
-   "score": 5,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-06T08:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Rupiah Terus Melemah ke Rp18.400/US$, Harga Tahu-Tempe Bakal Naik!",
-   "link": "https://www.cnbcindonesia.com/news/20261206070746-4-791411/rupiah-terus-melemah-ke-rp18400-us--harga-tahu-tempe-bakal-naik",
-   "score": 5,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-06T05:21+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Siapkan PUB Baru, BBKP Hentikan Sisa Emisi Obligasi Rp 962,49 Miliar",
-   "link": "https://keuangan.kontan.co.id/news/siapkan-pub-baru-bbkp-hentikan-sisa-emisi-obligasi-rp-96249-miliar",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "BBKP"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T08:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rangkuman Rekomendasi Saham Hari Ini, 7 Desember 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129877/rangkuman-rekomendasi-saham-hari-ini-7-desember-2026",
-   "score": 4,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Sebelum Bertransaksi, Simak Prediksi IHSG Hari Ini",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129866/sebelum-bertransaksi-simak-prediksi-ihsg-hari-ini",
-   "score": 4,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-06T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Cum Date Dividen Menumpuk Pekan Depan, ADRO hingga UNVR",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129841/cum-date-dividen-menumpuk-pekan-depan-adro-hingga-unvr",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "ADRO",
-    "UNVR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-06T07:59+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Daftar Terbaru Harga Emas Batangan Antam, Minggu (6/12): Tetap Rp 2.540.000 Per Gram",
-   "link": "https://investasi.kontan.co.id/news/daftar-terbaru-harga-emas-batangan-antam-minggu-612-tetap-rp-2540000-per-gram",
-   "score": 4,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-06T06:55+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Jadwal Pembayaran Dividen Interim Unilever (UNVR), Cum Date 11 Desember",
-   "link": "https://investasi.kontan.co.id/news/jadwal-pembayaran-dividen-interim-unilever-unvr-cum-date-11-desember",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "UNVR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-06T05:40+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Clipan Finance (CFIN) Bagikan Dividen Rp 151,41 Miliar Bulan Ini, Cek Jadwalnya",
-   "link": "https://investasi.kontan.co.id/news/clipan-finance-cfin-bagikan-dividen-rp-15141-miliar-bulan-ini-cek-jadwalnya",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "CFIN"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T08:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Konflik Timur Tengah Berlanjut, Harga Minyak Bergerak Stabil",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129875/konflik-timur-tengah-berlanjut-harga-minyak-bergerak-stabil",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T08:13+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menanti Data Devisa, ke Mana Arah Rupiah Hari Ini?",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129876/menanti-data-devisa-ke-mana-arah-rupiah-hari-ini",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T07:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Serangan Balasan Berlanjut, Drone Houthi Hantam Menara di Riyadh",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129872/serangan-balasan-berlanjut-drone-houthi-hantam-menara-di-riyadh",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T07:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Australia Bersiap Hentikan Sementara Siklus Kenaikan Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129871/australia-bersiap-hentikan-sementara-siklus-kenaikan-suku-bunga",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T07:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Meski IHSG Naik 1,3% Selama Sepekan, Tapi 10 Asing Lepas 10 Saham Ini",
-   "link": "https://www.cnbcindonesia.com/market/20261207060659-17-791536/meski-ihsg-naik-13-selama-sepekan-tapi-10-asing-lepas-10-saham-ini",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T07:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pejabat ECB Sebut Kenaikan Suku Bunga Desember Mungkin Diperlukan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129869/pejabat-ecb-sebut-kenaikan-suku-bunga-desember-mungkin-diperlukan",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini",
-   "link": "https://www.cnbcindonesia.com/market/20261207060155-17-791535/transaksi-harian-naik-233-selama-sepekan-asing-borong-10-saham-ini",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Potret Chaos di Ibu Kota, Perang Saudara Arab Makin Panas",
-   "link": "https://www.cnbcindonesia.com/news/20261206201324-7-791510/potret-chaos-di-ibu-kota-perang-saudara-arab-makin-panas",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tekanan Saham AI Berlanjut, Bursa Asia Berpotensi Dibuka Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129868/tekanan-saham-ai-berlanjut-bursa-asia-berpotensi-dibuka-melemah",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T06:03+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bukan Iran, Jet Tempur F-16 AS Korban Salah Sasaran Pesawat Sendiri",
-   "link": "https://www.cnbcindonesia.com/news/20261207055819-4-791534/bukan-iran-jet-tempur-f-16-as-korban-salah-sasaran-pesawat-sendiri",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   }
