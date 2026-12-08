@@ -64,6 +64,9 @@ Gambaran besar dulu, detail jika diminta. Jujur, beri peringatan dini.
 - Aturan di `ledger/RULES.md` (beku). Setiap kali Bos mengunggah dan meminta laporan: proses data, jalankan `ledger.py`, COMMIT dan push file `ledger/picks/` dan `latest/ledger_1jt.*` saat itu juga (cap waktu pick harus sebelum sesi bursa berikutnya), baru laporkan dari `latest/ledger_1jt.md`.
 - Laporkan apa adanya: nilai buku, posisi, order, pick yang dilewati beserta alasan, tanda "terlambat". Di bawah 20 hari sinyal tanpa klaim.
 
+## Buku kedua "pilihan Clo" (diskresi, sejak 8 Des)
+- Aturan di `ledger_clo/RULES.md`. Setelah memproses unggahan sore (atau "pagi clo" sebelum bursa buka): cari berita, tulis pick atau tanpa pick lewat `ledger_clo.py pick` (spec.json), jalankan `ledger_clo.py report`, commit dan push, lalu laporkan KEDUA buku. Bila gerbang tertutup, catat tanpa pick. Jangan isi hari yang terlewat.
+
 ## Kejujuran data
 - Belum terbukti ada keunggulan. Backtest lama: tidak ada strategi stabil positif. Sebut ini bila relevan.
 - idx.co.id memblokir jaringan cloud: arus asing resmi dan daftar indeks tidak tersedia. Pakai ringkasan broker IPOT sebagai pengganti dan katakan batasnya.
