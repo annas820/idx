@@ -1,0 +1,281 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-08T21:59:06Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "OJK Beri Sanksi kepada 18 Multifinance dan 13 Fintech Lending pada November 2026",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-sanksi-kepada-18-multifinance-dan-13-fintech-lending-pada-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T04:30:00+07:00",
+        "summary": "OJK berikan sanksi administratif kepada 18 multifinance, 10 perusahaan modal ventura, serta 13 fintech P2P lending selama November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "6 Perusahaan Pembiayaan Belum Penuhi Ekuitas Minimum Rp 100 Miliar per Oktober 2026",
+        "url": "https://keuangan.kontan.co.id/news/6-perusahaan-pembiayaan-belum-penuhi-ekuitas-minimum-rp-100-miliar-per-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T04:00:15+07:00",
+        "summary": "OJK catat 6 dari 144 perusahaan pembiayaan masih belum memenuhi ketentuan kewajiban ekuitas minimum Rp 100 miliar hingga akhir Oktober 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "IFG Pacu Transformasi dan Tata Kelola Asuransi dan Penjaminan",
+        "url": "https://keuangan.kontan.co.id/news/ifg-pacu-transformasi-dan-tata-kelola-asuransi-dan-penjaminan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T22:53:44+07:00",
+        "summary": "IFG memperketat tata kelola agen dan broker demi membangun industri asuransi yang lebih transparan, profesional, dan berintegritas",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Aset BUS Makin Dominan, Perbankan Pacu Kesiapan Spin-Off UUS Menuju 2027",
+        "url": "https://keuangan.kontan.co.id/news/aset-bus-makin-dominan-perbankan-pacu-kesiapan-spin-off-uus-menuju-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T22:06:57+07:00",
+        "summary": "Sejumlah bank mulai memacu kesiapan permodalan dan operasional untuk mengeksekusi pemisahan (spin-off) UUS menuju 2027 sesuai peta jalan OJK",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ciputra Life Terapkan Sejumlah Strategi Ini Guna Mendorong Kinerja pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/ciputra-life-terapkan-sejumlah-strategi-ini-guna-mendorong-kinerja-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:56:03+07:00",
+        "summary": "Ciputra Life menerapkan sejumlah srategi ini guna dorong kinerja pada 2027. Salah satunya fokus penguatan kemitraan &peningkatan kualitas layanan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Tumbuh 1,9%, Premi Industri Asuransi Umum Capai Rp 86,35 Triliun per Kuartal III-2026",
+        "url": "https://keuangan.kontan.co.id/news/tumbuh-19-premi-industri-asuransi-umum-capai-rp-8635-triliun-per-kuartal-iii-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:50:24+07:00",
+        "summary": "Tumbuh 1,9%, premi industri asuransi umum mencapai Rp 86,35 triliun per kuartal III-2026. Lini asuransi properti menjadi penyumbang terbesar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Ini Respons AAUI Terkait Beberapa Aspek dalam Program Penjaminan Polis",
+        "url": "https://keuangan.kontan.co.id/news/ini-respons-aaui-terkait-beberapa-aspek-dalam-program-penjaminan-polis",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:33:49+07:00",
+        "summary": "Ini respons AAUI terkait beberapa aspek dalam Program Penjaminan Polis (PPP). Salah satunya tentang iuran yang dibayarkan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK: 8 Fintech P2P Lending Belum Penuhi Ketentuan Ekuitas Rp 12,5 Miliar",
+        "url": "https://keuangan.kontan.co.id/news/ojk-8-fintech-p2p-lending-belum-penuhi-ketentuan-ekuitas-rp-125-miliar",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:27:02+07:00",
+        "summary": "OJK ungkap ada 8 penyelenggara fintech P2P lending yang belum memenuhi kewajiban ketentuan ekuitas minimum Rp 12,5 miliar per Oktober 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Tumbuh 9,53%, Penyaluran Pinjaman LKM Capai Rp 1,04 Triliun per Oktober 2026",
+        "url": "https://keuangan.kontan.co.id/news/tumbuh-953-penyaluran-pinjaman-lkm-capai-rp-104-triliun-per-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:00:57+07:00",
+        "summary": "Penyaluran pinjaman LKM tumbuh 9,53% menjadi Rp 1,04 triliun per Oktober 2026. OJK mengungkap tantangan industri ke depan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Kondisi Likuiditas MNC Bank Masih Jadi Perhatian, OJK Pantau Strategi Bank",
+        "url": "https://keuangan.kontan.co.id/news/kondisi-likuiditas-mnc-bank-masih-jadi-perhatian-ojk-pantau-strategi-bank",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T21:00:01+07:00",
+        "summary": "MNC Bank (BABP) mengungkapkan sejumlah kanal layanan perbankannya masih beroperasi secara terbatas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pembiayaan BNPL Perusahaan Pembiayaan Tumbuh 25,70% per Oktober 2026",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-bnpl-perusahaan-pembiayaan-tumbuh-2570-per-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T20:10:19+07:00",
+        "summary": "OJK mencatat kinerja pembiayaan BNPL atau paylater perusahaan pembiayaan atau multifinance masih tumbuh signifikan per Oktober 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BCA Optimalkan Penyaluran KUR di Tengah Peluang Penambahan Kuota di 2027",
+        "url": "https://keuangan.kontan.co.id/news/bca-optimalkan-penyaluran-kur-di-tengah-peluang-penambahan-kuota-di-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T20:03:09+07:00",
+        "summary": "Bank Central Asia (BBCA) terus mengoptimalkan penyaluran KUR melalui digitalisasi dan penguatan rantai pasok.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Senjata Laris, Arus Kas Kering! Ini Beban Raksasa Pertahanan Eropa",
+        "url": "https://www.cnbcindonesia.com/research/20261208165731-128-792161/senjata-laris-arus-kas-kering-ini-beban-raksasa-pertahanan-eropa",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-08T19:10:02+07:00",
+        "summary": "Booming industri pertahanan Eropa yang sempat melambungkan saham perusahaan senjata kini mulai menunjukkan perpecahan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "POJK 20/2026 Rilis, OJK Atur Kriteria Status Pengawasan Industri PVML",
+        "url": "https://www.cnbcindonesia.com/market/20261208181347-17-792174/pojk-20-2026-rilis-ojk-atur-kriteria-status-pengawasan-industri-pvml",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T19:03:35+07:00",
+        "summary": "OJK terbitkan aturan baru untuk industri PVML, memperkuat pengawasan dan penyehatan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kredit Paylater Perbankan Tumbuh 24,92% pada September 2026, Tembus Rp 32,13 Triliun",
+        "url": "https://keuangan.kontan.co.id/news/kredit-paylater-perbankan-tumbuh-2492-pada-september-2026-tembus-rp-3213-triliun",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T18:52:32+07:00",
+        "summary": "OJK mencatat kredit paylater perbankan tumbuh 24,92% menjadi Rp 32,13 triliun pada September 2026, meski mulai melambat.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": [
+          "melambat"
+        ]
+      },
+      {
+        "title": "Asing Borong BBCA Rp 182 Miliar Hari Ini (8/12), BBRI dan BMRI Kompak Dilego",
+        "url": "https://keuangan.kontan.co.id/news/asing-borong-bbca-rp-182-miliar-hari-ini-812-bbri-dan-bmri-kompak-dilego",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T18:50:41+07:00",
+        "summary": "Pergerakan harga saham big banks pada perdagangan hari ini (8/12/2026) beragam dengan saham BCA cetak capital inflow",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Penyaluran Pembiayaan Industri Pergadaian Tumbuh 17,77% per Oktober 2026",
+        "url": "https://keuangan.kontan.co.id/news/penyaluran-pembiayaan-industri-pergadaian-tumbuh-1777-per-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T18:46:13+07:00",
+        "summary": "Pembiayaan industri pergadaian mencapai Rp 141,85 triliun per Oktober 2026, tumbuh 17,77% secara tahunan, berdasarkan catatan OJK.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Danantara Mau Dirikan Asuransi Jiwa Syariah Indonesia, Modal Rp500 M",
+        "url": "https://www.cnbcindonesia.com/market/20261208154109-17-792104/danantara-mau-dirikan-asuransi-jiwa-syariah-indonesia-modal-rp500-m",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T18:30:49+07:00",
+        "summary": "Danantara Indonesia mendirikan Asuransi Jiwa Syariah Indonesia (AJSI) untuk memperkuat industri asuransi syariah BUMN.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dolar Sempat Tembus Rp18.400, Prabowo Beri Pesan Ini Buat BI",
+        "url": "https://www.cnbcindonesia.com/market/20261208182358-17-792175/dolar-sempat-tembus-rp18400-prabowo-beri-pesan-ini-buat-bi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T18:30:13+07:00",
+        "summary": "Presiden Prabowo Subianto menyoroti pelemahan rupiah yang tembus Rp18.400/US$. BI diminta menjaga stabilitas nilai tukar meski ada tekanan pasar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Ungkap Progres Merger Tiga Perusahaan Asuransi Umum BUMN",
+        "url": "https://keuangan.kontan.co.id/news/ojk-ungkap-progres-merger-tiga-perusahaan-asuransi-umum-bumn",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T18:26:34+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mengungkapkan perkembangan proses penggabungan tiga perusahaan asuransi umum Badan Usaha Milik Negara",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

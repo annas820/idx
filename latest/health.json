@@ -1,7 +1,7 @@
 {
  "schema": "clo.health.v1",
- "snapshot_date": "2026-12-08",
- "run_at": "run at 2026-12-08 10:20:29 UTC",
+ "snapshot_date": "2026-12-09",
+ "run_at": "run at 2026-12-08 21:59:49 UTC",
  "pillars": {
   "harga": "ok",
   "kalender": "ok",
@@ -18,7 +18,7 @@
  ],
  "price_breadth_proxy": 0.267,
  "advancing": 243,
- "quoted": 911,
+ "quoted": 910,
  "index_change_pct": -0.10035383,
  "last_good_broker_snapshot": "2026-11-09",
  "last_good_broker_data_to": "2026-11-09",
@@ -30,22 +30,21 @@
   "v11_status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
  },
  "feeds": {
-  "alive": 4,
+  "alive": 6,
   "expected": 7,
   "dead": [
-   "kontan_investasi",
-   "kontan_industri",
    "bisnis_market"
   ]
  },
  "status_md": {
   "date": "2026-11-12",
-  "age_days": 26,
+  "age_days": 27,
   "stale": true
  },
  "entries_allowed": false,
  "reasons": [
   "sinyal v1.1 belum siap: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+  "data harga basi (as_of 2026-12-08 != 2026-12-09)",
   "breadth harga 27% < 40% (proxy)"
  ]
 }
