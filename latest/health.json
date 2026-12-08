@@ -1,7 +1,7 @@
 {
  "schema": "clo.health.v1",
  "snapshot_date": "2026-12-08",
- "run_at": "run at 2026-12-08 10:11:32 UTC",
+ "run_at": "run at 2026-12-08 10:20:29 UTC",
  "pillars": {
   "harga": "ok",
   "kalender": "ok",

@@ -1,13 +1,9 @@
 {
   "schema": "idx.sentiment.v1",
   "provider": "news",
-  "fetched_at": "2026-12-08T10:11:29Z",
+  "fetched_at": "2026-12-08T10:20:21Z",
   "cached": true,
   "stale": false,
-  "warnings": [
-    "kontan/investasi: HTTP 403",
-    "kontan/industri: HTTP 403"
-  ],
   "data": {
     "symbol": "INCO",
     "matched_name": "VALE INDONESIA",

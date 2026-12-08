@@ -1,13 +1,9 @@
 {
   "schema": "idx.news.v1",
   "provider": "news",
-  "fetched_at": "2026-12-08T10:10:34Z",
+  "fetched_at": "2026-12-08T10:19:48Z",
   "cached": false,
   "stale": false,
-  "warnings": [
-    "kontan/investasi: HTTP 403",
-    "kontan/industri: HTTP 403"
-  ],
   "data": {
     "symbol": null,
     "matched_name": null,
@@ -18,10 +14,108 @@
       "cnbcindonesia/market",
       "cnbcindonesia/research"
     ],
-    "scanned": 225,
+    "scanned": 275,
     "company_matches": 0,
     "company_only": false,
     "items": [
+      {
+        "title": "Bursa Saham AS Buka 23 Jam Sehari, Begini Dampaknya ke Pasar Saham Indonesia",
+        "url": "https://investasi.kontan.co.id/news/bursa-saham-as-buka-23-jam-sehari-begini-dampaknya-ke-pasar-saham-indonesia",
+        "source": "kontan/investasi",
+        "published": "2026-12-08T17:15:08+07:00",
+        "summary": "Bursa saham AS mulai memasuki babak baru dengan penerapan jam perdagangan selama 23 jam sehari dan lima hari dalam sepekan atau skema 23/5.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Investasi Pendidikan Wilayah Pelosok Dinilai Penting untuk Dorong Ekonomi Inklusif",
+        "url": "https://industri.kontan.co.id/news/investasi-pendidikan-wilayah-pelosok-dinilai-penting-untuk-dorong-ekonomi-inklusif",
+        "source": "kontan/industri",
+        "published": "2026-12-08T17:07:55+07:00",
+        "summary": "ABM menyalurkan bantuan berupa buku bacaan, lemari buku, karpet ruang baca, peralatan mengajar, perlengkapan olahraga, serta peralatan kebersihan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "WEGE Bidik Kontrak Baru Rp 2,8 Triliun, Ini Prospeknya pada 2027",
+        "url": "https://investasi.kontan.co.id/news/wege-bidik-kontrak-baru-rp-28-triliun-ini-prospeknya-pada-2027",
+        "source": "kontan/investasi",
+        "published": "2026-12-08T16:56:22+07:00",
+        "summary": "WEGE menargetkan kontrak baru Rp 2,8 triliun pada 2026. Simak prospek, katalis, dan risiko kinerja WEGE menjelang merger BUMN Karya 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kimia Farma (KAEF) Tawarkan Tiga Proyek Investasi Senilai US$ 150,31 Juta",
+        "url": "https://industri.kontan.co.id/news/kimia-farma-kaef-tawarkan-tiga-proyek-investasi-senilai-us-15031-juta",
+        "source": "kontan/industri",
+        "published": "2026-12-08T16:55:43+07:00",
+        "summary": "Ketiga proyek tersebut mencakup pengembangan bahan baku obat, produksi antivirus influenza, serta kedokteran presisi dan manufaktur reagen lokal",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pemerintah Bidik Perluasan Ekspor RI ke Pasar Uni Eropa Lewat IEU-CEPA",
+        "url": "https://industri.kontan.co.id/news/pemerintah-bidik-perluasan-ekspor-ri-ke-pasar-uni-eropa-lewat-ieu-cepa",
+        "source": "kontan/industri",
+        "published": "2026-12-08T16:53:27+07:00",
+        "summary": "Pemerintah membidik perluasan produk ekspor Indonesia ke pasar Uni Eropa yang memiliki sekitar 450 juta konsumen melalui implementasi IEU-CEPA.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Digital Realty Bersama Tambah Kapasitas Data Center CGK11 Jadi 32 MW pada 2028",
+        "url": "https://industri.kontan.co.id/news/digital-realty-bersama-tambah-kapasitas-data-center-cgk11-jadi-32-mw-pada-2028",
+        "source": "kontan/industri",
+        "published": "2026-12-08T16:48:50+07:00",
+        "summary": "Digital Realty Bersama menambah kapasitas data center CGK11 jadi 32 MW pada 2028 untuk mengantisipasi peningkatan kebutuhan infrastruktur digital.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "KB Bank dan KTO Hadirkan Akses Eksklusif K-Beauty dan Medical Tourism Korea",
+        "url": "https://investasi.kontan.co.id/news/kb-bank-dan-kto-hadirkan-akses-eksklusif-k-beauty-dan-medical-tourism-korea",
+        "source": "kontan/investasi",
+        "published": "2026-12-08T16:45:35+07:00",
+        "summary": "Terdapat penawaran khusus di 8 klinik kecantikan dan mata di Korea Selatan, serta memperluas sinergi sektor perbankan dan pariwisata kedua negara.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Ditutup Turun 0,10% ke 5.352 Selasa (8/12), Top Losers: Saham GOTO, ADMR, MBMA",
+        "url": "https://investasi.kontan.co.id/news/ihsg-ditutup-turun-010-ke-5352-selasa-812-top-losers-saham-goto-admr-mbma",
+        "source": "kontan/investasi",
+        "published": "2026-12-08T16:41:15+07:00",
+        "summary": "Pelemahan IHSG sejalan dengan kecenderungan pergerakan bursa saham Asia Tenggara, investor berhati-hati jelang pengumuman bunga The Fed",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun"
+        ]
+      },
       {
         "title": "Deadline Akhir 2026, 32 Asuransi-Reasuransi Masih Kurang Modal",
         "url": "https://www.cnbcindonesia.com/market/20261208152926-17-792090/deadline-akhir-2026-32-asuransi-reasuransi-masih-kurang-modal",
@@ -70,6 +164,21 @@
         "scope": "market",
         "sentiment": 0.0,
         "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Daaz Bara Lestari (DAAZ) Catat Pendapatan Tumbuh 22,23% hingga Kuartal III-2026",
+        "url": "https://industri.kontan.co.id/news/daaz-bara-lestari-daaz-catat-pendapatan-tumbuh-2223-hingga-kuartal-iii-2026",
+        "source": "kontan/industri",
+        "published": "2026-12-08T16:24:04+07:00",
+        "summary": "Daaz Bara Lestari (DAAZ) mencatatkan pertumbuhan kinerja keuangan hingga dobel digit baik dari top line maupun bottom line pada kuartal III-2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "pertumbuhan"
+        ],
         "negative_terms": []
       },
       {
@@ -159,131 +268,15 @@
         "negative_terms": []
       },
       {
-        "title": "IHSG Ditutup Melemah 0,10% ke Level 5.352,62",
-        "url": "https://www.cnbcindonesia.com/market/20261208154130-17-792102/ihsg-ditutup-melemah-010-ke-level-535262",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T16:03:11+07:00",
-        "summary": "IHSG ditutup melemah tipis di level 5.352,62 pada perdagangan Selasa, 8 Desember 2026.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": -1.0,
-        "positive_terms": [],
-        "negative_terms": [
-          "melemah"
-        ]
-      },
-      {
-        "title": "Pembiayaan Fintech Lending Tumbuh 14,25% per Oktober 2026, TWP90 Tembus 5,93%",
-        "url": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1425-per-oktober-2026-twp90-tembus-593",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T16:02:35+07:00",
-        "summary": "Pembiayaan fintech lending tumbuh 14,25% per Oktober 2026, TWP90 tembus 5,93%, melebihi ambang batas aman 5%.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "tumbuh"
-        ],
-        "negative_terms": []
-      },
-      {
-        "title": "IIF Amankan Pendanaan Rp 3,54 Triliun dari Obligasi dan Pinjaman Internasional",
-        "url": "https://keuangan.kontan.co.id/news/iif-amankan-pendanaan-rp-354-triliun-dari-obligasi-dan-pinjaman-internasional",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T15:46:21+07:00",
-        "summary": "IIF menyatakan diversifikasi pendanaan tersebut akan memperkuat kapasitas perusahaan dalam membiayai proyek infrastruktur yang layak",
+        "title": "Danantara Garap Bisnis Haji dan Umrah di Makkah, Siapkan 13 Menara Hotel",
+        "url": "https://industri.kontan.co.id/news/danantara-garap-bisnis-haji-dan-umrah-di-makkah-siapkan-13-menara-hotel",
+        "source": "kontan/industri",
+        "published": "2026-12-08T16:03:49+07:00",
+        "summary": "Danantara luncurkan Bait Jemaah di Makkah melalui investasi hotel dan pengembangan 13 menara untuk meningkatkan layanan haji dan umrah Indonesia.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
         "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Bank Mandiri Taspen Gandeng Universitas Lampung untuk Perkuat Transformasi Digital",
-        "url": "https://keuangan.kontan.co.id/news/bank-mandiri-taspen-gandeng-universitas-lampung-untuk-perkuat-transformasi-digital",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T15:42:47+07:00",
-        "summary": "Kolaborasi ini mencakup bidang pendidikan, penelitian, pengabdian kepada masyarakat, pengembangan sumber daya manusia, serta layanan perbankan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "BSI Perbesar Porsi Penyaluran KUR ke Sektor Produksi",
-        "url": "https://keuangan.kontan.co.id/news/bsi-perbesar-porsi-penyaluran-kur-ke-sektor-produksi",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T15:41:15+07:00",
-        "summary": "Bank Syariah Indonesia Tbk (BSI) semakin mengarahkan penyaluran Kredit Usaha Rakyat (KUR) ke sektor produksi. &#8203;",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Video: OJK-BEI Soroti Bank MNC, Ini Penjelasan Manajemen",
-        "url": "https://www.cnbcindonesia.com/market/20261208132519-19-792011/video-ojk-bei-soroti-bank-mnc-ini-penjelasan-manajemen",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T15:30:10+07:00",
-        "summary": "OJK-BEI Soroti Bank MNC, Ini Penjelasan Manajemen",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Resign dari Garuda, Eks Direktur Ini Ditunjuk Jadi CFO Air India",
-        "url": "https://www.cnbcindonesia.com/market/20261208140126-17-792037/resign-dari-garuda-eks-direktur-ini-ditunjuk-jadi-cfo-air-india",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T15:30:00+07:00",
-        "summary": "Air India menunjuk Balagopal Kunduvara sebagai CFO baru. Sebelumnya, ia menjabat di Garuda Indonesia dan memiliki pengalaman di Singapore Airlines.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun",
-        "url": "https://www.cnbcindonesia.com/market/20261208151019-17-792069/ojk-ada-32-aksi-korporasi-tertunda-nilainya-tembus-rp4075-triliun",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T15:12:46+07:00",
-        "summary": "OJK mencatat 32 permohonan pernyataan efektif tertunda, dengan 6 perusahaan siap IPO senilai Rp448 miliar.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Rupiah Ditutup ke Level Rp18.370 per Dolar AS",
-        "url": "https://www.cnbcindonesia.com/market/20261208150436-17-792064/rupiah-ditutup-ke-level-rp18370-per-dolar-as",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T15:08:15+07:00",
-        "summary": "Mata uang Garuda kembali mencatatkan penguatan tipis terhadap dolar Amerika Serikat (AS) pada penutupan perdagangan Selasa (8/12/2026).",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Pembiayaan Multifinance Tembus Rp 521 Triliun, Tumbuh 3,12% per Oktober",
-        "url": "https://keuangan.kontan.co.id/news/pembiayaan-multifinance-tembus-rp-521-triliun-tumbuh-312-per-oktober",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T15:07:22+07:00",
-        "summary": "Piutang pembiayaan multifinance naik 3,12% jadi Rp 521,07 triliun per Oktober 2026, dengan rasio kredit bermasalah (NPF) gross membaik ke 2,94%.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "naik",
-          "tumbuh",
-          "membaik"
-        ],
         "negative_terms": []
       }
     ]
