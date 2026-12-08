@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-08T20:00+07:00",
+ "generated_for": "2026-12-09T06:55+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 656,
- "kept": 171,
- "dropped_noise": 24,
+ "scanned": 507,
+ "kept": 119,
+ "dropped_noise": 20,
  "items": [
   {
    "published": "2026-12-08T07:45+07:00",
@@ -117,42 +117,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-07T16:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Selidiki 21 Investor Kuasai 85% Perdagangan Saham BSML",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129931/bei-selidiki-21-investor-kuasai-85-perdagangan-saham-bsml",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BSML"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T15:56+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Bongkar Transaksi Saham BSML, 21 Investor Terlibat",
-   "link": "https://www.cnbcindonesia.com/market/20261207155414-17-791723/bei-bongkar-transaksi-saham-bsml-21-investor-terlibat",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BSML"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-08T18:17+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -228,20 +192,32 @@
    "also_in": []
   },
   {
-   "published": "2026-12-07T09:00+07:00",
+   "published": "2026-12-09T06:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Harga Emas Antam Naik di Awal 'Pekan The Fed'",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129881/harga-emas-antam-naik-di-awal-pekan-the-fed",
-   "score": 7,
+   "title": "Menanti Keputusan The Fed dan Nvidia, Bursa Asia Bersiap Melemah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130110/menanti-keputusan-the-fed-dan-nvidia-bursa-asia-bersiap-melemah",
+   "score": 6,
    "categories": [
     "global",
-    "komoditas",
-    "emiten"
+    "pasar"
    ],
-   "tickers": [
-    "ANTM"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T04:30+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Beri Sanksi kepada 18 Multifinance dan 13 Fintech Lending pada November 2026",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-sanksi-kepada-18-multifinance-dan-13-fintech-lending-pada-november-2026",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
    ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -374,60 +350,82 @@
    "also_in": []
   },
   {
-   "published": "2026-12-07T18:00+07:00",
+   "published": "2026-12-09T06:17+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Bos BEI: 77% Perusahaan di Bursa Cetak Untung",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129946/bos-bei-77-perusahaan-di-bursa-cetak-untung",
-   "score": 6,
+   "title": "Investor Asing Diam-diam Beli Saham RI Walau IHSG Merah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130106/investor-asing-diam-diam-beli-saham-ri-walau-ihsg-merah",
+   "score": 5,
    "categories": [
-    "kebijakan",
     "pasar"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T17:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Bos BEI Jawab Soal Transparansi Bursa, Penilaian SdanP DJI dan MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261207160233-19-791729/video-bos-bei-jawab-soal-transparansi-bursa-penilaian-sp-dji-msci",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
+   "flags": [
+    "terkonfirmasi"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
   },
   {
-   "published": "2026-12-07T16:49+07:00",
+   "published": "2026-12-08T21:00+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "OJK Beri Sanksi Pembatasan Kegiatan Usaha kepada PT Kokonut Pialang Asuransi",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-sanksi-pembatasan-kegiatan-usaha-kepada-pt-kokonut-pialang-asuransi",
-   "score": 6,
+   "title": "Kondisi Likuiditas MNC Bank Masih Jadi Perhatian, OJK Pantau Strategi Bank",
+   "link": "https://keuangan.kontan.co.id/news/kondisi-likuiditas-mnc-bank-masih-jadi-perhatian-ojk-pantau-strategi-bank",
+   "score": 5,
    "categories": [
     "kebijakan",
-    "global"
+    "makro"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-07T14:42+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-08T18:50+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Bos BEI Pede Bursa RI Bersaing di Asia, Fundamental Kuat Valuasi Murah",
-   "link": "https://www.cnbcindonesia.com/market/20261207143224-17-791698/bos-bei-pede-bursa-ri-bersaing-di-asia-fundamental-kuat-valuasi-murah",
-   "score": 6,
+   "title": "Asing Borong BBCA Rp 182 Miliar Hari Ini (8/12), BBRI dan BMRI Kompak Dilego",
+   "link": "https://keuangan.kontan.co.id/news/asing-borong-bbca-rp-182-miliar-hari-ini-812-bbri-dan-bmri-kompak-dilego",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T18:26+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Ungkap Progres Merger Tiga Perusahaan Asuransi Umum BUMN",
+   "link": "https://keuangan.kontan.co.id/news/ojk-ungkap-progres-merger-tiga-perusahaan-asuransi-umum-bumn",
+   "score": 5,
    "categories": [
     "kebijakan",
-    "pasar"
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T17:48+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Bursa AS Buka 23 Jam, Persaingan Merebut Likuiditas Investor Global Makin Ketat",
+   "link": "https://investasi.kontan.co.id/news/bursa-as-buka-23-jam-persaingan-merebut-likuiditas-investor-global-makin-ketat",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "makro"
    ],
    "tickers": [],
    "flags": [],
