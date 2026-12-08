@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-08T08:45+07:00",
+ "generated_for": "2026-12-08T20:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 378,
- "kept": 109,
- "dropped_noise": 9,
+ "scanned": 656,
+ "kept": 171,
+ "dropped_noise": 24,
  "items": [
   {
    "published": "2026-12-08T07:45+07:00",
@@ -23,6 +23,95 @@
    ],
    "tickers": [
     "AKRA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T19:46+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Delisting dari BEI, SMCB akan Beli Saham Publik dengan Harga Tinggi, Di Atas Suspensi",
+   "link": "https://investasi.kontan.co.id/news/delisting-dari-bei-smcb-akan-beli-saham-publik-dengan-harga-tinggi-di-atas-suspensi",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "SMCB"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T16:22+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Nasib Saham Big Banks Menanti Keputusan Suku Bunga The Fed, Ini Proyeksinya",
+   "link": "https://keuangan.kontan.co.id/news/nasib-saham-big-banks-menanti-keputusan-suku-bunga-the-fed-ini-proyeksinya",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T09:43+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Dividen Interim AADI Capai Rp1.182 per Saham, Total Rp9,2 Triliun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130000/dividen-interim-aadi-capai-rp1-182-per-saham-total-rp9-2-triliun",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T17:28+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Buka Perdagangan 23 Jam, Analis: Persaingan Likuiditas IHSG Kian Ketat",
+   "link": "https://investasi.kontan.co.id/news/wall-street-buka-perdagangan-23-jam-analis-persaingan-likuiditas-ihsg-kian-ketat",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T09:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Selain BSML, BEI Juga Usut Transaksi Mencurigakan 3 Saham Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261208075822-17-791866/selain-bsml-bei-juga-usut-transaksi-mencurigakan-3-saham-ini",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BSML"
    ],
    "flags": [],
    "also_in": []
@@ -64,6 +153,59 @@
    "also_in": []
   },
   {
+   "published": "2026-12-08T18:17+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Buka 23 Jam, Analis: Faktor Domestik Tetap Jadi Penentu Arah IHSG",
+   "link": "https://investasi.kontan.co.id/news/wall-street-buka-23-jam-analis-faktor-domestik-tetap-jadi-penentu-arah-ihsg",
+   "score": 7,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T12:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Mau Delisting, SMCB Bakal Buyback Semua Saham Investor di Harga Rp960",
+   "link": "https://www.cnbcindonesia.com/market/20261208115237-17-791930/mau-delisting-smcb-bakal-buyback-semua-saham-investor-di-harga-rp960",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "SMCB"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T10:58+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Soroti Defisit Rp4,78 Triliun, Begini Penjelasan MNC Bank (BABP)",
+   "link": "https://www.cnbcindonesia.com/market/20261208104412-17-791906/bei-soroti-defisit-rp478-triliun-begini-penjelasan-mnc-bank--babp-",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "makro",
+    "emiten"
+   ],
+   "tickers": [
+    "BABP"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-08T07:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -100,6 +242,86 @@
    "tickers": [
     "ANTM"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T19:29+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Adaro Andalan (AADI) Bagikan Dividen Interim Rp 9,21 Triliun, Simak Prospeknya",
+   "link": "https://investasi.kontan.co.id/news/adaro-andalan-aadi-bagikan-dividen-interim-rp-921-triliun-simak-prospeknya",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI",
+    "ADRO"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T18:42+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "IHSG Kembali Melemah, Investor Menanti Keputusan The Fed, Ini Level Kuncinya",
+   "link": "https://investasi.kontan.co.id/news/ihsg-kembali-melemah-investor-menanti-keputusan-the-fed-ini-level-kuncinya",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T18:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "325 Emiten Belum Penuhi Free Float 15%, OJK-BEI Bentuk Satgas",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130088/325-emiten-belum-penuhi-free-float-15-ojk-bei-bentuk-satgas",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T15:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Beri Isyarat Pendanaan Emiten Dibayangi Situasi Pasar",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130044/ojk-beri-isyarat-pendanaan-emiten-dibayangi-situasi-pasar",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T14:42+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Perbankan Berpotensi Tertekan Jelang Keputusan The Fed",
+   "link": "https://keuangan.kontan.co.id/news/saham-perbankan-berpotensi-tertekan-jelang-keputusan-the-fed",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -210,214 +432,29 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-07T11:39+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Yield SBN Dekati 8%, Investor Asing Serbu RI-Bawa Duit Rp167 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261207113808-17-791624/yield-sbn-dekati-8-investor-asing-serbu-ri-bawa-duit-rp167-triliun",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T09:25+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Ekonom: Menkeu Punya 3 Instrumen untuk Bantu Stabilkan Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129884/ekonom-menkeu-punya-3-instrumen-untuk-bantu-stabilkan-rupiah",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T08:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Asia Kompak Menguat, Investor Nantikan Keputusan The Fed",
-   "link": "https://www.cnbcindonesia.com/market/20261207080337-17-791549/bursa-asia-kompak-menguat-investor-nantikan-keputusan-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T08:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pandangan Beragam Investor Obligasi Soal Arah The Fed pada 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129874/pandangan-beragam-investor-obligasi-soal-arah-the-fed-pada-2027",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T07:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Jelang Rapat FOMC, Trump Desak The Fed Pangkas Suku Bunga Drastis",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129870/jelang-rapat-fomc-trump-desak-the-fed-pangkas-suku-bunga-drastis",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T06:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Menkeu Usul Polis Asuransi Dijamin Rp500 Juta, Tertanggung 99%",
-   "link": "https://www.cnbcindonesia.com/market/20261208063841-17-791847/menkeu-usul-polis-asuransi-dijamin-rp500-juta-tertanggung-99",
-   "score": 5,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-08T06:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Survei The Fed New York: Ekspektasi Inflasi Konsumen Menurun",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129960/survei-the-fed-new-york-ekspektasi-inflasi-konsumen-menurun",
-   "score": 5,
-   "categories": [
-    "global",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T19:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Jeff Bezos Kantongi Restu untuk Akuisisi 38% Saham Liverpool",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129953/jeff-bezos-kantongi-restu-untuk-akuisisi-38-saham-liverpool",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T18:32+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
-   "link": "https://keuangan.kontan.co.id/news/direksi-borong-saham-bank-mandiri-bmri-segini-dana-yang-digelontorkan",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T17:40+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Nobu Siapkan Buyback Saham Rp 50 Miliar hingga Maret 2027",
-   "link": "https://keuangan.kontan.co.id/news/bank-nobu-siapkan-buyback-saham-rp-50-miliar-hingga-maret-2027",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T16:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Denda Miliaran ALMI, Ini Deretan Pelanggarannya",
-   "link": "https://www.cnbcindonesia.com/market/20261207152546-17-791713/ojk-denda-miliaran-almi-ini-deretan-pelanggarannya",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "ALMI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T13:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BRPT & BRMS Lanjut Melemah Usai Keluar dari MSCI Global Standard",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129912/brpt-brms-lanjut-melemah-usai-keluar-dari-msci-global-standard",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BRMS",
-    "BRPT"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T12:38+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BI-Kemenkeu Kompak! Rupiah, Likuiditas hingga Inflasi Dibahas Bersama",
-   "link": "https://www.cnbcindonesia.com/market/20261207123423-17-791649/bi-kemenkeu-kompak-rupiah-likuiditas-hingga-inflasi-dibahas-bersama",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
+  {
+   "published": "2026-12-08T09:43+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Dividen Interim AADI Capai Rp1.182 per Saham, Total Rp9,2 Triliun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130000/dividen-interim-aadi-capai-rp1-182-per-saham-total-rp9-2-triliun",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
   {
    "published": "2026-12-08T07:40+07:00",
    "source": "bloomberg_technoz",
@@ -434,6 +471,26 @@
     "ASII",
     "BREN",
     "GOTO"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T19:29+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Adaro Andalan (AADI) Bagikan Dividen Interim Rp 9,21 Triliun, Simak Prospeknya",
+   "link": "https://investasi.kontan.co.id/news/adaro-andalan-aadi-bagikan-dividen-interim-rp-921-triliun-simak-prospeknya",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI",
+    "ADRO"
    ],
    "flags": [
     "watchlist"
