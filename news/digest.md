@@ -1,12 +1,20 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-07T18:12+07:00 WIB | jendela 36 jam | dipindai 379, lolos 94, dibuang sebagai noise 6.
+Berita terbaru: 2026-12-08T08:45+07:00 WIB | jendela 36 jam | dipindai 378, lolos 109, dibuang sebagai noise 9.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
+## Menyentuh watchlist
+- **7** T3 12-08 07:40 bloomberg_technoz: Investor Asing Lepas Saham AADI dan BREN; GOTO dan ASII Diborong [AADI,ASII,BREN,GOTO] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129969/investor-asing-lepas-saham-aadi-dan-bren-goto-dan-asii-diborong>
+
 ## Teratas
+- **13** T3 12-08 07:45 cnbc_indonesia_market: Beli Saham Buyback, Pemegang Saham Utama AKRA Kena Sanksi OJK [AKRA] (kebijakan/global/pasar/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261208071005-17-791850/beli-saham-buyback-pemegang-saham-utama-akra-kena-sanksi-ojk>
 - **8** T3 12-07 16:00 bloomberg_technoz: BEI Selidiki 21 Investor Kuasai 85% Perdagangan Saham BSML [BSML] (kebijakan/pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/129931/bei-selidiki-21-investor-kuasai-85-perdagangan-saham-bsml>
 - **8** T3 12-07 15:56 cnbc_indonesia_market: BEI Bongkar Transaksi Saham BSML, 21 Investor Terlibat [BSML] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261207155414-17-791723/bei-bongkar-transaksi-saham-bsml-21-investor-terlibat>
+- **7** T3 12-08 07:40 bloomberg_technoz: Investor Asing Lepas Saham AADI dan BREN; GOTO dan ASII Diborong [AADI,ASII,BREN,GOTO] (pasar/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/129969/investor-asing-lepas-saham-aadi-dan-bren-goto-dan-asii-diborong>
 - **7** T3 12-07 09:00 bloomberg_technoz: Harga Emas Antam Naik di Awal 'Pekan The Fed' [ANTM] (global/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/129881/harga-emas-antam-naik-di-awal-pekan-the-fed>
+- **6** T3 12-08 08:45 cnbc_indonesia_market: Bursa Asia Hari Ini Dibuka Merah, Pasar Nantikan Keputusan The Fed (global/pasar) <https://www.cnbcindonesia.com/market/20261208074017-17-791864/bursa-asia-hari-ini-dibuka-merah-pasar-nantikan-keputusan-the-fed>
+- **6** T3 12-08 08:27 bloomberg_technoz: Penyebab Harga Emas Antam & Buyback Turun Rp25.000 [ANTM] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/129978/penyebab-harga-emas-antam-buyback-turun-rp25-000>
+- **6** T3 12-08 08:10 bloomberg_technoz: IHSG Dibayangi Arah Kebijakan The Fed, Tekanan Jual Berlanjut (global/pasar) <https://www.bloombergtechnoz.com/detail-news/129974/ihsg-dibayangi-arah-kebijakan-the-fed-tekanan-jual-berlanjut>
 - **6** T3 12-07 18:00 bloomberg_technoz: Bos BEI: 77% Perusahaan di Bursa Cetak Untung (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/129946/bos-bei-77-perusahaan-di-bursa-cetak-untung>
 - **6** T3 12-07 17:00 cnbc_indonesia_market: Video: Bos BEI Jawab Soal Transparansi Bursa, Penilaian SdanP DJI dan MSCI (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261207160233-19-791729/video-bos-bei-jawab-soal-transparansi-bursa-penilaian-sp-dji-msci>
 - **6** T3 12-07 16:49 kontan_keuangan: OJK Beri Sanksi Pembatasan Kegiatan Usaha kepada PT Kokonut Pialang Asuransi (kebijakan/global) <https://keuangan.kontan.co.id/news/ojk-beri-sanksi-pembatasan-kegiatan-usaha-kepada-pt-kokonut-pialang-asuransi>
@@ -16,16 +24,11 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-07 08:30 cnbc_indonesia_market: Bursa Asia Kompak Menguat, Investor Nantikan Keputusan The Fed (global/pasar) <https://www.cnbcindonesia.com/market/20261207080337-17-791549/bursa-asia-kompak-menguat-investor-nantikan-keputusan-the-fed>
 - **6** T3 12-07 08:10 bloomberg_technoz: Pandangan Beragam Investor Obligasi Soal Arah The Fed pada 2027 (global/kurs) <https://www.bloombergtechnoz.com/detail-news/129874/pandangan-beragam-investor-obligasi-soal-arah-the-fed-pada-2027>
 - **6** T3 12-07 07:15 bloomberg_technoz: Jelang Rapat FOMC, Trump Desak The Fed Pangkas Suku Bunga Drastis (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/129870/jelang-rapat-fomc-trump-desak-the-fed-pangkas-suku-bunga-drastis>
-- **6** T3 12-06 13:45 cnbc_indonesia_market: OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal (kebijakan/global) <https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal>
+- **5** T3 12-08 06:55 cnbc_indonesia_market: Menkeu Usul Polis Asuransi Dijamin Rp500 Juta, Tertanggung 99% (kebijakan; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/market/20261208063841-17-791847/menkeu-usul-polis-asuransi-dijamin-rp500-juta-tertanggung-99>
+- **5** T3 12-08 06:15 bloomberg_technoz: Survei The Fed New York: Ekspektasi Inflasi Konsumen Menurun (global/makro) <https://www.bloombergtechnoz.com/detail-news/129960/survei-the-fed-new-york-ekspektasi-inflasi-konsumen-menurun>
+- **5** T3 12-07 19:40 bloomberg_technoz: Jeff Bezos Kantongi Restu untuk Akuisisi 38% Saham Liverpool (pasar/korporasi) <https://www.bloombergtechnoz.com/detail-news/129953/jeff-bezos-kantongi-restu-untuk-akuisisi-38-saham-liverpool>
+- **5** T3 12-07 18:32 kontan_keuangan: Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan [BMRI] (pasar/emiten) <https://keuangan.kontan.co.id/news/direksi-borong-saham-bank-mandiri-bmri-segini-dana-yang-digelontorkan>
 - **5** T3 12-07 17:40 kontan_keuangan: Bank Nobu Siapkan Buyback Saham Rp 50 Miliar hingga Maret 2027 (pasar/korporasi) <https://keuangan.kontan.co.id/news/bank-nobu-siapkan-buyback-saham-rp-50-miliar-hingga-maret-2027>
 - **5** T3 12-07 16:55 cnbc_indonesia_market: OJK Denda Miliaran ALMI, Ini Deretan Pelanggarannya [ALMI] (kebijakan/emiten) <https://www.cnbcindonesia.com/market/20261207152546-17-791713/ojk-denda-miliaran-almi-ini-deretan-pelanggarannya>
 - **5** T3 12-07 13:30 bloomberg_technoz: BRPT & BRMS Lanjut Melemah Usai Keluar dari MSCI Global Standard [BRMS,BRPT] (kebijakan/emiten) <https://www.bloombergtechnoz.com/detail-news/129912/brpt-brms-lanjut-melemah-usai-keluar-dari-msci-global-standard>
 - **5** T3 12-07 12:38 cnbc_indonesia_market: BI-Kemenkeu Kompak! Rupiah, Likuiditas hingga Inflasi Dibahas Bersama (kurs/makro) <https://www.cnbcindonesia.com/market/20261207123423-17-791649/bi-kemenkeu-kompak-rupiah-likuiditas-hingga-inflasi-dibahas-bersama>
-- **5** T3 12-07 12:19 kontan_keuangan: Harga Saham Menguat Tajam, Permata Bank (BNLI) Buka Suara [BNLI] (pasar/emiten) <https://keuangan.kontan.co.id/news/harga-saham-menguat-tajam-permata-bank-bnli-buka-suara>
-- **5** T3 12-07 12:05 cnbc_indonesia_news: Siap-Siap Smelter Cs Gak Akan Dapat Batu Bara Harga Patokan DMO (kebijakan/komoditas) <https://www.cnbcindonesia.com/news/20261207101933-4-791596/siap-siap-smelter-cs-gak-akan-dapat-batu-bara-harga-patokan-dmo>
-- **5** T3 12-07 10:43 cnbc_indonesia_market: Didenda OJK Gegara Transaksi Afiliasi, Ini Profil GOOD dan MARK [GOOD,MARK] (kebijakan/emiten) <https://www.cnbcindonesia.com/market/20261207103318-17-791599/didenda-ojk-gegara-transaksi-afiliasi-ini-profil-good-dan-mark>
-- **5** T3 12-07 10:40 bloomberg_technoz: Emiten Haji Isam (TEBE) Ekspansi Pelabuhan di Muara Jawa [TEBE] (pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/129893/emiten-haji-isam-tebe-ekspansi-pelabuhan-di-muara-jawa>
-- **5** T3 12-07 10:40 cnbc_indonesia_market: 5 Emiten Cum Date Dividen Pekan Ini, Catat Jadwalnya! (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261207094654-17-791577/5-emiten-cum-date-dividen-pekan-ini-catat-jadwalnya>
-- **5** T3 12-07 09:12 bloomberg_technoz: Rupiah Dibuka Menguat ke Rp18.392/US$ (kurs; terkonfirmasi, juga di cnbc_indonesia_market) <https://www.bloombergtechnoz.com/detail-news/129882/rupiah-dibuka-menguat-ke-rp18-392-us>
-- **5** T3 12-07 09:05 cnbc_indonesia_market: Rupiah Dibuka Menguat, Dolar AS Turun ke Rp18.360 (kurs; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/market/20261207085827-17-791563/rupiah-dibuka-menguat-dolar-as-turun-ke-rp18360>
-- **5** T3 12-07 08:44 bloomberg_technoz: FTSE Russell Depak MEDC & BRPT Pada Putaran Review Desember 2026 [BRPT,MEDC] (kebijakan/emiten) <https://www.bloombergtechnoz.com/detail-news/129878/ftse-russell-depak-medc-brpt-pada-putaran-review-desember-2026>

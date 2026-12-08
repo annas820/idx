@@ -1,12 +1,32 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-07T18:12+07:00",
+ "generated_for": "2026-12-08T08:45+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 379,
- "kept": 94,
- "dropped_noise": 6,
+ "scanned": 378,
+ "kept": 109,
+ "dropped_noise": 9,
  "items": [
+  {
+   "published": "2026-12-08T07:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Beli Saham Buyback, Pemegang Saham Utama AKRA Kena Sanksi OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261208071005-17-791850/beli-saham-buyback-pemegang-saham-utama-akra-kena-sanksi-ojk",
+   "score": 13,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "AKRA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-07T16:00+07:00",
    "source": "bloomberg_technoz",
@@ -44,6 +64,28 @@
    "also_in": []
   },
   {
+   "published": "2026-12-08T07:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Investor Asing Lepas Saham AADI dan BREN; GOTO dan ASII Diborong",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129969/investor-asing-lepas-saham-aadi-dan-bren-goto-dan-asii-diborong",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI",
+    "ASII",
+    "BREN",
+    "GOTO"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
    "published": "2026-12-07T09:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -58,6 +100,54 @@
    "tickers": [
     "ANTM"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T08:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Asia Hari Ini Dibuka Merah, Pasar Nantikan Keputusan The Fed",
+   "link": "https://www.cnbcindonesia.com/market/20261208074017-17-791864/bursa-asia-hari-ini-dibuka-merah-pasar-nantikan-keputusan-the-fed",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T08:27+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Penyebab Harga Emas Antam & Buyback Turun Rp25.000",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129978/penyebab-harga-emas-antam-buyback-turun-rp25-000",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-08T08:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Dibayangi Arah Kebijakan The Fed, Tekanan Jual Berlanjut",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129974/ihsg-dibayangi-arah-kebijakan-the-fed-tekanan-jual-berlanjut",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -197,17 +287,67 @@
    "also_in": []
   },
   {
-   "published": "2026-12-06T13:45+07:00",
+   "published": "2026-12-08T06:55+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Jatuhkan Sanksi ke 6 Perusahaan dalam Kasus Pasar Modal",
-   "link": "https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal",
-   "score": 6,
+   "title": "Menkeu Usul Polis Asuransi Dijamin Rp500 Juta, Tertanggung 99%",
+   "link": "https://www.cnbcindonesia.com/market/20261208063841-17-791847/menkeu-usul-polis-asuransi-dijamin-rp500-juta-tertanggung-99",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "global"
+    "kebijakan"
    ],
    "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-08T06:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Survei The Fed New York: Ekspektasi Inflasi Konsumen Menurun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129960/survei-the-fed-new-york-ekspektasi-inflasi-konsumen-menurun",
+   "score": 5,
+   "categories": [
+    "global",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T19:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Jeff Bezos Kantongi Restu untuk Akuisisi 38% Saham Liverpool",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129953/jeff-bezos-kantongi-restu-untuk-akuisisi-38-saham-liverpool",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-07T18:32+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
+   "link": "https://keuangan.kontan.co.id/news/direksi-borong-saham-bank-mandiri-bmri-segini-dana-yang-digelontorkan",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -275,143 +415,30 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-07T12:19+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Harga Saham Menguat Tajam, Permata Bank (BNLI) Buka Suara",
-   "link": "https://keuangan.kontan.co.id/news/harga-saham-menguat-tajam-permata-bank-bnli-buka-suara",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BNLI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T12:05+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Siap-Siap Smelter Cs Gak Akan Dapat Batu Bara Harga Patokan DMO",
-   "link": "https://www.cnbcindonesia.com/news/20261207101933-4-791596/siap-siap-smelter-cs-gak-akan-dapat-batu-bara-harga-patokan-dmo",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T10:43+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Didenda OJK Gegara Transaksi Afiliasi, Ini Profil GOOD dan MARK",
-   "link": "https://www.cnbcindonesia.com/market/20261207103318-17-791599/didenda-ojk-gegara-transaksi-afiliasi-ini-profil-good-dan-mark",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "GOOD",
-    "MARK"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T10:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Emiten Haji Isam (TEBE) Ekspansi Pelabuhan di Muara Jawa",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129893/emiten-haji-isam-tebe-ekspansi-pelabuhan-di-muara-jawa",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "TEBE"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T10:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "5 Emiten Cum Date Dividen Pekan Ini, Catat Jadwalnya!",
-   "link": "https://www.cnbcindonesia.com/market/20261207094654-17-791577/5-emiten-cum-date-dividen-pekan-ini-catat-jadwalnya",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-07T09:12+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Dibuka Menguat ke Rp18.392/US$",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129882/rupiah-dibuka-menguat-ke-rp18-392-us",
-   "score": 5,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-07T09:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Rupiah Dibuka Menguat, Dolar AS Turun ke Rp18.360",
-   "link": "https://www.cnbcindonesia.com/market/20261207085827-17-791563/rupiah-dibuka-menguat-dolar-as-turun-ke-rp18360",
-   "score": 5,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-07T08:44+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "FTSE Russell Depak MEDC & BRPT Pada Putaran Review Desember 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129878/ftse-russell-depak-medc-brpt-pada-putaran-review-desember-2026",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BRPT",
-    "MEDC"
-   ],
-   "flags": [],
-   "also_in": []
   }
  ],
- "watchlist_hits": []
+ "watchlist_hits": [
+  {
+   "published": "2026-12-08T07:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Investor Asing Lepas Saham AADI dan BREN; GOTO dan ASII Diborong",
+   "link": "https://www.bloombergtechnoz.com/detail-news/129969/investor-asing-lepas-saham-aadi-dan-bren-goto-dan-asii-diborong",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI",
+    "ASII",
+    "BREN",
+    "GOTO"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  }
+ ]
 }
