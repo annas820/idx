@@ -1,0 +1,265 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261124",
+ "sessions": 30,
+ "signals": [
+  {
+   "symbol": "INDF",
+   "signal_date": "20261124",
+   "close": 7175.0,
+   "atr": 205.62,
+   "limit": 7072.19,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.124,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "signal_date": "20261124",
+   "close": 7150.0,
+   "atr": 232.59,
+   "limit": 7033.71,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.118,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "SMGR",
+   "signal_date": "20261124",
+   "close": 1575.0,
+   "atr": 72.19,
+   "limit": 1538.91,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.168,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261124",
+   "close": 302.0,
+   "atr": 10.15,
+   "limit": 296.92,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.439,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AYAM",
+   "signal_date": "20261124",
+   "close": 515.0,
+   "atr": 17.63,
+   "limit": 506.19,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.145,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MAPA",
+   "signal_date": "20261124",
+   "close": 620.0,
+   "atr": 26.29,
+   "limit": 606.85,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.145,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MYOR",
+   "signal_date": "20261124",
+   "close": 1535.0,
+   "atr": 58.0,
+   "limit": 1506.0,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.158,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "LSIP",
+   "signal_date": "20261124",
+   "close": 1570.0,
+   "atr": 55.48,
+   "limit": 1542.26,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.14,
+   "positive_sessions": 3
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "BREN",
+   "signal_date": "20261124",
+   "close": 2340.0,
+   "atr": 191.88,
+   "limit": 2244.06,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TGUK",
+   "signal_date": "20261124",
+   "close": 93.0,
+   "atr": 10.92,
+   "limit": 87.54,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AADI",
+   "signal_date": "20261124",
+   "close": 9900.0,
+   "atr": 390.02,
+   "limit": 9704.99,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AMMN",
+   "signal_date": "20261124",
+   "close": 3300.0,
+   "atr": 200.13,
+   "limit": 3199.93,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TLKM",
+   "signal_date": "20261124",
+   "close": 2080.0,
+   "atr": 93.06,
+   "limit": 2033.47,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BBTN",
+   "signal_date": "20261124",
+   "close": 1020.0,
+   "atr": 40.77,
+   "limit": 999.61,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261124",
+   "close": 302.0,
+   "atr": 10.15,
+   "limit": 296.92,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "JSMR",
+   "signal_date": "20261124",
+   "close": 2600.0,
+   "atr": 92.19,
+   "limit": 2553.91,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.41,
+ "breadth_1d": 0.44,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.439,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "SMGR",
+   "ratio_5d": 0.168,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "MYOR",
+   "ratio_5d": 0.158,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MAPA",
+   "ratio_5d": 0.145,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.145,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "LSIP",
+   "ratio_5d": 0.14,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.124,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.118,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "ok",
+ "susulan": true
+}

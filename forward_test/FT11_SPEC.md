@@ -37,6 +37,11 @@ biaya 0,7% pulang-pergi. Kontrol: saham acak dari universe yang sama pada hari y
 - Posisi yang belum selesai dinilai pada penutupan terakhir; habis masa tahan = penutupan hari tahan terakhir.
 - Pelaksana: `forward_test/ft_eval.py` (tes: `test_ft_eval.py`), laporan `latest/eval_v11.md`. Hanya melaporkan.
 
+## Hari susulan (ditambahkan 8 Des sebelum kunci, ACC Bos)
+- Hari yang tidak dihitung tepat waktu dihitung kemudian oleh `forward_test/ft11_susulan.py` (aturan sama, data sampai hari itu),
+  disimpan di `signals_v11_susulan/`, dilaporkan terpisah di `latest/eval_v11_susulan.md`. Hanya untuk penilaian; buku Rp1 juta
+  tidak membacanya. Diusulkan setelah hasil sebagian hari susulan sudah terlihat, jadi angkanya latihan.
+
 ## Catatan kejujuran
 - Ambang 10%, 3 dari 5 sesi, dan 40% adalah titik awal yang ditetapkan tanpa bukti. Tidak disetel dari data.
 - Belum terbukti ada keunggulan. Filter yang tidak menambah nilai dibanding kontrol dibuang lewat v1.2.

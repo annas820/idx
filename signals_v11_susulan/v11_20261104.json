@@ -1,0 +1,126 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261104",
+ "sessions": 16,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "ULTJ",
+   "signal_date": "20261104",
+   "close": 2070.0,
+   "atr": 53.27,
+   "limit": 2043.36,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SINI",
+   "signal_date": "20261104",
+   "close": 7450.0,
+   "atr": 1152.69,
+   "limit": 6873.66,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BUVA",
+   "signal_date": "20261104",
+   "close": 268.0,
+   "atr": 38.17,
+   "limit": 248.92,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "EXCL",
+   "signal_date": "20261104",
+   "close": 1560.0,
+   "atr": 95.23,
+   "limit": 1512.38,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ICBP",
+   "signal_date": "20261104",
+   "close": 5925.0,
+   "atr": 251.13,
+   "limit": 5799.43,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.17,
+ "breadth_1d": 0.36,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "KOTA",
+   "ratio_5d": 0.229,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "EMAS",
+   "ratio_5d": 0.178,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.125,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.125,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ENRG",
+   "ratio_5d": 0.12,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MARK",
+   "ratio_5d": 0.119,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BREN",
+   "ratio_5d": 0.119,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "WIFI",
+   "ratio_5d": 0.109,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "EXCL",
+   "ratio_5d": 0.107,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "RAJA",
+   "ratio_5d": 0.101,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

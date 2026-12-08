@@ -160,6 +160,13 @@ jobs:
           python3 -m unittest forward_test.test_ledger
           python3 forward_test/ledger.py data/ringkasan signals_v11 ledger latest
 
+      - name: v1.1 backfill of missed days (evaluation only; the ledger never reads this folder)
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 -m unittest forward_test.test_ft11_susulan
+          python3 forward_test/ft11_susulan.py data/ringkasan signals_v11 signals_v11_susulan latest
+
       - name: Data health gate (reporting only; never changes Forward Test rules)
         if: always()
         shell: bash
@@ -171,8 +178,8 @@ jobs:
         run: |
           git config user.name "snapshot-bot"
           git config user.email "snapshot-bot@users.noreply.github.com"
-          mkdir -p snapshots hist signals forward_test latest data/ringkasan signals_v11 ledger
-          git add snapshots hist signals forward_test latest data/ringkasan signals_v11 ledger
+          mkdir -p snapshots hist signals forward_test latest data/ringkasan signals_v11 ledger signals_v11_susulan
+          git add snapshots hist signals forward_test latest data/ringkasan signals_v11 ledger signals_v11_susulan
           git diff --cached --quiet && exit 0
           git commit -m "snapshot $(TZ=Asia/Jakarta date +%F)"
           # news-bot pushes hourly: rebase and retry instead of failing the whole run on a race.

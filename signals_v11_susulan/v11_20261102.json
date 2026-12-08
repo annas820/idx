@@ -1,0 +1,156 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261102",
+ "sessions": 14,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "PKPK",
+   "signal_date": "20261102",
+   "close": 6475.0,
+   "atr": 576.89,
+   "limit": 6186.55,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ANDI",
+   "signal_date": "20261102",
+   "close": 28.0,
+   "atr": 3.14,
+   "limit": 26.43,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "IATA",
+   "signal_date": "20261102",
+   "close": 79.0,
+   "atr": 7.45,
+   "limit": 75.27,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SGER",
+   "signal_date": "20261102",
+   "close": 750.0,
+   "atr": 42.1,
+   "limit": 728.95,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SINI",
+   "signal_date": "20261102",
+   "close": 8600.0,
+   "atr": 1237.44,
+   "limit": 7981.28,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.13,
+ "breadth_1d": 0.56,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "MBMA",
+   "ratio_5d": 0.204,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "SSMS",
+   "ratio_5d": 0.203,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.201,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "WIFI",
+   "ratio_5d": 0.162,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "DEWA",
+   "ratio_5d": 0.158,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "KLBF",
+   "ratio_5d": 0.152,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "MDKA",
+   "ratio_5d": 0.142,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "EMAS",
+   "ratio_5d": 0.142,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BIPI",
+   "ratio_5d": 0.141,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "RAJA",
+   "ratio_5d": 0.139,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BRMS",
+   "ratio_5d": 0.126,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BULL",
+   "ratio_5d": 0.122,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PTRO",
+   "ratio_5d": 0.118,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INTP",
+   "ratio_5d": 0.116,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.109,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "CDIA",
+   "ratio_5d": 0.109,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

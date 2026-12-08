@@ -1,0 +1,111 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261125",
+ "sessions": 31,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "AALI",
+   "signal_date": "20261125",
+   "close": 9400.0,
+   "atr": 328.87,
+   "limit": 9235.56,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ENRG",
+   "signal_date": "20261125",
+   "close": 530.0,
+   "atr": 50.62,
+   "limit": 504.69,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ITMG",
+   "signal_date": "20261125",
+   "close": 24650.0,
+   "atr": 630.82,
+   "limit": 24334.59,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PANI",
+   "signal_date": "20261125",
+   "close": 3400.0,
+   "atr": 260.51,
+   "limit": 3269.75,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CPIN",
+   "signal_date": "20261125",
+   "close": 2310.0,
+   "atr": 91.92,
+   "limit": 2264.04,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.4,
+ "breadth_1d": 0.24,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.501,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.195,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AALI",
+   "ratio_5d": 0.145,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MYOR",
+   "ratio_5d": 0.124,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.114,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ANTM",
+   "ratio_5d": 0.113,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.112,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

@@ -1,0 +1,327 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261126",
+ "sessions": 32,
+ "signals": [
+  {
+   "symbol": "BBCA",
+   "signal_date": "20261126",
+   "close": 5900.0,
+   "atr": 208.42,
+   "limit": 5795.79,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.152,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ANTM",
+   "signal_date": "20261126",
+   "close": 2640.0,
+   "atr": 109.7,
+   "limit": 2585.15,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.14,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AMRT",
+   "signal_date": "20261126",
+   "close": 1045.0,
+   "atr": 54.73,
+   "limit": 1017.64,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.272,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDY",
+   "signal_date": "20261126",
+   "close": 1490.0,
+   "atr": 117.21,
+   "limit": 1431.4,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.172,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "UNVR",
+   "signal_date": "20261126",
+   "close": 1650.0,
+   "atr": 46.75,
+   "limit": 1626.62,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.169,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261126",
+   "close": 308.0,
+   "atr": 9.72,
+   "limit": 303.14,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.521,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MYOR",
+   "signal_date": "20261126",
+   "close": 1540.0,
+   "atr": 55.95,
+   "limit": 1512.02,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.135,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AALI",
+   "signal_date": "20261126",
+   "close": 9475.0,
+   "atr": 314.31,
+   "limit": 9317.84,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.103,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GULA",
+   "signal_date": "20261126",
+   "close": 770.0,
+   "atr": 28.47,
+   "limit": 755.77,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.103,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "signal_date": "20261126",
+   "close": 880.0,
+   "atr": 34.93,
+   "limit": 862.54,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.171,
+   "positive_sessions": 4
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261126",
+   "close": 805.0,
+   "atr": 26.05,
+   "limit": 791.98,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ITMG",
+   "signal_date": "20261126",
+   "close": 24800.0,
+   "atr": 625.05,
+   "limit": 24487.47,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AKRA",
+   "signal_date": "20261126",
+   "close": 1265.0,
+   "atr": 50.78,
+   "limit": 1239.61,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "RAJA",
+   "signal_date": "20261126",
+   "close": 410.0,
+   "atr": 41.79,
+   "limit": 389.11,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TEBE",
+   "signal_date": "20261126",
+   "close": 1585.0,
+   "atr": 169.61,
+   "limit": 1500.2,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ASII",
+   "signal_date": "20261126",
+   "close": 5675.0,
+   "atr": 209.79,
+   "limit": 5570.11,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "EMAS",
+   "signal_date": "20261126",
+   "close": 4450.0,
+   "atr": 336.52,
+   "limit": 4281.74,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ESSA",
+   "signal_date": "20261126",
+   "close": 510.0,
+   "atr": 23.39,
+   "limit": 498.31,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SINI",
+   "signal_date": "20261126",
+   "close": 9700.0,
+   "atr": 946.55,
+   "limit": 9226.73,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BYAN",
+   "signal_date": "20261126",
+   "close": 9300.0,
+   "atr": 550.36,
+   "limit": 9024.82,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.55,
+ "breadth_1d": 0.55,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.521,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.272,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.172,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.171,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "UNVR",
+   "ratio_5d": 0.169,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.152,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ANTM",
+   "ratio_5d": 0.14,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MYOR",
+   "ratio_5d": 0.135,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AALI",
+   "ratio_5d": 0.103,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GULA",
+   "ratio_5d": 0.103,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "ok",
+ "susulan": true
+}

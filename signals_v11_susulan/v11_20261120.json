@@ -1,0 +1,131 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261120",
+ "sessions": 28,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "ITMG",
+   "signal_date": "20261120",
+   "close": 24300.0,
+   "atr": 682.41,
+   "limit": 23958.79,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PKPK",
+   "signal_date": "20261120",
+   "close": 6700.0,
+   "atr": 489.19,
+   "limit": 6455.41,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MDKA",
+   "signal_date": "20261120",
+   "close": 1710.0,
+   "atr": 123.45,
+   "limit": 1648.27,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "INCO",
+   "signal_date": "20261120",
+   "close": 3250.0,
+   "atr": 200.2,
+   "limit": 3149.9,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ENRG",
+   "signal_date": "20261120",
+   "close": 535.0,
+   "atr": 51.31,
+   "limit": 509.34,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.23,
+ "breadth_1d": 0.27,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "LSIP",
+   "ratio_5d": 0.34,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.275,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "SMGR",
+   "ratio_5d": 0.274,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MYOR",
+   "ratio_5d": 0.203,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.173,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.16,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.157,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BRIS",
+   "ratio_5d": 0.137,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "EXCL",
+   "ratio_5d": 0.124,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.118,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "MBMA",
+   "ratio_5d": 0.117,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

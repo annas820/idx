@@ -1,0 +1,176 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261204",
+ "sessions": 38,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "TOBA",
+   "signal_date": "20261204",
+   "close": 412.0,
+   "atr": 33.0,
+   "limit": 395.5,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261204",
+   "close": 775.0,
+   "atr": 24.81,
+   "limit": 762.59,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AALI",
+   "signal_date": "20261204",
+   "close": 9700.0,
+   "atr": 290.43,
+   "limit": 9554.78,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "EXCL",
+   "signal_date": "20261204",
+   "close": 1830.0,
+   "atr": 85.25,
+   "limit": 1787.37,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ASII",
+   "signal_date": "20261204",
+   "close": 5700.0,
+   "atr": 195.18,
+   "limit": 5602.41,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.56,
+ "breadth_1d": 0.28,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.567,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.424,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "MAPA",
+   "ratio_5d": 0.402,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.285,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.255,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GGRM",
+   "ratio_5d": 0.217,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.201,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BBNI",
+   "ratio_5d": 0.185,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ANTM",
+   "ratio_5d": 0.181,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.163,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AALI",
+   "ratio_5d": 0.157,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PTBA",
+   "ratio_5d": 0.156,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "SMGR",
+   "ratio_5d": 0.153,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "GULA",
+   "ratio_5d": 0.146,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.136,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ESSA",
+   "ratio_5d": 0.13,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "TINS",
+   "ratio_5d": 0.129,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "CMRY",
+   "ratio_5d": 0.124,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.113,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "GOTO",
+   "ratio_5d": 0.109,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

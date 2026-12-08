@@ -1,0 +1,121 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261123",
+ "sessions": 29,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "VKTR",
+   "signal_date": "20261123",
+   "close": 304.0,
+   "atr": 39.58,
+   "limit": 284.21,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PGAS",
+   "signal_date": "20261123",
+   "close": 1520.0,
+   "atr": 53.96,
+   "limit": 1493.02,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SMIL",
+   "signal_date": "20261123",
+   "close": 412.0,
+   "atr": 14.27,
+   "limit": 404.86,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MDIA",
+   "signal_date": "20261123",
+   "close": 62.0,
+   "atr": 8.07,
+   "limit": 57.97,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BREN",
+   "signal_date": "20261123",
+   "close": 2370.0,
+   "atr": 192.79,
+   "limit": 2273.6,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.26,
+ "breadth_1d": 0.59,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "SMGR",
+   "ratio_5d": 0.265,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "LSIP",
+   "ratio_5d": 0.258,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MYOR",
+   "ratio_5d": 0.211,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.192,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.191,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.134,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "CDIA",
+   "ratio_5d": 0.12,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "BRIS",
+   "ratio_5d": 0.103,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AYAM",
+   "ratio_5d": 0.101,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}
