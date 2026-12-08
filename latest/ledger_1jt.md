@@ -1,6 +1,6 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261207
-- Modal awal Rp1.000.000; nilai sekarang **Rp987.792** (-1.22%); kas Rp699.792
-- Posisi terbuka 3, order menunggu 1, transaksi selesai 3 (menang 1)
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261208
+- Modal awal Rp1.000.000; nilai sekarang **Rp987.492** (-1.25%); kas Rp699.792
+- Posisi terbuka 3, order menunggu 0, transaksi selesai 3 (menang 1)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
 - Biaya: 0,7% pulang-pergi (asumsi spec, biaya IPOT sebenarnya belum diverifikasi). Tick harga dan pengisian sebagian diabaikan.
@@ -15,10 +15,10 @@
 | 20261113 | ESSA | 2 | 532.82 | tahan_habis | 532.82 | 520.0 | -3.11% |
 | 20261127 | PWON | 4 | 307.06 | tidak_terisi |  |  |  |
 | 20261127 | AMRT | 1 | 1018.88 | tidak_terisi |  |  |  |
-| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 865.0 | +2.89% |
-| 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 775.0 | -4.43% |
-| 20261203 | PWON | 4 | 318.56 | terbuka | 318.56 | 310.0 | -3.39% |
-| 20261203 | MAPA | 2 | 601.99 | menunggu_isi |  |  |  |
+| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 860.0 | +2.29% |
+| 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 785.0 | -3.18% |
+| 20261203 | PWON | 4 | 318.56 | terbuka | 318.56 | 308.0 | -4.01% |
+| 20261203 | MAPA | 2 | 601.99 | tidak_terisi |  |  |  |
 
 ## Pick yang dilewati
 - 20261113: ok; ASII (1 lot melebihi batas 15% modal), INKP (1 lot melebihi batas 15% modal), SMGR (1 lot melebihi batas 15% modal), BBCA (1 lot melebihi batas 15% modal), PGEO (slot penuh), PGAS (slot penuh), SGER (slot penuh), SSIA (slot penuh), CDIA (slot penuh), KLBF (slot penuh), LSIP (slot penuh)
@@ -30,3 +30,4 @@
 - 20261202: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261203: ok; ICBP (slot penuh), AMRT (slot penuh), PGEO (slot penuh), ANTM (slot penuh), ASII (slot penuh), TOWR (slot penuh), TINS (slot penuh), INDF (slot penuh), PTBA (slot penuh), GGRM (slot penuh), BBNI (slot penuh), AALI (slot penuh), AYAM (slot penuh), ESSA (slot penuh), CMRY (slot penuh)
 - 20261207: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261208: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
