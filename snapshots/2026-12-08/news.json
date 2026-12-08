@@ -1,7 +1,7 @@
 {
   "schema": "idx.news.v1",
   "provider": "news",
-  "fetched_at": "2026-12-07T23:54:27Z",
+  "fetched_at": "2026-12-08T10:10:34Z",
   "cached": false,
   "stale": false,
   "warnings": [
@@ -23,30 +23,73 @@
     "company_only": false,
     "items": [
       {
-        "title": "Harga Emas Jatuh Lagi, Bandar Mendadak Lebih Waspada",
-        "url": "https://www.cnbcindonesia.com/research/20261208063658-128-791846/harga-emas-jatuh-lagi-bandar-mendadak-lebih-waspada",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-08T06:47:19+07:00",
-        "summary": "Harga emas dunia melemah tertekan aksi ambil untung setelah sempat menyentuh level tertinggi dua pekan",
+        "title": "Deadline Akhir 2026, 32 Asuransi-Reasuransi Masih Kurang Modal",
+        "url": "https://www.cnbcindonesia.com/market/20261208152926-17-792090/deadline-akhir-2026-32-asuransi-reasuransi-masih-kurang-modal",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T16:35:35+07:00",
+        "summary": "OJK mengungkap 32 perusahaan asuransi belum penuhi modal minimum.",
         "matched_by": "all",
         "scope": "market",
-        "sentiment": -0.2,
-        "positive_terms": [
-          "untung",
-          "tertinggi"
-        ],
-        "negative_terms": [
-          "melemah",
-          "jatuh",
-          "tertekan"
-        ]
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
       },
       {
-        "title": "Investor RI Menanti Kabar Baik! Tapi Ujian dari China-AS di Depan Mata",
-        "url": "https://www.cnbcindonesia.com/research/20261207185751-128-791784/investor-ri-menanti-kabar-baik-tapi-ujian-dari-china-as-di-depan-mata",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-08T06:35:10+07:00",
-        "summary": "Pasar keuangan Indonesia beragam: IHSG melemah, Rupiah menguat, dan SBN stagnan. Rilis data makroekonomi global jadi penggerak utama pasar.",
+        "title": "Konsisten Buka Peluang Karier untuk Disabilitas, Bank Mandiri Raih Apresiasi Kemensos",
+        "url": "https://keuangan.kontan.co.id/news/konsisten-buka-peluang-karier-untuk-disabilitas-bank-mandiri-raih-apresiasi-kemensos",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:34:01+07:00",
+        "summary": "Bank Mandiri membuka ruang bagi penyandang disabilitas untuk bergabung dan berkarya sesuai kompetensinya di berbagai fungsi perseroan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "apresiasi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Temukan 15 Pialang Asuransi Ilegal, Tujuh Entitas Masuk Penanganan",
+        "url": "https://keuangan.kontan.co.id/news/ojk-temukan-15-pialang-asuransi-ilegal-tujuh-entitas-masuk-penanganan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:32:44+07:00",
+        "summary": "OJK mengungkap 15 entitas diduga menjadi pialang asuransi ilegal hingga November 2026, tujuh di antaranya ditindak lebih lanjut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Aset Perusahaan Penjaminan Capai 49,77 triliun per Oktober 2026.",
+        "url": "https://keuangan.kontan.co.id/news/aset-perusahaan-penjaminan-capai-4977-triliun-per-oktober-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:27:52+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) menyampaikan nilai aset perusahaan penjaminan mencapai Rp 49,77 triliun per Oktober 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AFPI Catat Pembiayaan Konsumtif Pindar Capai 67%",
+        "url": "https://keuangan.kontan.co.id/news/afpi-catat-pembiayaan-konsumtif-pindar-capai-67",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:23:43+07:00",
+        "summary": "Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) mencatat pembiayaan konsumtif pindar mencapai 67%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Nasib Saham Big Banks Menanti Keputusan Suku Bunga The Fed, Ini Proyeksinya",
+        "url": "https://keuangan.kontan.co.id/news/nasib-saham-big-banks-menanti-keputusan-suku-bunga-the-fed-ini-proyeksinya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:22:36+07:00",
+        "summary": "Saham BBCA, BMRI, BBRI, dan BBNI berpotensi tertekan atau menguat bergantung pada keputusan suku bunga The Fed.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
@@ -54,213 +97,15 @@
           "menguat"
         ],
         "negative_terms": [
-          "melemah"
+          "tertekan"
         ]
       },
       {
-        "title": "OJK Beri Waktu Setahun bagi 8 Asuransi dengan Pengawasan Khusus agar Bisa Ikut PPP",
-        "url": "https://keuangan.kontan.co.id/news/ojk-beri-waktu-setahun-bagi-8-asuransi-dengan-pengawasan-khusus-agar-bisa-ikut-ppp",
+        "title": "Tumbuh 0,96%, Pembiayaan Modal Ventura per Oktober 2026 Capai Rp 16,46 Triliun",
+        "url": "https://keuangan.kontan.co.id/news/tumbuh-096-pembiayaan-modal-ventura-per-oktober-2026-capai-rp-1646-triliun",
         "source": "kontan/keuangan",
-        "published": "2026-12-08T06:30:23+07:00",
-        "summary": "Otoritas Jasa Keuangan (OJK) membeberkan ada 8 perusahaan asuransi yang masuk dalam pengawasan khusus saat ini.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "BEI Buka Loker untuk Fresh Graduate, Simak Syarat dan Cara Daftarnya",
-        "url": "https://www.cnbcindonesia.com/market/20261207180136-17-791776/bei-buka-loker-untuk-fresh-graduate-simak-syarat-dan-cara-daftarnya",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T06:20:36+07:00",
-        "summary": "Bursa Efek Indonesia membuka tujuh lowongan kerja, beberapa di antaranya terbuka untuk fresh graduate.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Bareskrim Sita Aset NET89 Senilai 1,5 T, Ada Harapan Buat 7.871 Korban",
-        "url": "https://www.cnbcindonesia.com/market/20261208055218-17-791839/bareskrim-sita-aset-net89-senilai-15-t-ada-harapan-buat-7871-korban",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-08T06:00:37+07:00",
-        "summary": "Bareskrim Polri rampungkan penyidikan kasus PT Simbiotik Multitalenta Indonesia, membuka jalan untuk penuntutan investasi ilegal NET89.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Program Penjaminan Polis Ditargetkan Aktif 1 Januari 2028, Ini Timeline Persiapannya",
-        "url": "https://keuangan.kontan.co.id/news/program-penjaminan-polis-ditargetkan-aktif-1-januari-2028-ini-timeline-persiapannya",
-        "source": "kontan/keuangan",
-        "published": "2026-12-08T05:30:23+07:00",
-        "summary": "Pemerintah menargetkan Program Penjaminan Polis akan aktif mulai 1 Januari 2028 untuk perusahaan asuransi yang telah terdaftar.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "CNAF Optimistis Industri Multifinance Punya Ruang Bertumbuh di 2027, Ini Pemicunya",
-        "url": "https://keuangan.kontan.co.id/news/cnaf-optimistis-industri-multifinance-punya-ruang-bertumbuh-di-2027-ini-pemicunya",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T22:58:00+07:00",
-        "summary": "PT CIMB Niaga Auto Finance (CNAF) menilai industri multifinance masih memiliki ruang pertumbuhan yang positif pada 2027.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "pertumbuhan",
-          "positif",
-          "optimistis"
-        ],
-        "negative_terms": []
-      },
-      {
-        "title": "Diversifikasi Sumber Pendanaan, Ini Strategi CNAF Hadapi Tantangan Bunga Tinggi",
-        "url": "https://keuangan.kontan.co.id/news/diversifikasi-sumber-pendanaan-ini-strategi-cnaf-hadapi-tantangan-bunga-tinggi",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T22:16:03+07:00",
-        "summary": "CNAF mengandalkan perbankan sebesar 66% dari total pendanaan dan menerapkan strategi prudent untuk menghadapi tantangan suku bunga tinggi.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Generali Indonesia Dorong Perempuan Bertumbuh dan Mandiri Secara Finansial",
-        "url": "https://keuangan.kontan.co.id/news/generali-indonesia-dorong-perempuan-bertumbuh-dan-mandiri-secara-finansial",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T21:33:17+07:00",
-        "summary": "Women Empowerment Community (WE Community) milik PT Asuransi Jiwa Generali Indonesia hadir di Medan untuk pemberdayaan perempuan Indonesia.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Daftarin Perusahaan di RI Butuh Waktu Sebulan, Rwanda Cuma Sehari!",
-        "url": "https://www.cnbcindonesia.com/research/20261207174034-128-791779/daftarin-perusahaan-di-ri-butuh-waktu-sebulan-rwanda-cuma-sehari",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-07T20:20:28+07:00",
-        "summary": "Kemudahan mendirikan perusahaan menjadi salah satu faktor yang mendukung tumbuhnya usaha baru, masuknya investasi,",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Perbankan Genjot Kredit lewat Loan Channeling Pindar, Kualitas Aset Tetap Dijaga",
-        "url": "https://keuangan.kontan.co.id/news/perbankan-genjot-kredit-lewat-loan-channeling-pindar-kualitas-aset-tetap-dijaga",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T20:19:52+07:00",
-        "summary": "Perbankan menggenjot kredit lewat loan channeling pindar, kualitas aset tetap dijaga. Strategi ini disebut lebih efektif menjangkau nasabah.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Jelang Nataru, UKU Tetap Selektif Salurkan Pinjaman Online, Ini Strateginya",
-        "url": "https://keuangan.kontan.co.id/news/jelang-nataru-uku-tetap-selektif-salurkan-pinjaman-online-ini-strateginya",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:49:21+07:00",
-        "summary": "UKU tetap selektif menyalurkan pinjaman online menjelang Nataru dengan mengutamakan kelayakan dan kemampuan bayar peminjam.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Transaksi Gadai Diprediksi Tumbuh 5% Selama Nataru",
-        "url": "https://keuangan.kontan.co.id/news/transaksi-gadai-diprediksi-tumbuh-5-selama-nataru",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:35:41+07:00",
-        "summary": "Transaksi industri pergadaian diperkirakan tumbuh sekitar 5% selama periode Natal dan Tahun Baru (Nataru) 2026/2027.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "tumbuh"
-        ],
-        "negative_terms": []
-      },
-      {
-        "title": "Warga Jepang Kurangi Minum-Minum, 167 Izakaya Tumbang",
-        "url": "https://www.cnbcindonesia.com/research/20261207171147-128-791766/warga-jepang-kurangi-minum-minum-167-izakaya-tumbang",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-07T19:30:02+07:00",
-        "summary": "Tak ada pesta akhir tahun bagi sebagian warga Jepang.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "DPLK AXA Mandiri Beberkan Sejumlah Tantangan dalam Menambah Jumlah Peserta Aktif",
-        "url": "https://keuangan.kontan.co.id/news/dplk-axa-mandiri-beberkan-sejumlah-tantangan-dalam-menambah-jumlah-peserta-aktif",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:28:21+07:00",
-        "summary": "DPLK AXA Mandiri membeberkan sejumlah tantangan dalam menambah jumlah peserta aktif. Tantangan itu literasi, kemampuan finansial & kepercayaan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Ini Respons OJK Soal Pembentukan Asuransi Jiwa Syariah Indonesia di bawah IFG",
-        "url": "https://keuangan.kontan.co.id/news/ini-respons-ojk-soal-pembentukan-asuransi-jiwa-syariah-indonesia-di-bawah-ifg",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:22:22+07:00",
-        "summary": "Industri asuransi syariah bakal kedatangan perusahaan baru di bawah ekosistem IFG Group. Yakni, Asuransi Jiwa Syariah Indonesia (AJSI).",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Nilai Aset Industri Asuransi Rp907 Triliun per Oktober 2026, Didominasi Asuransi Jiwa",
-        "url": "https://keuangan.kontan.co.id/news/nilai-aset-rp-9074-triliun-per-oktober-2026-didominasi-industri-asuransi-jiwa",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:14:07+07:00",
-        "summary": "OJK mencatat total aset industri asuransi mencapai Rp907,4 triliun per Oktober 2026. Adapun aset tersebut dihimpun dari 143 perusahaan asuransi.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Insentif Uang Muka Nol Persen Belum Cukup Dongkrak Permintaan KPR",
-        "url": "https://keuangan.kontan.co.id/news/insentif-uang-muka-nol-persen-belum-cukup-dongkrak-permintaan-kpr",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T19:06:29+07:00",
-        "summary": "Perpanjangan kebijakan uang muka atau down payment (DP) 0% untuk kredit pemilikan rumah (KPR) hingga akhir 2027 masih relevan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Asuransi Kesehatan Korporasi Berpeluang Tumbuh pada 2027, Ini Strategi Ciputra Life",
-        "url": "https://keuangan.kontan.co.id/news/asuransi-kesehatan-korporasi-berpeluang-tumbuh-pada-2027-ini-strategi-ciputra-life",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T18:57:00+07:00",
-        "summary": "Ciputra Life melihat peluang pertumbuhan asuransi kesehatan korporasi pada 2027, dengan kontribusi premi mencapai 20% per September 2026.",
+        "published": "2026-12-08T16:17:24+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mencatat pembiayaan modal ventura mengalami pertumbuhan per Agustus 2026.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 1.0,
@@ -271,15 +116,174 @@
         "negative_terms": []
       },
       {
-        "title": "BTN Sebut DP 0% Masih Dibutuhkan, Bidik KPR Secondhand pada 2027",
-        "url": "https://keuangan.kontan.co.id/news/btn-sebut-dp-0-masih-dibutuhkan-bidik-kpr-secondhand-pada-2027",
-        "source": "kontan/keuangan",
-        "published": "2026-12-07T18:36:49+07:00",
-        "summary": "BTN menilai kebijakan uang muka (DP) 0% untuk KPR masih dibutuhkan untuk menjaga momentum penyaluran kredit perumahan.",
+        "title": "RI Punya 111 Pulau Terluar: Banyak Cerita Misterius dan Penuh Kutukan",
+        "url": "https://www.cnbcindonesia.com/research/20261208101605-128-791902/ri-punya-111-pulau-terluar-banyak-cerita-misterius-penuh-kutukan",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-08T16:15:10+07:00",
+        "summary": "ndonesia memiliki 111 pulau kecil terluar.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
         "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kejar Ekspansi Kredit, Sinyal Kebijakan Dividen BNI Bakal Lebih Selektif",
+        "url": "https://keuangan.kontan.co.id/news/kejar-ekspansi-kredit-sinyal-kebijakan-dividen-bni-bakal-lebih-selektif",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:14:19+07:00",
+        "summary": "BNI mengisyaratkan bakal menjaga keseimbangan antara pembagian dividen dengan kebutuhan modal untuk menopang ekspansi bisnis ke depan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi",
+          "dividen"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Ini 10 Unitlink Saham dengan Imbal Hasil Tertinggi pada November 2026",
+        "url": "https://keuangan.kontan.co.id/news/ini-10-unitlink-saham-dengan-imbal-hasil-tertinggi-pada-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:07:07+07:00",
+        "summary": "Kinerja unitlink saham berbalik positif pada November 2026 dengan rata-rata return 2,16%, dipimpin Simas Equity Fund yang naik 12,30%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "positif",
+          "tertinggi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Ditutup Melemah 0,10% ke Level 5.352,62",
+        "url": "https://www.cnbcindonesia.com/market/20261208154130-17-792102/ihsg-ditutup-melemah-010-ke-level-535262",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T16:03:11+07:00",
+        "summary": "IHSG ditutup melemah tipis di level 5.352,62 pada perdagangan Selasa, 8 Desember 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "Pembiayaan Fintech Lending Tumbuh 14,25% per Oktober 2026, TWP90 Tembus 5,93%",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1425-per-oktober-2026-twp90-tembus-593",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T16:02:35+07:00",
+        "summary": "Pembiayaan fintech lending tumbuh 14,25% per Oktober 2026, TWP90 tembus 5,93%, melebihi ambang batas aman 5%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "IIF Amankan Pendanaan Rp 3,54 Triliun dari Obligasi dan Pinjaman Internasional",
+        "url": "https://keuangan.kontan.co.id/news/iif-amankan-pendanaan-rp-354-triliun-dari-obligasi-dan-pinjaman-internasional",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T15:46:21+07:00",
+        "summary": "IIF menyatakan diversifikasi pendanaan tersebut akan memperkuat kapasitas perusahaan dalam membiayai proyek infrastruktur yang layak",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Mandiri Taspen Gandeng Universitas Lampung untuk Perkuat Transformasi Digital",
+        "url": "https://keuangan.kontan.co.id/news/bank-mandiri-taspen-gandeng-universitas-lampung-untuk-perkuat-transformasi-digital",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T15:42:47+07:00",
+        "summary": "Kolaborasi ini mencakup bidang pendidikan, penelitian, pengabdian kepada masyarakat, pengembangan sumber daya manusia, serta layanan perbankan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BSI Perbesar Porsi Penyaluran KUR ke Sektor Produksi",
+        "url": "https://keuangan.kontan.co.id/news/bsi-perbesar-porsi-penyaluran-kur-ke-sektor-produksi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T15:41:15+07:00",
+        "summary": "Bank Syariah Indonesia Tbk (BSI) semakin mengarahkan penyaluran Kredit Usaha Rakyat (KUR) ke sektor produksi. &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: OJK-BEI Soroti Bank MNC, Ini Penjelasan Manajemen",
+        "url": "https://www.cnbcindonesia.com/market/20261208132519-19-792011/video-ojk-bei-soroti-bank-mnc-ini-penjelasan-manajemen",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T15:30:10+07:00",
+        "summary": "OJK-BEI Soroti Bank MNC, Ini Penjelasan Manajemen",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Resign dari Garuda, Eks Direktur Ini Ditunjuk Jadi CFO Air India",
+        "url": "https://www.cnbcindonesia.com/market/20261208140126-17-792037/resign-dari-garuda-eks-direktur-ini-ditunjuk-jadi-cfo-air-india",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T15:30:00+07:00",
+        "summary": "Air India menunjuk Balagopal Kunduvara sebagai CFO baru. Sebelumnya, ia menjabat di Garuda Indonesia dan memiliki pengalaman di Singapore Airlines.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK: Ada 32 Aksi Korporasi Tertunda, Nilainya Tembus Rp40,75 Triliun",
+        "url": "https://www.cnbcindonesia.com/market/20261208151019-17-792069/ojk-ada-32-aksi-korporasi-tertunda-nilainya-tembus-rp4075-triliun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T15:12:46+07:00",
+        "summary": "OJK mencatat 32 permohonan pernyataan efektif tertunda, dengan 6 perusahaan siap IPO senilai Rp448 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Rupiah Ditutup ke Level Rp18.370 per Dolar AS",
+        "url": "https://www.cnbcindonesia.com/market/20261208150436-17-792064/rupiah-ditutup-ke-level-rp18370-per-dolar-as",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-08T15:08:15+07:00",
+        "summary": "Mata uang Garuda kembali mencatatkan penguatan tipis terhadap dolar Amerika Serikat (AS) pada penutupan perdagangan Selasa (8/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pembiayaan Multifinance Tembus Rp 521 Triliun, Tumbuh 3,12% per Oktober",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-multifinance-tembus-rp-521-triliun-tumbuh-312-per-oktober",
+        "source": "kontan/keuangan",
+        "published": "2026-12-08T15:07:22+07:00",
+        "summary": "Piutang pembiayaan multifinance naik 3,12% jadi Rp 521,07 triliun per Oktober 2026, dengan rasio kredit bermasalah (NPF) gross membaik ke 2,94%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "tumbuh",
+          "membaik"
+        ],
         "negative_terms": []
       }
     ]

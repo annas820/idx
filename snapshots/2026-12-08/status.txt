@@ -28,5 +28,5 @@ OK   tech_ASII
 FAIL frgn_ASII (exit 3)
 OK   sent_ASII
 FAIL act_ASII (exit 3)
-run at 2026-12-07 23:55:15 UTC
+run at 2026-12-08 10:11:32 UTC
 SKIP forward_test (no fnet_5d)

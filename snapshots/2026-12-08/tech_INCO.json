@@ -1,49 +1,49 @@
 {
   "schema": "idx.technical.v1",
   "provider": "yahoo",
-  "fetched_at": "2026-12-07T23:54:56Z",
+  "fetched_at": "2026-12-08T10:11:29Z",
   "cached": true,
   "stale": false,
   "data": {
     "symbol": "INCO",
     "name": "PT Vale Indonesia Tbk",
     "currency": "IDR",
-    "as_of": "2026-12-07T09:00:00+07:00",
+    "as_of": "2026-12-08T09:00:00+07:00",
     "period": "1y",
-    "candles_used": 239,
-    "price": 3610.0,
-    "change_pct_1d": -1.6348773841961852,
-    "change_pct_1w": -2.4324324324324325,
-    "change_pct_1m": 6.176470588235294,
-    "change_pct_3m": -25.720164609053498,
+    "candles_used": 240,
+    "price": 3570.0,
+    "change_pct_1d": -1.10803324099723,
+    "change_pct_1w": -8.461538461538462,
+    "change_pct_1m": 5.0,
+    "change_pct_3m": -27.142857142857142,
     "high_52w": 7900.0,
     "low_52w": 2960.0,
     "moving_averages": {
-      "sma20": 3557.5,
-      "sma50": 3704.6,
-      "sma200": 5036.925,
-      "ema20": 3595.75883802164,
-      "ema50": 3789.1807173882517,
-      "ema200": 4816.915866950517
+      "sma20": 3552.0,
+      "sma50": 3690.4,
+      "sma200": 5024.275,
+      "ema20": 3593.3056153529124,
+      "ema50": 3780.585395137732,
+      "ema200": 4804.508743896283
     },
-    "rsi14": 49.75077044396975,
+    "rsi14": 48.26654368621365,
     "macd": {
-      "line": 6.6411167671567455,
-      "signal": -42.592724765116785,
-      "histogram": 49.23384153227353
+      "line": 2.281456020859423,
+      "signal": -33.61788860792154,
+      "histogram": 35.899344628780966
     },
     "bollinger": {
-      "upper": 3930.5884613600374,
-      "middle": 3557.5,
-      "lower": 3184.4115386399626,
-      "percent_b": 0.5703586487352346,
-      "bandwidth_pct": 20.974755382152487
+      "upper": 3920.9227561428,
+      "middle": 3552.0,
+      "lower": 3183.0772438572,
+      "percent_b": 0.5243953506530683,
+      "bandwidth_pct": 20.772677710743253
     },
-    "atr14": 192.83966337580222,
+    "atr14": 187.63683027753063,
     "volume": {
-      "last": 8801400,
-      "avg20": 14694310,
-      "ratio": 0.5989665387486721
+      "last": 7262000,
+      "avg20": 14319055,
+      "ratio": 0.5071563730986437
     },
     "levels": {
       "support": [
@@ -63,7 +63,7 @@
       "score": -1,
       "reasons": [
         "price below a falling 50-day average that sits below the 200-day: downtrend",
-        "RSI 50 is neutral",
+        "RSI 48 is neutral",
         "MACD above its signal line (bullish momentum)",
         "price below the 200-day average"
       ]
