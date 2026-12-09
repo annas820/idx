@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-09T06:55+07:00",
+ "generated_for": "2026-12-09T17:57+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 507,
- "kept": 119,
- "dropped_noise": 20,
+ "scanned": 706,
+ "kept": 180,
+ "dropped_noise": 24,
  "items": [
   {
    "published": "2026-12-08T07:45+07:00",
@@ -26,6 +26,50 @@
    ],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-09T16:26+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Serahkan Tiga Tersangka Manipulasi Perdagangan Saham ARTI ke Kejari",
+   "link": "https://keuangan.kontan.co.id/news/ojk-serahkan-tiga-tersangka-manipulasi-perdagangan-saham-arti-ke-kejari",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ARTI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-09T09:16+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Serahkan 3 Tersangka Manipulasi Saham ARTI ke Kejaksaan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130133/ojk-serahkan-3-tersangka-manipulasi-saham-arti-ke-kejaksaan",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ARTI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
   },
   {
    "published": "2026-12-08T19:46+07:00",
@@ -83,6 +127,76 @@
    "also_in": []
   },
   {
+   "published": "2026-12-09T13:50+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Terancam Shutdown, Trump Ancam Tarik Pasukan - OJK Bongkar Saham ARTI",
+   "link": "https://www.cnbcindonesia.com/news/20261209114735-8-792378/terancam-shutdown-trump-ancam-tarik-pasukan--ojk-bongkar-saham-arti",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ARTI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T11:54+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Seret 3 Tersangka ke Jaksa, Ini Kronologi Manipulasi Saham ARTI",
+   "link": "https://www.cnbcindonesia.com/market/20261209115150-17-792330/ojk-seret-3-tersangka-ke-jaksa-ini-kronologi-manipulasi-saham-arti",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ARTI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T08:23+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Bongkar Kasus Goreng Saham Ratu Prabu (ARTI), Serahkan 3 Tersangka",
+   "link": "https://www.cnbcindonesia.com/market/20261209082041-17-792252/ojk-bongkar-kasus-goreng-saham-ratu-prabu--arti--serahkan-3-tersangka",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ARTI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T08:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Redam Inflasi, The Fed Diprediksi Kembali Naikkan Suku Bunga",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130121/redam-inflasi-the-fed-diprediksi-kembali-naikkan-suku-bunga",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-08T17:28+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -114,6 +228,80 @@
     "BSML"
    ],
    "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T16:51+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Telkomsigma Divestasi 70% Saham Collega ke Vela",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130207/telkomsigma-divestasi-70-saham-collega-ke-vela",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-09T15:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Rupiah Ditutup Menguat Tipis, Dolar AS Turun ke Rp18.365",
+   "link": "https://www.cnbcindonesia.com/market/20261209150215-17-792439/rupiah-ditutup-menguat-tipis-dolar-as-turun-ke-rp18365",
+   "score": 7,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-09T12:06+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Telkomsigma Teken CSPA Divestasi 70% Saham Collega ke Vela Software",
+   "link": "https://www.cnbcindonesia.com/market/20261209115305-17-792332/telkomsigma-teken-cspa-divestasi-70-saham-collega-ke-vela-software",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-09T08:58+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "IHSG Loyo Jelang Keputusan The Fed, Cek 5 Saham Pilihan Hari Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261209082112-17-792251/ihsg-loyo-jelang-keputusan-the-fed-cek-5-saham-pilihan-hari-ini",
+   "score": 7,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
    "also_in": []
   },
   {
@@ -192,14 +380,29 @@
    "also_in": []
   },
   {
-   "published": "2026-12-09T06:00+07:00",
+   "published": "2026-12-09T16:02+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Menanti Keputusan The Fed dan Nvidia, Bursa Asia Bersiap Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130110/menanti-keputusan-the-fed-dan-nvidia-bursa-asia-bersiap-melemah",
+   "title": "Rupiah Menguat ke Rp18.379/US$, Pasar Tunggu Kabar The Fed",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130201/rupiah-menguat-ke-rp18-379-us-pasar-tunggu-kabar-the-fed",
    "score": 6,
    "categories": [
     "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-09T15:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Risiko MSCI Masih Ada, IHSG Turun 1,7% Hingga Terlemah di Asia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130196/risiko-msci-masih-ada-ihsg-turun-1-7-hingga-terlemah-di-asia",
+   "score": 6,
+   "categories": [
+    "kebijakan",
     "pasar"
    ],
    "tickers": [],
@@ -207,11 +410,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-09T04:30+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-09T15:30+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "OJK Beri Sanksi kepada 18 Multifinance dan 13 Fintech Lending pada November 2026",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-sanksi-kepada-18-multifinance-dan-13-fintech-lending-pada-november-2026",
+   "title": "Video: Asisten Trump Surati The Fed, Desak Penurunan Suku Bunga",
+   "link": "https://www.cnbcindonesia.com/news/20261209135257-8-792406/video-asisten-trump-surati-the-fed-desak-penurunan-suku-bunga",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -222,210 +425,30 @@
    "also_in": []
   },
   {
-   "published": "2026-12-08T19:29+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-09T13:40+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Adaro Andalan (AADI) Bagikan Dividen Interim Rp 9,21 Triliun, Simak Prospeknya",
-   "link": "https://investasi.kontan.co.id/news/adaro-andalan-aadi-bagikan-dividen-interim-rp-921-triliun-simak-prospeknya",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "AADI",
-    "ADRO"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T18:42+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "IHSG Kembali Melemah, Investor Menanti Keputusan The Fed, Ini Level Kuncinya",
-   "link": "https://investasi.kontan.co.id/news/ihsg-kembali-melemah-investor-menanti-keputusan-the-fed-ini-level-kuncinya",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T18:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "325 Emiten Belum Penuhi Free Float 15%, OJK-BEI Bentuk Satgas",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130088/325-emiten-belum-penuhi-free-float-15-ojk-bei-bentuk-satgas",
+   "title": "Menkeu AS: Ekonomi Iran Makin Terpuruk",
+   "link": "https://www.cnbcindonesia.com/news/20261209114508-8-792329/menkeu-as-ekonomi-iran-makin-terpuruk",
    "score": 6,
    "categories": [
     "kebijakan",
-    "pasar"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-08T15:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Beri Isyarat Pendanaan Emiten Dibayangi Situasi Pasar",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130044/ojk-beri-isyarat-pendanaan-emiten-dibayangi-situasi-pasar",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T14:42+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Perbankan Berpotensi Tertekan Jelang Keputusan The Fed",
-   "link": "https://keuangan.kontan.co.id/news/saham-perbankan-berpotensi-tertekan-jelang-keputusan-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T08:45+07:00",
+   "published": "2026-12-09T13:35+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Bursa Asia Hari Ini Dibuka Merah, Pasar Nantikan Keputusan The Fed",
-   "link": "https://www.cnbcindonesia.com/market/20261208074017-17-791864/bursa-asia-hari-ini-dibuka-merah-pasar-nantikan-keputusan-the-fed",
+   "title": "Daftar Emiten Disanksi OJK November 2026 Imbas Goreng Saham-Lapkeu",
+   "link": "https://www.cnbcindonesia.com/market/20261209115212-17-792331/daftar-emiten-disanksi-ojk-november-2026-imbas-goreng-saham-lapkeu",
    "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T08:27+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Penyebab Harga Emas Antam & Buyback Turun Rp25.000",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129978/penyebab-harga-emas-antam-buyback-turun-rp25-000",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T08:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Dibayangi Arah Kebijakan The Fed, Tekanan Jual Berlanjut",
-   "link": "https://www.bloombergtechnoz.com/detail-news/129974/ihsg-dibayangi-arah-kebijakan-the-fed-tekanan-jual-berlanjut",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T06:17+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Investor Asing Diam-diam Beli Saham RI Walau IHSG Merah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130106/investor-asing-diam-diam-beli-saham-ri-walau-ihsg-merah",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-08T21:00+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Kondisi Likuiditas MNC Bank Masih Jadi Perhatian, OJK Pantau Strategi Bank",
-   "link": "https://keuangan.kontan.co.id/news/kondisi-likuiditas-mnc-bank-masih-jadi-perhatian-ojk-pantau-strategi-bank",
-   "score": 5,
    "categories": [
     "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T18:50+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Asing Borong BBCA Rp 182 Miliar Hari Ini (8/12), BBRI dan BMRI Kompak Dilego",
-   "link": "https://keuangan.kontan.co.id/news/asing-borong-bbca-rp-182-miliar-hari-ini-812-bbri-dan-bmri-kompak-dilego",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T18:26+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Ungkap Progres Merger Tiga Perusahaan Asuransi Umum BUMN",
-   "link": "https://keuangan.kontan.co.id/news/ojk-ungkap-progres-merger-tiga-perusahaan-asuransi-umum-bumn",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-08T17:48+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Bursa AS Buka 23 Jam, Persaingan Merebut Likuiditas Investor Global Makin Ketat",
-   "link": "https://investasi.kontan.co.id/news/bursa-as-buka-23-jam-persaingan-merebut-likuiditas-investor-global-makin-ketat",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "makro"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
