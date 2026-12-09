@@ -98,5 +98,36 @@ class LedgerTest(unittest.TestCase):
             self.assertIn("PERHATIAN", md)
 
 
+class FillAfterCreatedTest(unittest.TestCase):
+    """RULES_v1.1: no fill in a session that opened before the pick was written."""
+
+    def run_one(self, created, rows, D="20261209"):
+        order = {"plan": plan("AAA", 1000, 50, D=D), "lots": 1, "created_at": created}
+        return ledger.lifecycle(order, make_days(rows))
+
+    ROWS = [("20261210", (1010, 1020, 990, 1000)), ("20261211", (995, 1020, 985, 1000)),
+            ("20261214", (1010, 1030, 1005, 1020))]
+
+    def test_on_time_pick_fills_as_before(self):
+        r = self.run_one("2026-12-09T11:00:00+00:00", self.ROWS)
+        self.assertEqual((r["fill_date"], r["entry"]), ("20261210", 1000))
+
+    def test_late_pick_cannot_fill_in_a_past_session(self):
+        r = self.run_one("2026-12-10T05:00:00+00:00", self.ROWS)
+        self.assertEqual((r["fill_date"], r["entry"]), ("20261211", 995))
+
+    def test_written_exactly_at_the_open_waits_for_next_session(self):
+        r = self.run_one("2026-12-10T02:00:00+00:00", self.ROWS)
+        self.assertEqual(r["fill_date"], "20261211")
+
+    def test_missed_sessions_still_use_up_validity(self):
+        r = self.run_one("2026-12-12T00:00:00+00:00", self.ROWS)
+        self.assertEqual((r["status"], r["expiry_date"]), ("tidak_terisi", "20261214"))
+
+    def test_older_picks_are_not_recomputed(self):
+        r = self.run_one("2026-12-10T05:00:00+00:00", self.ROWS, D="20261208")
+        self.assertEqual(r["fill_date"], "20261210")
+
+
 if __name__ == "__main__":
     unittest.main()

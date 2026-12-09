@@ -30,6 +30,7 @@ RISK_CAP = 0.02         # max loss at the stop, as share of equity, for the whol
 MAX_POS = 4             # open positions + pending orders
 FEE_SIDE = 0.0035       # half of the 0.7% round-trip cost per side
 LOT = 100
+FILL_AFTER_CREATED_FROM = "20261209"  # RULES_v1.1: picks from this signal day on fill only in sessions after they were written
 WIB = timezone(timedelta(hours=7))
 
 
@@ -45,8 +46,22 @@ def next_day_open(date, order):
     return datetime.strptime(d, "%Y%m%d").replace(hour=9, tzinfo=WIB)
 
 
+def fillable_days(order, days):
+    """RULES_v1.1: a session that opened (09:00 WIB) before the pick was written cannot fill it. Such a session still
+    counts toward the validity window; only its open and low are hidden from the fill check."""
+    D, created = order["plan"]["signal_date"], order.get("created_at")
+    if D < FILL_AFTER_CREATED_FROM or not created:
+        return days
+    t, sym = datetime.fromisoformat(created), order["plan"]["symbol"]
+    out = dict(days)
+    for d in days:
+        if d > D and sym in days[d] and datetime.strptime(d, "%Y%m%d").replace(hour=9, tzinfo=WIB) <= t:
+            out[d] = {**days[d], sym: {**days[d][sym], "open": 0.0, "low": 0.0}}
+    return out
+
+
 def lifecycle(order, days):
-    r = ft_eval.evaluate(order["plan"], days)
+    r = ft_eval.evaluate(order["plan"], fillable_days(order, days))
     r["lots"] = order["lots"]
     return r
 
