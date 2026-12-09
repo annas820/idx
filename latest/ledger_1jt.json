@@ -1,10 +1,10 @@
 {
  "schema": "clo.ledger.v1",
- "as_of": "20261208",
+ "as_of": "20261209",
  "capital_start": 1000000,
  "cash": 699792,
- "equity": 987492,
- "return_pct": -1.25,
+ "equity": 984692,
+ "return_pct": -1.53,
  "open_positions": 3,
  "pending_orders": 0,
  "closed_trades": 3,

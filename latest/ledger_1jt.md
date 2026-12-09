@@ -1,5 +1,5 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261208
-- Modal awal Rp1.000.000; nilai sekarang **Rp987.492** (-1.25%); kas Rp699.792
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261209
+- Modal awal Rp1.000.000; nilai sekarang **Rp984.692** (-1.53%); kas Rp699.792
 - Posisi terbuka 3, order menunggu 0, transaksi selesai 3 (menang 1)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
@@ -15,9 +15,9 @@
 | 20261113 | ESSA | 2 | 532.82 | tahan_habis | 532.82 | 520.0 | -3.11% |
 | 20261127 | PWON | 4 | 307.06 | tidak_terisi |  |  |  |
 | 20261127 | AMRT | 1 | 1018.88 | tidak_terisi |  |  |  |
-| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 860.0 | +2.29% |
-| 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 785.0 | -3.18% |
-| 20261203 | PWON | 4 | 318.56 | terbuka | 318.56 | 308.0 | -4.01% |
+| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 845.0 | +0.50% |
+| 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 780.0 | -3.81% |
+| 20261203 | PWON | 4 | 318.56 | terbuka | 318.56 | 306.0 | -4.64% |
 | 20261203 | MAPA | 2 | 601.99 | tidak_terisi |  |  |  |
 
 ## Pick yang dilewati
@@ -31,3 +31,4 @@
 - 20261203: ok; ICBP (slot penuh), AMRT (slot penuh), PGEO (slot penuh), ANTM (slot penuh), ASII (slot penuh), TOWR (slot penuh), TINS (slot penuh), INDF (slot penuh), PTBA (slot penuh), GGRM (slot penuh), BBNI (slot penuh), AALI (slot penuh), AYAM (slot penuh), ESSA (slot penuh), CMRY (slot penuh)
 - 20261207: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261208: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261209: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
