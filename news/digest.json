@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-10T08:24+07:00",
+ "generated_for": "2026-12-10T22:21+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 468,
- "kept": 124,
- "dropped_noise": 5,
+ "scanned": 587,
+ "kept": 149,
+ "dropped_noise": 24,
  "items": [
   {
    "published": "2026-12-09T16:26+07:00",
@@ -30,26 +30,36 @@
    ]
   },
   {
-   "published": "2026-12-09T09:16+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-10T16:05+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Serahkan 3 Tersangka Manipulasi Saham ARTI ke Kejaksaan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130133/ojk-serahkan-3-tersangka-manipulasi-saham-arti-ke-kejaksaan",
-   "score": 10,
+   "title": "Video: The Fed Bisa Naik 2X di 2027, Ini Efeknya ke IHSG dan Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261210152052-19-792967/video-the-fed-bisa-naik-2x-di-2027-ini-efeknya-ke-ihsg-rupiah",
+   "score": 9,
    "categories": [
-    "kebijakan",
+    "global",
     "pasar",
-    "emiten"
+    "kurs"
    ],
-   "tickers": [
-    "ARTI"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T12:51+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Efek Sinyal 2x Kenaikan Bunga the Fed 2027 ke IHSG dan Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261210105732-19-792847/video-efek-sinyal-2x-kenaikan-bunga-the-fed-2027-ke-ihsg-rupiah",
+   "score": 9,
+   "categories": [
+    "global",
+    "pasar",
+    "kurs"
    ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-10T07:15+07:00",
@@ -66,6 +76,73 @@
    "tickers": [],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-10T16:44+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Siap Salurkan Ganti Rugi Korban Goreng Saham, Tak Perlu Klaim",
+   "link": "https://www.cnbcindonesia.com/market/20261210162432-17-792993/ojk-siap-salurkan-ganti-rugi-korban-goreng-saham-tak-perlu-klaim",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T16:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Tak Semua Investor Saham Bisa Dapat Ganti Rugi, Ini Syarat dari OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261210144610-17-792939/tak-semua-investor-saham-bisa-dapat-ganti-rugi-ini-syarat-dari-ojk",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T15:02+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK: 4 Saham Ini Terseret Kasus, Investor Bisa Dapat Ganti Rugi",
+   "link": "https://www.cnbcindonesia.com/market/20261210145850-17-792944/ojk-4-saham-ini-terseret-kasus-investor-bisa-dapat-ganti-rugi",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T14:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Video: Trump Kritik The Fed Usai Suku Bunga Naik 25 Bps",
+   "link": "https://www.cnbcindonesia.com/news/20261210133423-8-792905/video-trump-kritik-the-fed-usai-suku-bunga-naik-25-bps",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   },
   {
    "published": "2026-12-09T13:50+07:00",
@@ -104,36 +181,20 @@
    "also_in": []
   },
   {
-   "published": "2026-12-09T08:23+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-10T19:51+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "OJK Bongkar Kasus Goreng Saham Ratu Prabu (ARTI), Serahkan 3 Tersangka",
-   "link": "https://www.cnbcindonesia.com/market/20261209082041-17-792252/ojk-bongkar-kasus-goreng-saham-ratu-prabu--arti--serahkan-3-tersangka",
-   "score": 8,
+   "title": "Bank Kasikorn (BMAS) Rampungkan Rights Issue, Jumlah Saham Bertambah",
+   "link": "https://keuangan.kontan.co.id/news/bank-kasikorn-bmas-rampungkan-rights-issue-jumlah-saham-bertambah",
+   "score": 7,
    "categories": [
-    "kebijakan",
     "pasar",
+    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "ARTI"
+    "BMAS"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T08:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Redam Inflasi, The Fed Diprediksi Kembali Naikkan Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130121/redam-inflasi-the-fed-diprediksi-kembali-naikkan-suku-bunga",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "makro"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -195,20 +256,138 @@
    ]
   },
   {
-   "published": "2026-12-09T08:58+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-10T18:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Loyo Jelang Keputusan The Fed, Cek 5 Saham Pilihan Hari Ini",
-   "link": "https://www.cnbcindonesia.com/market/20261209082112-17-792251/ihsg-loyo-jelang-keputusan-the-fed-cek-5-saham-pilihan-hari-ini",
-   "score": 7,
+   "title": "OJK Susun White Paper, Muat Isu Struktural Bursa Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130347/ojk-susun-white-paper-muat-isu-struktural-bursa-saham",
+   "score": 6,
    "categories": [
-    "global",
+    "kebijakan",
     "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "petunjuk"
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T17:43+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Ungkap 3 Emiten Benahi Free Float, Ada yang Turun Tajam",
+   "link": "https://www.cnbcindonesia.com/market/20261210173041-17-793026/bei-ungkap-3-emiten-benahi-free-float-ada-yang-turun-tajam",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T16:59+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Kembalikan Uang Manipulasi Saham Rp28,8 Miliar ke Investor",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130342/ojk-kembalikan-uang-manipulasi-saham-rp28-8-miliar-ke-investor",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T16:55+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Bunga The Fed Naik, Apa BI Rate Harus Ikutan? Ini Kata Kemenkeu",
+   "link": "https://www.cnbcindonesia.com/news/20261210151547-4-792975/bunga-the-fed-naik-apa-bi-rate-harus-ikutan-ini-kata-kemenkeu",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T16:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Sentimen The Fed Bikin Rupiah Tertekan, Yield SBN Makin Menjulang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130327/sentimen-the-fed-bikin-rupiah-tertekan-yield-sbn-makin-menjulang",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T15:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Ikuti The Fed, Bank Sentral UEA Naikkan Suku Bunga Acuan 25 Bps",
+   "link": "https://www.cnbcindonesia.com/market/20261210135738-19-792917/ikuti-the-fed-bank-sentral-uea-naikkan-suku-bunga-acuan-25-bps",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T14:18+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Bakal Cek Data Pemilik Saham, Bank Kustodian Bisa Hubungi Investor",
+   "link": "https://www.cnbcindonesia.com/market/20261210134629-17-792923/ojk-bakal-cek-data-pemilik-saham-bank-kustodian-bisa-hubungi-investor",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T12:25+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Masih Dibayangi Masalah Struktural Saat The Fed Hawkish",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130266/rupiah-masih-dibayangi-masalah-struktural-saat-the-fed-hawkish",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-10T11:47+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video:FFR Naik 25 Bps, IHSG Menguat Tapi Rupiah Anjlok ke Rp18.380/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261210113516-19-792859/videoffr-naik-25-bps-ihsg-menguat-tapi-rupiah-anjlok-ke-rp18380-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -239,186 +418,6 @@
    "categories": [
     "global",
     "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T07:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bunga The Fed Naik, Bursa Asia Kompak Menguat",
-   "link": "https://www.cnbcindonesia.com/market/20261210073653-17-792762/bunga-the-fed-naik-bursa-asia-kompak-menguat",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T05:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Poin-poin Penting dari Keputusan The Fed Naikkan Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130228/poin-poin-penting-dari-keputusan-the-fed-naikkan-suku-bunga",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T05:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "The Fed Kerek Suku Bunga 25 Bps, Sinyalkan Kenaikan Lanjutan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130226/the-fed-kerek-suku-bunga-25-bps-sinyalkan-kenaikan-lanjutan",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T20:53+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Beri 45 Sanksi Soal Kewajiban Laporan Kegiatan Literasi&Inklusi per November 2026",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-45-sanksi-soal-kewajiban-laporan-kegiatan-literasiinklusi-per-november-2026",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T20:47+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Beri 164 Sanksi Administratif kepada PUJK Terkait Pelindungan Konsumen",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-164-sanksi-administratif-kepada-pujk-terkait-pelindungan-konsumen",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T16:02+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Menguat ke Rp18.379/US$, Pasar Tunggu Kabar The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130201/rupiah-menguat-ke-rp18-379-us-pasar-tunggu-kabar-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T15:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Risiko MSCI Masih Ada, IHSG Turun 1,7% Hingga Terlemah di Asia",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130196/risiko-msci-masih-ada-ihsg-turun-1-7-hingga-terlemah-di-asia",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T15:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Asisten Trump Surati The Fed, Desak Penurunan Suku Bunga",
-   "link": "https://www.cnbcindonesia.com/news/20261209135257-8-792406/video-asisten-trump-surati-the-fed-desak-penurunan-suku-bunga",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T13:40+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu AS: Ekonomi Iran Makin Terpuruk",
-   "link": "https://www.cnbcindonesia.com/news/20261209114508-8-792329/menkeu-as-ekonomi-iran-makin-terpuruk",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T13:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Daftar Emiten Disanksi OJK November 2026 Imbas Goreng Saham-Lapkeu",
-   "link": "https://www.cnbcindonesia.com/market/20261209115212-17-792331/daftar-emiten-disanksi-ojk-november-2026-imbas-goreng-saham-lapkeu",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T13:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG dan Bursa Asia Kompak Merah Menanti Hasil Rapat The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130163/ihsg-dan-bursa-asia-kompak-merah-menanti-hasil-rapat-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T09:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Suku Bunga Diprediksi Naik, Trump Kritik Keras Kebijakan The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130129/suku-bunga-diprediksi-naik-trump-kritik-keras-kebijakan-the-fed",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
    ],
    "tickers": [],
    "flags": [],
