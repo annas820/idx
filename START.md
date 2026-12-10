@@ -16,6 +16,10 @@ Sajikan RINGKAS dan UMUM dulu (maks ~10 baris), dalam urutan ini:
 2. Buku Rp1 juta: nilai, order menunggu/terisi, apa yang berubah sejak laporan terakhir.
 3. 3 berita paling material (waktu terbit, sumber), dan PERINGATAN bila menyentuh saham di buku. Peringatan tidak mengubah pick.
 4. Yang butuh keputusan/ACC Bos hari ini (kalau ada).
+5. (DRAF, ACC 10 Des) **Penggerak kemarin**: ambil cabang `draf/penggerak` (`git fetch origin draf/penggerak`), jalankan
+   `draf/penggerak/penggerak.py` di cabang itu, cek penyebab 3–5 penggerak terbesar dengan WebSearch, beri label
+   keyakinan (tinggi/sedang/rendah/tanpa berita), commit `harian/` dan `log.csv` ke cabang itu (bukan main). Baca
+   `HIPOTESIS.md` sebelum menyebut pola apa pun; H1 baru dinilai setelah >= 20 hari sinyal sejak 10 Des.
 Lalu bagian "Kulik lebih lanjut" berisi tautan biru ke file di GitHub (ledger_1jt.md, health.md, digest.md, eval_v11.md, RULES.md); tautan hanya membuka file, bukan memerintah Clo. Bos membalas dengan satu kata/angka untuk dikulik lebih jauh.
 Briefing penuh (format di atas, kutipan JARVIS) hanya bila Bos menulis "briefing clo".
 
