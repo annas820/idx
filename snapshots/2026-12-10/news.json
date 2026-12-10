@@ -1,0 +1,305 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-10T00:59:57Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Bunga The Fed Naik, Bursa Asia Kompak Menguat",
+        "url": "https://www.cnbcindonesia.com/market/20261210073653-17-792762/bunga-the-fed-naik-bursa-asia-kompak-menguat",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-10T07:45:53+07:00",
+        "summary": "Bursa saham Asia menguat setelah The Fed menaikkan suku bunga 25 bps.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Ini 10 Unitlink Pasar Uang yang Mencetak Return Tertinggi per November 2026",
+        "url": "https://keuangan.kontan.co.id/news/ini-10-unitlink-pasar-uang-yang-mencetak-return-tertinggi-per-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T07:38:48+07:00",
+        "summary": "Berdasarkan data Infovesta secara year to date (ytd), rata-rata return unitlink berbasis pasar uang tercatat sebesar 3,49% per November 2026. &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tertinggi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini Turun Semua",
+        "url": "https://www.cnbcindonesia.com/research/20261210073058-128-792761/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-turun-semua",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-10T07:35:02+07:00",
+        "summary": "Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian melemah lagi pada hari ini, Kamis (10/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah"
+        ]
+      },
+      {
+        "title": "IHSG Anjlok 1,68%, Asing Malah Borong 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261210064616-17-792755/ihsg-anjlok-168-asing-malah-borong-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-10T07:20:16+07:00",
+        "summary": "IHSG ditutup di level 5.262,60, turun 1,68%. Investor asing mencatatkan net sell Rp197,7 miliar, meski beberapa saham tetap diminati.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "anjlok",
+          "sell"
+        ]
+      },
+      {
+        "title": "Dana Asing Kabur Rp197,9 M, Asing Lepas 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261210064236-17-792754/dana-asing-kabur-rp1979-m-asing-lepas-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-10T07:10:36+07:00",
+        "summary": "IHSG ditutup turun 1,68% di level 5.262,60. Investor asing mencatatkan net sell Rp197,7 miliar. Total transaksi mencapai Rp5,89 triliun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "sell"
+        ]
+      },
+      {
+        "title": "Pelemahan Rupiah Berpotensi Meningkatkan Pendanaan Multifinance dari Perbankan",
+        "url": "https://keuangan.kontan.co.id/news/pelemahan-rupiah-berpotensi-meningkatkan-pendanaan-multifinance-dari-perbankan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T07:00:11+07:00",
+        "summary": "OJK menilai pelemahan rupiah berpotensi meningkatkan pendanaan multifinance dari perbankan dalam negeri.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Penyidik OJK Selesaikan 196 Perkara di Sektor Jasa keuangan hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/penyidik-ojk-selesaikan-196-perkara-di-sektor-jasa-keuangan-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T06:45:35+07:00",
+        "summary": "Penyidik OJK telah menyelesaikan total 196 perkara di sektor jasa keuangan hingga 30 November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Melambung 2% Tapi Awas Hari ini Mulai Dibanting Lagi!",
+        "url": "https://www.cnbcindonesia.com/research/20261210061137-128-792751/harga-emas-melambung-2-tapi-awas-hari-ini-mulai-dibanting-lagi",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-10T06:45:03+07:00",
+        "summary": "Harga emas melonjak lebih dari 2% ke level tertinggi dalam tiga pekan pada Rabu. Namun, harganya mulai dibanting pada hari ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak",
+          "tertinggi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Bunga Fed Naik, Isu AS-China Mengancam: BEI Bakal Buka Suara Hari Ini",
+        "url": "https://www.cnbcindonesia.com/research/20261209160426-128-792544/bunga-fed-naik-isu-as-china-mengancam-bei-bakal-buka-suara-hari-ini",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-10T06:35:35+07:00",
+        "summary": "Hasil keputusan the Fed, PPI Jepang, dan inflasi AS menjadi penggerak utama pasar pada hari ini",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Siap-Siap! Proyek Raksasa Danantara di Makkah Groundbreaking Awal 2027",
+        "url": "https://www.cnbcindonesia.com/market/20261209223224-17-792742/siap-siap-proyek-raksasa-danantara-di-makkah-groundbreaking-awal-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-10T06:20:24+07:00",
+        "summary": "Pembangunan kompleks akomodasi jemaah Indonesia di Makkah, Bait Jemaah, ditargetkan groundbreaking awal 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Rupiah Melemah, Ini Risiko yang Mengintai Kredit Perbankan",
+        "url": "https://keuangan.kontan.co.id/news/rupiah-melemah-ini-risiko-yang-mengintai-kredit-perbankan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T06:05:52+07:00",
+        "summary": "Pelemahan rupiah 10,28% berpotensi meningkatkan risiko kredit bermasalah perbankan, terutama pada debitur dengan utang valas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "Premi Asuransi Umum Tertekan, AAUI Waspadai Beban Klaim pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/premi-asuransi-umum-tertekan-aaui-waspadai-beban-klaim-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T06:00:02+07:00",
+        "summary": "AAUI menyoroti sejumlah tantangan yang berpotensi membayangi kinerja industri asuransi umum pada 2027",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "BCA Bakal Kerek Biaya Transaksi SBN Mulai Februari 2027",
+        "url": "https://keuangan.kontan.co.id/news/bca-bakal-kerek-biaya-transaksi-sbn-mulai-februari-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T05:30:31+07:00",
+        "summary": "BCA akan menaikkan biaya transaksi jual beli dan perpindahan pencatatan kepemilikan SBN di pasar sekunder mulai 1 Februari 2027",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "beli"
+        ],
+        "negative_terms": [
+          "jual"
+        ]
+      },
+      {
+        "title": "Risiko Kredit Valas Perbankan Berpotensi Meningkat Imbas Pelemahan Rupiah",
+        "url": "https://keuangan.kontan.co.id/news/risiko-kredit-valas-perbankan-berpotensi-meningkat-imbas-pelemahan-rupiah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T05:30:25+07:00",
+        "summary": "Pelemahan nilai tukar rupiah berpotensi meningkatkan risiko kredit bermasalah perbankan, terutama untuk kredit valas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pembiayaan Hijau Perbankan Melesat, Ini Sektor Penopang dan Strategi Bank",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-hijau-perbankan-melesat-ini-sektor-penopang-dan-strategi-bank",
+        "source": "kontan/keuangan",
+        "published": "2026-12-10T04:50:28+07:00",
+        "summary": "Penyaluran kredit hijau perbankan terus tumbuh hingga kuartal III-2026 seiring penguatan komitmen transisi energi serta ekspansi energi terbarukan",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melesat",
+          "tumbuh",
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Tok! The Fed Naikkan Suku Bunga 25 Bps, Isyaratkan 2x Kenaikan di 2027",
+        "url": "https://www.cnbcindonesia.com/research/20261210042054-128-792743/tok-the-fed-naikkan-suku-bunga-25-bps-isyaratkan-2x-kenaikan-di-2027",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-10T04:34:42+07:00",
+        "summary": "Bank sentral Amerika Serikat (AS), The Federal Reserve (The Fed), menaikkan suku bunga acuan 25 bps ke 4,00%-4,25%",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Terbitkan POJK 20/2026 tentang Penetapan Status dan Tindak Lanjut Pengawasan PVML",
+        "url": "https://keuangan.kontan.co.id/news/ojk-terbitkan-pojk-202026-tentang-penetapan-status-dan-tindak-lanjut-pengawasan-pvml",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T21:16:51+07:00",
+        "summary": "OJK menerbitkan POJK 20/2026 tentang penetapan status dan tindak lanjut pengawasan PVML, termasuk rasio permodalan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ciputra Life Sebut BI Rate yang Relatif Tinggi Dapat Jadi Peluang dalam Berinvestasi",
+        "url": "https://keuangan.kontan.co.id/news/ciputra-life-sebut-bi-rate-yang-relatif-tinggi-dapat-jadi-peluang-dalam-berinvestasi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T21:08:58+07:00",
+        "summary": "Ciputra Life menyebut BI rate yang relatif tinggi dapat menjadi peluang dalam berinvestasi dengan mengoptimalkan pada instrumen pendapatan tetap.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Beri 45 Sanksi Soal Kewajiban Laporan Kegiatan Literasi&Inklusi per November 2026",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-45-sanksi-soal-kewajiban-laporan-kegiatan-literasiinklusi-per-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T20:53:16+07:00",
+        "summary": "OJK telah memberikan 45 sanksi administratif soal kewajiban pelaporan kegiatan literasi dan inklusi per November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "OJK Beri 164 Sanksi Administratif kepada PUJK Terkait Pelindungan Konsumen",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-164-sanksi-administratif-kepada-pujk-terkait-pelindungan-konsumen",
+        "source": "kontan/keuangan",
+        "published": "2026-12-09T20:47:40+07:00",
+        "summary": "OJK telah memberikan 164 sanksi administratif kepada Pelaku Usaha Jasa Keuangan (PUJK) terkait perlindungan konsumen.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      }
+    ]
+  }
+}
