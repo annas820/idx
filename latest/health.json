@@ -1,7 +1,7 @@
 {
  "schema": "clo.health.v1",
- "snapshot_date": "2026-12-10",
- "run_at": "run at 2026-12-10 01:01:00 UTC",
+ "snapshot_date": "2026-12-11",
+ "run_at": "run at 2026-12-11 03:41:26 UTC",
  "pillars": {
   "harga": "ok",
   "kalender": "ok",
@@ -16,16 +16,16 @@
   "fnet_1d",
   "bandar"
  ],
- "price_breadth_proxy": 0.13,
- "advancing": 118,
+ "price_breadth_proxy": 0.136,
+ "advancing": 124,
  "quoted": 909,
- "index_change_pct": -1.6817759,
+ "index_change_pct": -1.9359611,
  "last_good_broker_snapshot": "2026-11-09",
  "last_good_broker_data_to": "2026-11-09",
  "broker_note": "Pesan 'no session with trades' menyesatkan: dugaan error IPOT (HTTP 502) yang tertelan. Lihat diag/ dan STATUS.md.",
  "manual": {
-  "latest": "20261209",
-  "sessions": 41,
+  "latest": "20261210",
+  "sessions": 42,
   "fresh": true,
   "v11_status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
  },
@@ -40,13 +40,12 @@
  },
  "status_md": {
   "date": "2026-12-09",
-  "age_days": 1,
+  "age_days": 2,
   "stale": false
  },
  "entries_allowed": false,
  "reasons": [
   "sinyal v1.1 belum siap: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
-  "data harga basi (as_of 2026-12-09 != 2026-12-10)",
-  "breadth harga 13% < 40% (proxy)"
+  "breadth harga 14% < 40% (proxy)"
  ]
 }

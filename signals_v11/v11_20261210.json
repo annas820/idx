@@ -1,0 +1,165 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261210",
+ "sessions": 42,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "NCKL",
+   "signal_date": "20261210",
+   "close": 695.0,
+   "atr": 25.03,
+   "limit": 682.48,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ENRG",
+   "signal_date": "20261210",
+   "close": 655.0,
+   "atr": 51.21,
+   "limit": 629.4,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261210",
+   "close": 780.0,
+   "atr": 24.44,
+   "limit": 767.78,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "JSMR",
+   "signal_date": "20261210",
+   "close": 2750.0,
+   "atr": 91.59,
+   "limit": 2704.2,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CUAN",
+   "signal_date": "20261210",
+   "close": 348.0,
+   "atr": 32.31,
+   "limit": 331.85,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.24,
+ "breadth_1d": 0.7,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.422,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.401,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.4,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "SMGR",
+   "ratio_5d": 0.328,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "DKFT",
+   "ratio_5d": 0.325,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "HMSP",
+   "ratio_5d": 0.267,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.248,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "TLKM",
+   "ratio_5d": 0.233,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "PGEO",
+   "ratio_5d": 0.233,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BRIS",
+   "ratio_5d": 0.225,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ISAT",
+   "ratio_5d": 0.224,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GGRM",
+   "ratio_5d": 0.207,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.206,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.189,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.155,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "KLBF",
+   "ratio_5d": 0.119,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "TINS",
+   "ratio_5d": 0.114,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BBNI",
+   "ratio_5d": 0.104,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
+}

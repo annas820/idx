@@ -5,9 +5,9 @@
 
 | Kelompok | Hari | Sinyal | Kontrol acak | Selisih |
 |---|---|---|---|---|
-| Tepat waktu (semua) | 9 | -0.43% | -0.59% | +0.16% |
+| Tepat waktu (semua) | 9 | -0.17% | +0.19% | -0.37% |
 | Tepat waktu (selesai) | 6 | +0.72% | +1.68% | -0.96% |
-| Susulan (semua) | 3 | +0.53% | +0.99% | -0.46% |
-| Susulan (selesai) | 0 | n/a | n/a | n/a |
-| Gabungan (semua) | 12 | -0.19% | -0.19% | +0.00% |
-| Gabungan (selesai) | 6 | +0.72% | +1.68% | -0.96% |
+| Susulan (semua) | 3 | +0.92% | +1.56% | -0.64% |
+| Susulan (selesai) | 1 | +4.71% | +8.69% | -3.98% |
+| Gabungan (semua) | 12 | +0.10% | +0.53% | -0.44% |
+| Gabungan (selesai) | 7 | +1.29% | +2.68% | -1.39% |

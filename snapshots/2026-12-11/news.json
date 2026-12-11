@@ -1,0 +1,318 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-11T03:39:59Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Breaking! Detik-Detik Jelang Pemilihan Wapres, IHSG Longsor 2%",
+        "url": "https://www.cnbcindonesia.com/market/20261211102830-17-793191/breaking-detik-detik-jelang-pemilihan-wapres-ihsg-longsor-2",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T10:30:31+07:00",
+        "summary": "IHSG terus melemah, menyentuh level terendah 5.205,02. Tekanan jual berlanjut di tengah pemilihan Wakil Presiden baru.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah",
+          "longsor",
+          "terendah",
+          "jual",
+          "tekanan jual"
+        ]
+      },
+      {
+        "title": "Bunga The Fed Naik, Bank Berpeluang Naikkan Bunga Deposito Valas",
+        "url": "https://keuangan.kontan.co.id/news/bunga-the-fed-naik-bank-berpeluang-naikkan-bunga-deposito-valas",
+        "source": "kontan/keuangan",
+        "published": "2026-12-11T10:13:08+07:00",
+        "summary": "Kenaikan suku bunga The Fed mendorong bank perketat pengelolaan likuiditas valas & berpotensi memicu penyesuaian bunga deposito valas selektif.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BRI Kucurkan KUR Perumahan Rp1 Triliun untuk 4.265 Nasabah",
+        "url": "https://www.cnbcindonesia.com/market/20261211100112-17-793180/bri-kucurkan-kur-perumahan-rp1-triliun-untuk-4265-nasabah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T10:10:00+07:00",
+        "summary": "PT BRI akan salurkan KUR Perumahan Rp1 triliun untuk 4.265 nasabah dalam akad massal 71.000 rumah subsidi di Malang pada 23 Desember.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Jelang Pemilihan Wapres, Saham Milik Amran Sulaiman Terbang",
+        "url": "https://www.cnbcindonesia.com/market/20261211095716-17-793179/jelang-pemilihan-wapres-saham-milik-amran-sulaiman-terbang",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T10:02:49+07:00",
+        "summary": "Saham PT Bayan Resources (BYAN) menguat 3,72% di tengah perhatian pada kepemilikan saham oleh Menteri Pertanian Andi Amran Sulaiman.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "King Dolar Tiba-Tiba Mengganas, Rupiah, Ringgit - Won Jadi Korban",
+        "url": "https://www.cnbcindonesia.com/research/20261211091013-128-793157/king-dolar-tiba-tiba-mengganas-rupiah-ringgit--won-jadi-korban",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T09:45:03+07:00",
+        "summary": "Mayoritas mata uang Asia melemah terhadap dolar Amerika Serikat (AS) pada perdagangan terakhri pekan ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "IHSG Tertekan, Ini Dampak Pemilihan Wapres Baru ke Pasar Saham",
+        "url": "https://www.cnbcindonesia.com/market/20261211092749-17-793165/ihsg-tertekan-ini-dampak-pemilihan-wapres-baru-ke-pasar-saham",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T09:34:55+07:00",
+        "summary": "IHSG bergerak di zona merah pada awal perdagangan, turun 1,03%. Pelaku pasar fokus pada pemilihan Wapres baru dan dampak inflasi AS terhadap pasar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Daftar Lengkap Wakil Presiden RI dari Masa ke Masa: Hatta - Gibran",
+        "url": "https://www.cnbcindonesia.com/research/20261211090855-128-793155/daftar-lengkap-wakil-presiden-ri-dari-masa-ke-masa-hatta--gibran",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T09:25:05+07:00",
+        "summary": "Amran atau Sugiono akan menggantikan Gibran Rakabuming Raka yang mengundurkan diri pada 12 November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Antam Logam Mulia Anjlok Rp45.000, Buyback Ambruk Rp80.000",
+        "url": "https://www.cnbcindonesia.com/research/20261211085806-128-793153/harga-emas-antam-logam-mulia-anjlok-rp45000-buyback-ambruk-rp80000",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T09:10:00+07:00",
+        "summary": "Harga emas batangan produksi PT Aneka Tambang (Antam) Logam Mulia terjun bebas pada perdagangan hari ini, Jumat (11/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "buyback"
+        ],
+        "negative_terms": [
+          "anjlok"
+        ]
+      },
+      {
+        "title": "Jelang Pemilihan Wapres, Rupiah Dibuka ke Posisi Rp18.375/US$",
+        "url": "https://www.cnbcindonesia.com/market/20261211090149-17-793154/jelang-pemilihan-wapres-rupiah-dibuka-ke-posisi-rp18375-us-",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T09:07:07+07:00",
+        "summary": "Rupiah membuka perdagangan akhir pekan dengan pelemahan terhadap dolar Amerika Serikat (AS) pada Jumat (11/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Jelang Pemilihan Wapres, IHSG Turun Tajam 1 Persen",
+        "url": "https://www.cnbcindonesia.com/market/20261211085806-17-793151/jelang-pemilihan-wapres-ihsg-turun-tajam-1-persen",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T09:03:25+07:00",
+        "summary": "IHSG dibuka turun 1,05% di level 5.256,82. Tekanan jual berlanjut di tengah rilis data ekonomi global dan agenda domestik penting hari ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "jual",
+          "tekanan jual"
+        ]
+      },
+      {
+        "title": "Cari Cuan Kala Penantian Wapres Baru, Simak 5 Saham Pilihan Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261211081942-17-793131/cari-cuan-kala-penantian-wapres-baru-simak-5-saham-pilihan-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T08:45:06+07:00",
+        "summary": "IHSG menguat 0,95% pada 10 Desember, didorong saham BBCA dan ASII. Investor asing mencatat net sell.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.3333333333333333,
+        "positive_terms": [
+          "menguat",
+          "cuan"
+        ],
+        "negative_terms": [
+          "sell"
+        ]
+      },
+      {
+        "title": "Delisting Marak, Tapi IPO Makin Langka di 2026, Ada Apa?",
+        "url": "https://www.cnbcindonesia.com/market/20261211080928-17-793130/delisting-marak-tapi-ipo-makin-langka-di-2026-ada-apa",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T08:30:17+07:00",
+        "summary": "Menjelang akhir 2026, jumlah IPO di BEI hanya 9 emiten, jauh lebih sedikit dibandingkan 20 emiten yang delisting.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "delisting"
+        ]
+      },
+      {
+        "title": "Batu Bara Panas Jelang Akhir Tahun: China Diserang Salju, India Kritis",
+        "url": "https://www.cnbcindonesia.com/research/20261211075534-128-793120/batu-bara-panas-jelang-akhir-tahun-china-diserang-salju-india-kritis",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T08:15:35+07:00",
+        "summary": "Harga batu bara terus merangkak naik menjelang akhir tahun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Wall Street Ambles, Bursa Asia Ikut Terguncang, Kospi Paling Parah",
+        "url": "https://www.cnbcindonesia.com/market/20261211072824-17-793113/wall-street-ambles-bursa-asia-ikut-terguncang-kospi-paling-parah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T07:59:36+07:00",
+        "summary": "Bursa saham Asia melemah pada 11 Desember 2026, dipicu aksi jual di AS dan kekhawatiran sektor AI. Indeks Kospi anjlok 4,19%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah",
+          "anjlok",
+          "ambles",
+          "jual"
+        ]
+      },
+      {
+        "title": "325 Emiten Belum Penuhi Freefloat, BEI Ambil Langkah Cegah Delisting",
+        "url": "https://www.cnbcindonesia.com/market/20261211074746-17-793116/325-emiten-belum-penuhi-freefloat-bei-ambil-langkah-cegah-delisting",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T07:54:04+07:00",
+        "summary": "Bursa Efek Indonesia siapkan langkah untuk bantu 325 emiten penuhi ketentuan free float 15%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "delisting"
+        ]
+      },
+      {
+        "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini, Ada yang Naik",
+        "url": "https://www.cnbcindonesia.com/research/20261211074530-128-793115/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-ada-yang-naik",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T07:47:10+07:00",
+        "summary": "Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian menguat pada hari ini, Jumat (11/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Dana Asing Kabur Rp 179,6 Miliar, Asing Lepas 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261211055356-17-793097/dana-asing-kabur-rp-1796-miliar-asing-lepas-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T07:35:01+07:00",
+        "summary": "IHSG ditutup menguat 0,95% di level 5.312,36 pada 10 Desember 2026. Investor asing mencatat penjualan bersih Rp179,63 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Melaju di Zona Hijau, Asing Borong 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261211054711-17-793096/ihsg-melaju-di-zona-hijau-asing-borong-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T07:25:11+07:00",
+        "summary": "IHSG ditutup menguat 0,95% di level 5.312,36. Investor asing aktif membeli saham, meski mencatat net sell Rp179,63 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": [
+          "sell"
+        ]
+      },
+      {
+        "title": "Transaksi Harian Saham Sepi, BEI Bakal Panggil Sekuritas dan MI",
+        "url": "https://www.cnbcindonesia.com/market/20261211071238-17-793111/transaksi-harian-saham-sepi-bei-bakal-panggil-sekuritas-mi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T07:16:41+07:00",
+        "summary": "Bursa Efek Indonesia akan berkomunikasi dengan pelaku pasar terkait penurunan nilai transaksi harian. BEI pantau faktor penyebab dan dampaknya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "penurunan"
+        ]
+      },
+      {
+        "title": "Cara Bank Jago Mendorong Talenta Berani Berinovasi",
+        "url": "https://keuangan.kontan.co.id/news/cara-bank-jago-mendorong-talenta-berani-berinovasi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-11T07:00:18+07:00",
+        "summary": "Bank Jago membangun budaya kerja yang bisa mendorong talenta semakin berani berinovasi dan mengembangkan potensi diri",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}
