@@ -1,33 +1,27 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-10T22:21+07:00",
+ "generated_for": "2026-12-11T15:20+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 587,
- "kept": 149,
- "dropped_noise": 24,
+ "scanned": 526,
+ "kept": 143,
+ "dropped_noise": 25,
  "items": [
   {
-   "published": "2026-12-09T16:26+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-11T06:17+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "OJK Serahkan Tiga Tersangka Manipulasi Perdagangan Saham ARTI ke Kejari",
-   "link": "https://keuangan.kontan.co.id/news/ojk-serahkan-tiga-tersangka-manipulasi-perdagangan-saham-arti-ke-kejari",
-   "score": 10,
+   "title": "Minim Katalis, IHSG Masih Dibayangi The Fed dan MSCI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130363/minim-katalis-ihsg-masih-dibayangi-the-fed-dan-msci",
+   "score": 9,
    "categories": [
     "kebijakan",
-    "pasar",
-    "emiten"
+    "global",
+    "pasar"
    ],
-   "tickers": [
-    "ARTI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-10T16:05+07:00",
@@ -72,6 +66,38 @@
     "kebijakan",
     "global",
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T07:54+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "325 Emiten Belum Penuhi Freefloat, BEI Ambil Langkah Cegah Delisting",
+   "link": "https://www.cnbcindonesia.com/market/20261211074746-17-793116/325-emiten-belum-penuhi-freefloat-bei-ambil-langkah-cegah-delisting",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T06:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Kaji IPO di Bursa Sendiri, Danantara Jadi Investor?",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130367/bei-kaji-ipo-di-bursa-sendiri-danantara-jadi-investor",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -145,42 +171,6 @@
    ]
   },
   {
-   "published": "2026-12-09T13:50+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Terancam Shutdown, Trump Ancam Tarik Pasukan - OJK Bongkar Saham ARTI",
-   "link": "https://www.cnbcindonesia.com/news/20261209114735-8-792378/terancam-shutdown-trump-ancam-tarik-pasukan--ojk-bongkar-saham-arti",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "ARTI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-09T11:54+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Seret 3 Tersangka ke Jaksa, Ini Kronologi Manipulasi Saham ARTI",
-   "link": "https://www.cnbcindonesia.com/market/20261209115150-17-792330/ojk-seret-3-tersangka-ke-jaksa-ini-kronologi-manipulasi-saham-arti",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "ARTI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-10T19:51+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -199,61 +189,109 @@
    "also_in": []
   },
   {
-   "published": "2026-12-09T16:51+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Telkomsigma Divestasi 70% Saham Collega ke Vela",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130207/telkomsigma-divestasi-70-saham-collega-ke-vela",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-09T15:05+07:00",
+   "published": "2026-12-11T11:52+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Rupiah Ditutup Menguat Tipis, Dolar AS Turun ke Rp18.365",
-   "link": "https://www.cnbcindonesia.com/market/20261209150215-17-792439/rupiah-ditutup-menguat-tipis-dolar-as-turun-ke-rp18365",
-   "score": 7,
+   "title": "Video: Sambut Cawapres, IHSG Anjlok 2%-Rupiah Longsor ke Rp18.400/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261211114315-19-793247/video-sambut-cawapres-ihsg-anjlok-2-rupiah-longsor-ke-rp18400-usd",
+   "score": 6,
    "categories": [
+    "pasar",
     "kurs"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_investasi"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-12-09T12:06+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-11T09:14+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Telkomsigma Teken CSPA Divestasi 70% Saham Collega ke Vela Software",
-   "link": "https://www.cnbcindonesia.com/market/20261209115305-17-792332/telkomsigma-teken-cspa-divestasi-70-saham-collega-ke-vela-software",
-   "score": 7,
+   "title": "IHSG Susul Wall Street, Senasib dengan Bursa Asia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130392/ihsg-susul-wall-street-senasib-dengan-bursa-asia",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi"
+    "global",
+    "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T08:36+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Bisa Bernasib Seperti Wall Street, Cermati Support 5.300",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130384/ihsg-bisa-bernasib-seperti-wall-street-cermati-support-5-300",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
    ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T08:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Bos BEI Belum Ikut Jejak Bursa AS Perpanjang Jam Perdagangan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130380/bos-bei-belum-ikut-jejak-bursa-as-perpanjang-jam-perdagangan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T07:59+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Wall Street Ambles, Bursa Asia Ikut Terguncang, Kospi Paling Parah",
+   "link": "https://www.cnbcindonesia.com/market/20261211072824-17-793113/wall-street-ambles-bursa-asia-ikut-terguncang-kospi-paling-parah",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T07:16+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Transaksi Harian Saham Sepi, BEI Bakal Panggil Sekuritas dan MI",
+   "link": "https://www.cnbcindonesia.com/market/20261211071238-17-793111/transaksi-harian-saham-sepi-bei-bakal-panggil-sekuritas-mi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T07:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Siap Tempuh Jalur Pidana Pelaku Goreng Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130370/ojk-siap-tempuh-jalur-pidana-pelaku-goreng-saham",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-10T18:00+07:00",
@@ -355,69 +393,6 @@
    "categories": [
     "kebijakan",
     "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T12:25+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Masih Dibayangi Masalah Struktural Saat The Fed Hawkish",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130266/rupiah-masih-dibayangi-masalah-struktural-saat-the-fed-hawkish",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T11:47+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video:FFR Naik 25 Bps, IHSG Menguat Tapi Rupiah Anjlok ke Rp18.380/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261210113516-19-792859/videoffr-naik-25-bps-ihsg-menguat-tapi-rupiah-anjlok-ke-rp18380-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T08:21+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Naik Rp20.000, Buyback 2 Kali Lipatnya",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130240/harga-emas-antam-hari-ini-naik-rp20-000-buyback-2-kali-lipatnya",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T07:55+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Fed Hawkish, Rupiah Masih Dibayangi Rapuhnya Fundamental Domestik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130237/fed-hawkish-rupiah-masih-dibayangi-rapuhnya-fundamental-domestik",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
    ],
    "tickers": [],
    "flags": [],
