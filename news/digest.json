@@ -1,60 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-12T09:15+07:00",
+ "generated_for": "2026-12-12T22:13+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 417,
- "kept": 89,
- "dropped_noise": 6,
+ "scanned": 407,
+ "kept": 66,
+ "dropped_noise": 3,
  "items": [
-  {
-   "published": "2026-12-11T06:17+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Minim Katalis, IHSG Masih Dibayangi The Fed dan MSCI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130363/minim-katalis-ihsg-masih-dibayangi-the-fed-dan-msci",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T07:54+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "325 Emiten Belum Penuhi Freefloat, BEI Ambil Langkah Cegah Delisting",
-   "link": "https://www.cnbcindonesia.com/market/20261211074746-17-793116/325-emiten-belum-penuhi-freefloat-bei-ambil-langkah-cegah-delisting",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T06:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Kaji IPO di Bursa Sendiri, Danantara Jadi Investor?",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130367/bei-kaji-ipo-di-bursa-sendiri-danantara-jadi-investor",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
   {
    "published": "2026-12-11T16:37+07:00",
    "source": "kontan_keuangan",
@@ -135,90 +87,30 @@
    "also_in": []
   },
   {
-   "published": "2026-12-11T09:14+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Susul Wall Street, Senasib dengan Bursa Asia",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130392/ihsg-susul-wall-street-senasib-dengan-bursa-asia",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T08:36+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Bisa Bernasib Seperti Wall Street, Cermati Support 5.300",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130384/ihsg-bisa-bernasib-seperti-wall-street-cermati-support-5-300",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T08:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Bos BEI Belum Ikut Jejak Bursa AS Perpanjang Jam Perdagangan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130380/bos-bei-belum-ikut-jejak-bursa-as-perpanjang-jam-perdagangan",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T07:59+07:00",
+   "published": "2026-12-12T19:45+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Wall Street Ambles, Bursa Asia Ikut Terguncang, Kospi Paling Parah",
-   "link": "https://www.cnbcindonesia.com/market/20261211072824-17-793113/wall-street-ambles-bursa-asia-ikut-terguncang-kospi-paling-parah",
-   "score": 6,
+   "title": "Deretan Emiten Mau Delisting, Siapkan Buyback hingga Ratusan M",
+   "link": "https://www.cnbcindonesia.com/market/20261212173008-17-793618/deretan-emiten-mau-delisting-siapkan-buyback-hingga-ratusan-m",
+   "score": 5,
    "categories": [
-    "global",
-    "pasar"
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-11T07:16+07:00",
+   "published": "2026-12-12T11:00+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Transaksi Harian Saham Sepi, BEI Bakal Panggil Sekuritas dan MI",
-   "link": "https://www.cnbcindonesia.com/market/20261211071238-17-793111/transaksi-harian-saham-sepi-bei-bakal-panggil-sekuritas-mi",
-   "score": 6,
+   "title": "Heboh Emas 30.000 Ton Ditemukan di Banten, Berakhir Dirampok Asing",
+   "link": "https://www.cnbcindonesia.com/market/20261212082053-17-793557/heboh-emas-30000-ton-ditemukan-di-banten-berakhir-dirampok-asing",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T07:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Siap Tempuh Jalur Pidana Pelaku Goreng Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130370/ojk-siap-tempuh-jalur-pidana-pelaku-goreng-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
+    "pasar",
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
@@ -392,19 +284,121 @@
    "also_in": []
   },
   {
-   "published": "2026-12-11T09:50+07:00",
+   "published": "2026-12-11T17:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Alasan Saham VKTR Sempoyongan Sampai Akhir Tahun",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130399/alasan-saham-vktr-sempoyongan-sampai-akhir-tahun",
-   "score": 5,
+   "title": "RKAB Batu Bara 2027 Dibatasi, Penambang Bisa Efisiensi hingga PHK",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
+   "score": 4,
    "categories": [
-    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-11T13:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Limbah Kelapa Jadi Produk Ekspor, BRI Bina UMKM Subang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130442/limbah-kelapa-jadi-produk-ekspor-bri-bina-umkm-subang",
+   "score": 4,
+   "categories": [
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "VKTR"
+    "BBRI"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T21:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Cek Dompet! Ini Daftar Uang Rupiah yang Dicabut Peredarannya oleh BI",
+   "link": "https://www.cnbcindonesia.com/market/20261212170126-17-793616/cek-dompet-ini-daftar-uang-rupiah-yang-dicabut-peredarannya-oleh-bi",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T21:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Anthropic Akan Masuk Nasdaq 100, CoreWeave Keluar",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130502/anthropic-akan-masuk-nasdaq-100-coreweave-keluar",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T17:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Harta Orang Terkaya RI Menguap Rp2.354 T Imbas IHSG Rontok",
+   "link": "https://www.cnbcindonesia.com/market/20261212135206-17-793589/harta-orang-terkaya-ri-menguap-rp2354-t-imbas-ihsg-rontok",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T17:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Transaksi Harian Bursa Anjlok 38% Sepekan saat IHSG Longsor 4%",
+   "link": "https://www.cnbcindonesia.com/market/20261212133145-17-793587/transaksi-harian-bursa-anjlok-38-sepekan-saat-ihsg-longsor-4",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T17:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "IHSG Anjlok 4% Sepekan, Kapitalisasi Pasar Menguap Rp313 T",
+   "link": "https://www.cnbcindonesia.com/market/20261212132814-17-793586/ihsg-anjlok-4-sepekan-kapitalisasi-pasar-menguap-rp313-t",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T17:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Kulik Strategi Investasi MI Hadapi Sentimen MSCI hingga SdanP DJI",
+   "link": "https://www.cnbcindonesia.com/market/20261204143743-19-791195/video-kulik-strategi-investasi-mi-hadapi-sentimen-msci-hingga-sp-dji",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   }

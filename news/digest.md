@@ -1,26 +1,19 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-12T09:15+07:00 WIB | jendela 36 jam | dipindai 417, lolos 89, dibuang sebagai noise 6.
+Berita terbaru: 2026-12-12T22:13+07:00 WIB | jendela 36 jam | dipindai 407, lolos 66, dibuang sebagai noise 3.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
 - **7** T3 12-11 16:37 kontan_keuangan: OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah [ASII] (kebijakan/emiten; watchlist) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah>
 
 ## Teratas
-- **9** T3 12-11 06:17 bloomberg_technoz: Minim Katalis, IHSG Masih Dibayangi The Fed dan MSCI (kebijakan/global/pasar) <https://www.bloombergtechnoz.com/detail-news/130363/minim-katalis-ihsg-masih-dibayangi-the-fed-dan-msci>
-- **8** T3 12-11 07:54 cnbc_indonesia_market: 325 Emiten Belum Penuhi Freefloat, BEI Ambil Langkah Cegah Delisting (kebijakan/pasar/korporasi) <https://www.cnbcindonesia.com/market/20261211074746-17-793116/325-emiten-belum-penuhi-freefloat-bei-ambil-langkah-cegah-delisting>
-- **8** T3 12-11 06:10 bloomberg_technoz: BEI Kaji IPO di Bursa Sendiri, Danantara Jadi Investor? (kebijakan/pasar/korporasi) <https://www.bloombergtechnoz.com/detail-news/130367/bei-kaji-ipo-di-bursa-sendiri-danantara-jadi-investor>
 - **7** T3 12-11 16:37 kontan_keuangan: OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah [ASII] (kebijakan/emiten; watchlist) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah>
 - **6** T3 12-12 07:00 bloomberg_technoz: Harga Minyak Turun, Saham AS Menguat Setelah Tertekan Hebat (global/pasar) <https://www.bloombergtechnoz.com/detail-news/130472/harga-minyak-turun-saham-as-menguat-setelah-tertekan-hebat>
 - **6** T3 12-11 18:59 cnbc_indonesia_market: Rupiah-IHSG Loyo di Momentum Pemilihan: Ini Bukan Soal Wapres! (pasar/kurs) <https://www.cnbcindonesia.com/market/20261211185251-17-793466/rupiah-ihsg-loyo-di-momentum-pemilihan-ini-bukan-soal-wapres>
 - **6** T3 12-11 18:50 bloomberg_technoz: Kecemasan Investor Wall Street Terkait Saham Teknologi Surut (global/pasar) <https://www.bloombergtechnoz.com/detail-news/130463/kecemasan-investor-wall-street-terkait-saham-teknologi-surut>
 - **6** T3 12-11 11:52 cnbc_indonesia_market: Video: Sambut Cawapres, IHSG Anjlok 2%-Rupiah Longsor ke Rp18.400/USD (pasar/kurs) <https://www.cnbcindonesia.com/market/20261211114315-19-793247/video-sambut-cawapres-ihsg-anjlok-2-rupiah-longsor-ke-rp18400-usd>
-- **6** T3 12-11 09:14 bloomberg_technoz: IHSG Susul Wall Street, Senasib dengan Bursa Asia (global/pasar) <https://www.bloombergtechnoz.com/detail-news/130392/ihsg-susul-wall-street-senasib-dengan-bursa-asia>
-- **6** T3 12-11 08:36 bloomberg_technoz: IHSG Bisa Bernasib Seperti Wall Street, Cermati Support 5.300 (global/pasar) <https://www.bloombergtechnoz.com/detail-news/130384/ihsg-bisa-bernasib-seperti-wall-street-cermati-support-5-300>
-- **6** T3 12-11 08:30 bloomberg_technoz: Bos BEI Belum Ikut Jejak Bursa AS Perpanjang Jam Perdagangan (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/130380/bos-bei-belum-ikut-jejak-bursa-as-perpanjang-jam-perdagangan>
-- **6** T3 12-11 07:59 cnbc_indonesia_market: Wall Street Ambles, Bursa Asia Ikut Terguncang, Kospi Paling Parah (global/pasar) <https://www.cnbcindonesia.com/market/20261211072824-17-793113/wall-street-ambles-bursa-asia-ikut-terguncang-kospi-paling-parah>
-- **6** T3 12-11 07:16 cnbc_indonesia_market: Transaksi Harian Saham Sepi, BEI Bakal Panggil Sekuritas dan MI (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261211071238-17-793111/transaksi-harian-saham-sepi-bei-bakal-panggil-sekuritas-mi>
-- **6** T3 12-11 07:00 bloomberg_technoz: OJK Siap Tempuh Jalur Pidana Pelaku Goreng Saham (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/130370/ojk-siap-tempuh-jalur-pidana-pelaku-goreng-saham>
+- **5** T3 12-12 19:45 cnbc_indonesia_market: Deretan Emiten Mau Delisting, Siapkan Buyback hingga Ratusan M (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261212173008-17-793618/deretan-emiten-mau-delisting-siapkan-buyback-hingga-ratusan-m>
+- **5** T3 12-12 11:00 cnbc_indonesia_market: Heboh Emas 30.000 Ton Ditemukan di Banten, Berakhir Dirampok Asing (pasar/komoditas) <https://www.cnbcindonesia.com/market/20261212082053-17-793557/heboh-emas-30000-ton-ditemukan-di-banten-berakhir-dirampok-asing>
 - **5** T3 12-11 18:03 kontan_keuangan: Saham Big Banks Melemah Usai Wapres Amran Terpilih, BMRI Paling Banyak Dijual Asing [BMRI] (pasar/emiten) <https://keuangan.kontan.co.id/news/saham-big-banks-melemah-usai-wapres-amran-terpilih-bmri-paling-banyak-dijual-asing>
 - **5** T3 12-11 17:42 cnbc_indonesia_market: Ajaib Gandeng ICEx, Bidik Akses Saham RI ke Investor Global (pasar; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/market/20261211172859-17-793432/ajaib-gandeng-icex-bidik-akses-saham-ri-ke-investor-global>
 - **5** T3 12-11 15:52 cnbc_indonesia_market: Amran Sulaiman Sah Jadi Wapres, Saham Bayan (BYAN) Tiba-Tiba Anjlok [BYAN] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261211154931-17-793370/amran-sulaiman-sah-jadi-wapres-saham-bayan--byan--tiba-tiba-anjlok>
@@ -31,4 +24,11 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-11 13:30 bloomberg_technoz: Ajaib dan ICEx Jajaki Tokenisasi Saham RI untuk Investor Global (pasar; terkonfirmasi, juga di cnbc_indonesia_market) <https://www.bloombergtechnoz.com/detail-news/130425/ajaib-dan-icex-jajaki-tokenisasi-saham-ri-untuk-investor-global>
 - **5** T3 12-11 13:17 cnbc_indonesia_market: Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa? [GOTO] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261211131508-17-793294/pendiri-gojek-kevin-aluwi-jual-seluruh-saham-goto-miliknya-ada-apa>
 - **5** T3 12-11 12:30 cnbc_indonesia_market: Mau Hengkang dari Bursa, IGAR Tebus Saham Publik di Harga Rp1.200 [IGAR] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261211120943-17-793265/mau-hengkang-dari-bursa-igar-tebus-saham-publik-di-harga-rp1200>
-- **5** T3 12-11 09:50 bloomberg_technoz: Alasan Saham VKTR Sempoyongan Sampai Akhir Tahun [VKTR] (pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/130399/alasan-saham-vktr-sempoyongan-sampai-akhir-tahun>
+- **4** T3 12-11 17:20 bloomberg_technoz: RKAB Batu Bara 2027 Dibatasi, Penambang Bisa Efisiensi hingga PHK (komoditas; terkonfirmasi, juga di cnbc_indonesia_news) <https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk>
+- **4** T3 12-11 13:00 bloomberg_technoz: Limbah Kelapa Jadi Produk Ekspor, BRI Bina UMKM Subang [BBRI] (komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/130442/limbah-kelapa-jadi-produk-ekspor-bri-bina-umkm-subang>
+- **3** T3 12-12 21:45 cnbc_indonesia_market: Cek Dompet! Ini Daftar Uang Rupiah yang Dicabut Peredarannya oleh BI (kurs) <https://www.cnbcindonesia.com/market/20261212170126-17-793616/cek-dompet-ini-daftar-uang-rupiah-yang-dicabut-peredarannya-oleh-bi>
+- **3** T3 12-12 21:00 bloomberg_technoz: Anthropic Akan Masuk Nasdaq 100, CoreWeave Keluar (global) <https://www.bloombergtechnoz.com/detail-news/130502/anthropic-akan-masuk-nasdaq-100-coreweave-keluar>
+- **3** T3 12-12 17:45 cnbc_indonesia_market: Harta Orang Terkaya RI Menguap Rp2.354 T Imbas IHSG Rontok (pasar) <https://www.cnbcindonesia.com/market/20261212135206-17-793589/harta-orang-terkaya-ri-menguap-rp2354-t-imbas-ihsg-rontok>
+- **3** T3 12-12 17:30 cnbc_indonesia_market: Transaksi Harian Bursa Anjlok 38% Sepekan saat IHSG Longsor 4% (pasar) <https://www.cnbcindonesia.com/market/20261212133145-17-793587/transaksi-harian-bursa-anjlok-38-sepekan-saat-ihsg-longsor-4>
+- **3** T3 12-12 17:10 cnbc_indonesia_market: IHSG Anjlok 4% Sepekan, Kapitalisasi Pasar Menguap Rp313 T (pasar) <https://www.cnbcindonesia.com/market/20261212132814-17-793586/ihsg-anjlok-4-sepekan-kapitalisasi-pasar-menguap-rp313-t>
+- **3** T3 12-12 17:00 cnbc_indonesia_market: Video: Kulik Strategi Investasi MI Hadapi Sentimen MSCI hingga SdanP DJI (kebijakan) <https://www.cnbcindonesia.com/market/20261204143743-19-791195/video-kulik-strategi-investasi-mi-hadapi-sentimen-msci-hingga-sp-dji>
