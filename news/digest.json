@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-11T15:20+07:00",
+ "generated_for": "2026-12-12T09:15+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 526,
- "kept": 143,
- "dropped_noise": 25,
+ "scanned": 417,
+ "kept": 89,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-11T06:17+07:00",
@@ -13,54 +13,6 @@
    "tier": 3,
    "title": "Minim Katalis, IHSG Masih Dibayangi The Fed dan MSCI",
    "link": "https://www.bloombergtechnoz.com/detail-news/130363/minim-katalis-ihsg-masih-dibayangi-the-fed-dan-msci",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T16:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: The Fed Bisa Naik 2X di 2027, Ini Efeknya ke IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261210152052-19-792967/video-the-fed-bisa-naik-2x-di-2027-ini-efeknya-ke-ihsg-rupiah",
-   "score": 9,
-   "categories": [
-    "global",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T12:51+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Efek Sinyal 2x Kenaikan Bunga the Fed 2027 ke IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261210105732-19-792847/video-efek-sinyal-2x-kenaikan-bunga-the-fed-2027-ke-ihsg-rupiah",
-   "score": 9,
-   "categories": [
-    "global",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T07:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Sentimen Bursa Asia Menguat usai The Fed Kerek Suku Bunga Acuan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130235/sentimen-bursa-asia-menguat-usai-the-fed-kerek-suku-bunga-acuan",
    "score": 9,
    "categories": [
     "kebijakan",
@@ -104,87 +56,66 @@
    "also_in": []
   },
   {
-   "published": "2026-12-10T16:44+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Siap Salurkan Ganti Rugi Korban Goreng Saham, Tak Perlu Klaim",
-   "link": "https://www.cnbcindonesia.com/market/20261210162432-17-792993/ojk-siap-salurkan-ganti-rugi-korban-goreng-saham-tak-perlu-klaim",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T16:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Tak Semua Investor Saham Bisa Dapat Ganti Rugi, Ini Syarat dari OJK",
-   "link": "https://www.cnbcindonesia.com/market/20261210144610-17-792939/tak-semua-investor-saham-bisa-dapat-ganti-rugi-ini-syarat-dari-ojk",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T15:02+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK: 4 Saham Ini Terseret Kasus, Investor Bisa Dapat Ganti Rugi",
-   "link": "https://www.cnbcindonesia.com/market/20261210145850-17-792944/ojk-4-saham-ini-terseret-kasus-investor-bisa-dapat-ganti-rugi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T14:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Trump Kritik The Fed Usai Suku Bunga Naik 25 Bps",
-   "link": "https://www.cnbcindonesia.com/news/20261210133423-8-792905/video-trump-kritik-the-fed-usai-suku-bunga-naik-25-bps",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-10T19:51+07:00",
+   "published": "2026-12-11T16:37+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Bank Kasikorn (BMAS) Rampungkan Rights Issue, Jumlah Saham Bertambah",
-   "link": "https://keuangan.kontan.co.id/news/bank-kasikorn-bmas-rampungkan-rights-issue-jumlah-saham-bertambah",
+   "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah",
    "score": 7,
    "categories": [
-    "pasar",
-    "korporasi",
+    "kebijakan",
     "emiten"
    ],
    "tickers": [
-    "BMAS"
+    "ASII"
    ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T07:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Minyak Turun, Saham AS Menguat Setelah Tertekan Hebat",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130472/harga-minyak-turun-saham-as-menguat-setelah-tertekan-hebat",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T18:59+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Rupiah-IHSG Loyo di Momentum Pemilihan: Ini Bukan Soal Wapres!",
+   "link": "https://www.cnbcindonesia.com/market/20261211185251-17-793466/rupiah-ihsg-loyo-di-momentum-pemilihan-ini-bukan-soal-wapres",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T18:50+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kecemasan Investor Wall Street Terkait Saham Teknologi Surut",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130463/kecemasan-investor-wall-street-terkait-saham-teknologi-surut",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -294,110 +225,209 @@
    "also_in": []
   },
   {
-   "published": "2026-12-10T18:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-11T18:03+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "OJK Susun White Paper, Muat Isu Struktural Bursa Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130347/ojk-susun-white-paper-muat-isu-struktural-bursa-saham",
-   "score": 6,
+   "title": "Saham Big Banks Melemah Usai Wapres Amran Terpilih, BMRI Paling Banyak Dijual Asing",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-melemah-usai-wapres-amran-terpilih-bmri-paling-banyak-dijual-asing",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "pasar",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "BMRI"
+   ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-10T17:43+07:00",
+   "published": "2026-12-11T17:42+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "BEI Ungkap 3 Emiten Benahi Free Float, Ada yang Turun Tajam",
-   "link": "https://www.cnbcindonesia.com/market/20261210173041-17-793026/bei-ungkap-3-emiten-benahi-free-float-ada-yang-turun-tajam",
-   "score": 6,
+   "title": "Ajaib Gandeng ICEx, Bidik Akses Saham RI ke Investor Global",
+   "link": "https://www.cnbcindonesia.com/market/20261211172859-17-793432/ajaib-gandeng-icex-bidik-akses-saham-ri-ke-investor-global",
+   "score": 5,
    "categories": [
-    "kebijakan",
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-11T15:52+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Amran Sulaiman Sah Jadi Wapres, Saham Bayan (BYAN) Tiba-Tiba Anjlok",
+   "link": "https://www.cnbcindonesia.com/market/20261211154931-17-793370/amran-sulaiman-sah-jadi-wapres-saham-bayan--byan--tiba-tiba-anjlok",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BYAN"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T14:21+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Gelombang Delisting Hantam Bursa RI, Ini Penyebabnya",
+   "link": "https://www.cnbcindonesia.com/market/20261211141843-17-793336/gelombang-delisting-hantam-bursa-ri-ini-penyebabnya",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-10T16:59+07:00",
+   "published": "2026-12-11T13:47+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
+   "link": "https://keuangan.kontan.co.id/news/asing-lego-saham-bank-himbara-pada-sesi-i-jumat-1112-bbca-dan-bris-catat-net-buy",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BRIS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T13:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "OJK Kembalikan Uang Manipulasi Saham Rp28,8 Miliar ke Investor",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130342/ojk-kembalikan-uang-manipulasi-saham-rp28-8-miliar-ke-investor",
-   "score": 6,
+   "title": "RKAB Batu Bara 2027: Momentum Jaga Cadangan, Dongkrak Royalti",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130423/rkab-batu-bara-2027-momentum-jaga-cadangan-dongkrak-royalti",
+   "score": 5,
    "categories": [
     "kebijakan",
-    "pasar"
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-10T16:55+07:00",
+   "published": "2026-12-11T13:35+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Bunga The Fed Naik, Apa BI Rate Harus Ikutan? Ini Kata Kemenkeu",
-   "link": "https://www.cnbcindonesia.com/news/20261210151547-4-792975/bunga-the-fed-naik-apa-bi-rate-harus-ikutan-ini-kata-kemenkeu",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T16:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Sentimen The Fed Bikin Rupiah Tertekan, Yield SBN Makin Menjulang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130327/sentimen-the-fed-bikin-rupiah-tertekan-yield-sbn-makin-menjulang",
-   "score": 6,
+   "title": "DSI: Nilai Ekspor Batu Bara Hingga Minyak Kelapa Sawit Tembus Rp800 T",
+   "link": "https://www.cnbcindonesia.com/news/20261211123929-4-793280/dsi-nilai-ekspor-batu-bara-hingga-minyak-kelapa-sawit-tembus-rp800-t",
+   "score": 5,
    "categories": [
     "global",
-    "kurs"
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-10T15:15+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-11T13:30+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Ikuti The Fed, Bank Sentral UEA Naikkan Suku Bunga Acuan 25 Bps",
-   "link": "https://www.cnbcindonesia.com/market/20261210135738-19-792917/ikuti-the-fed-bank-sentral-uea-naikkan-suku-bunga-acuan-25-bps",
-   "score": 6,
+   "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham RI untuk Investor Global",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130425/ajaib-dan-icex-jajaki-tokenisasi-saham-ri-untuk-investor-global",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-10T14:18+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Bakal Cek Data Pemilik Saham, Bank Kustodian Bisa Hubungi Investor",
-   "link": "https://www.cnbcindonesia.com/market/20261210134629-17-792923/ojk-bakal-cek-data-pemilik-saham-bank-kustodian-bisa-hubungi-investor",
-   "score": 6,
-   "categories": [
-    "kebijakan",
     "pasar"
    ],
    "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-11T13:17+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa?",
+   "link": "https://www.cnbcindonesia.com/market/20261211131508-17-793294/pendiri-gojek-kevin-aluwi-jual-seluruh-saham-goto-miliknya-ada-apa",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "GOTO"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T12:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Mau Hengkang dari Bursa, IGAR Tebus Saham Publik di Harga Rp1.200",
+   "link": "https://www.cnbcindonesia.com/market/20261211120943-17-793265/mau-hengkang-dari-bursa-igar-tebus-saham-publik-di-harga-rp1200",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "IGAR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-11T09:50+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Alasan Saham VKTR Sempoyongan Sampai Akhir Tahun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130399/alasan-saham-vktr-sempoyongan-sampai-akhir-tahun",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "VKTR"
+   ],
    "flags": [],
    "also_in": []
   }
  ],
- "watchlist_hits": []
+ "watchlist_hits": [
+  {
+   "published": "2026-12-11T16:37+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  }
+ ]
 }
