@@ -1,0 +1,296 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-12T03:31:19Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Jurus Anak Presiden Selamatkan Rupiah, Ajak Warga Kompak Buang Dolar",
+        "url": "https://www.cnbcindonesia.com/market/20261211221423-17-793529/jurus-anak-presiden-selamatkan-rupiah-ajak-warga-kompak-buang-dolar",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-12T09:15:00+07:00",
+        "summary": "Artikel ini membahas krisis moneter 1997-1998 di Indonesia, gerakan Cinta Rupiah oleh Mbak Tutut, dan dampaknya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Lewat Mandiri Mikro Fest 2026, Bank Mandiri Dampingi UMKM Naik Kelas di 5 Kota Besar",
+        "url": "https://keuangan.kontan.co.id/news/lewat-mandiri-mikro-fest-2026-bank-mandiri-dampingi-umkm-naik-kelas-di-5-kota-besar",
+        "source": "kontan/keuangan",
+        "published": "2026-12-12T09:01:53+07:00",
+        "summary": "Bank Mandiri kembali menggelar Mandiri Mikro Fest (MMF) di mana peserta mendapat pelatihan dan pendampingan untuk mengembangkan usahanya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Deretan PR Berat Amran Sulaiman: Benahi Pangan, Energi - Pengangguran",
+        "url": "https://www.cnbcindonesia.com/research/20261211132248-128-793298/deretan-pr-berat-amran-sulaiman-benahi-pangan-energi--pengangguran",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-12T09:00:45+07:00",
+        "summary": "Amran akan mendampingi Presiden Prabowo Subianto menjalankan sisa masa pemerintahan hingga 2029.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Antam Naik Jadi Rp2.495.000 per Gram, Buyback Jadi Berapa?",
+        "url": "https://www.cnbcindonesia.com/research/20261212082711-128-793560/harga-emas-antam-naik-jadi-rp2495000-per-gram-buyback-jadi-berapa",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-12T08:34:11+07:00",
+        "summary": "Harga emas batangan produksi PT Aneka Tambang (Antam) Logam Mulia menguat pada perdagangan hari ini, Sabtu (12/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "menguat",
+          "buyback"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "12 Keturunan Kaya Raya Berkat Punya Tanaman yang Disebut di Al-Quran",
+        "url": "https://www.cnbcindonesia.com/market/20261211220425-17-793528/12-keturunan-kaya-raya-berkat-punya-tanaman-yang-disebut-di-al-quran",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-12T08:00:00+07:00",
+        "summary": "Artikel ini mengulas sejarah dinasti Sisingamangaraja yang membangun kekayaan dari monopoli kapur barus.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Galeri 24, UBS, Antam dan Antam Retro Hari Ini Ambruk Semua",
+        "url": "https://www.cnbcindonesia.com/research/20261212073105-128-793555/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-ambruk-semua",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-12T07:49:13+07:00",
+        "summary": "Harga emas batangan yang tersedia di Galeri 24 milik Pegadaian kompak melemah pada hari ini, Sabtu (12/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "Kredit UMKM Baru Tumbuh 3,19%, Target Perbankan 2026 Terancam Meleset",
+        "url": "https://keuangan.kontan.co.id/news/kredit-umkm-baru-tumbuh-319-target-perbankan-2026-terancam-meleset",
+        "source": "kontan/keuangan",
+        "published": "2026-12-12T07:24:54+07:00",
+        "summary": "Penyaluran kredit UMKM mulai membaik, tetapi masih jauh dari target 7%-9%. Perbankan berharap dorongan KUR bisa mengakselerasi pertumbuhan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "pertumbuhan",
+          "membaik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Dunia Babak Belur Pekan Ini, The Fed Jadi Biang Keroknya",
+        "url": "https://www.cnbcindonesia.com/research/20261212065036-128-793551/harga-emas-dunia-babak-belur-pekan-ini-the-fed-jadi-biang-keroknya",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-12T07:00:00+07:00",
+        "summary": "Harga emas dunia melemah 1,60% dalam sepekan. The Fed menaikkan suku bunga dan mengisyaratkan pengetatan moneter lanjutan pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "Wakili Rakyat Kecil, Ini Profil Wakil Presiden RI Andi Amran Sulaiman",
+        "url": "https://www.cnbcindonesia.com/research/20261211162903-131-793390/wakili-rakyat-kecil-ini-profil-wakil-presiden-ri-andi-amran-sulaiman",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T20:40:34+07:00",
+        "summary": "Andi Amran Sulaiman resmi menjabat Wakil Presiden Republik Indonesia masa jabatan 2024-2029.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Minyak Jatuh 5%, Rekor Terendah 4 Bulan: WTI ke Level US$ 70",
+        "url": "https://www.cnbcindonesia.com/research/20261211201849-128-793511/harga-minyak-jatuh-5-rekor-terendah-4-bulan-wti-ke-level-us--70",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T20:35:01+07:00",
+        "summary": "Harga minyak dunia anjlok hampir 6% dan menyentuh level terendah sejak Agustus 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.5,
+        "positive_terms": [
+          "rekor"
+        ],
+        "negative_terms": [
+          "anjlok",
+          "jatuh",
+          "terendah"
+        ]
+      },
+      {
+        "title": "Bos OJK, LPS, Hingga Bahlil Kasih Harapan Ini ke Wapres Amran",
+        "url": "https://www.cnbcindonesia.com/market/20261211203045-17-793513/bos-ojk-lps-hingga-bahlil-kasih-harapan-ini-ke-wapres-amran",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T20:34:24+07:00",
+        "summary": "MPR sepakat menunjuk Andi Amran Sulaiman sebagai Wakil Presiden mendampingi Prabowo. Berbagai harapan disampaikan untuk kesuksesannya dalam menjalankan amanah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ekspansi Pembayaran Digital Harus Diimbangi Mitigasi Risiko",
+        "url": "https://keuangan.kontan.co.id/news/ekspansi-pembayaran-digital-harus-diimbangi-mitigasi-risiko",
+        "source": "kontan/keuangan",
+        "published": "2026-12-11T20:29:20+07:00",
+        "summary": "Lonjakan transaksi digital dan pesatnya pemanfaatan AI menuntut penguatan keamanan, manajemen risiko, serta kepercayaan masyarakat",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Lahirkan 3 Wapres RI, Apa yang Membuat Suku Bugis Istimewa?",
+        "url": "https://www.cnbcindonesia.com/research/20261211184936-128-793484/lahirkan-3-wapres-ri-apa-yang-membuat-suku-bugis-istimewa",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-11T20:10:03+07:00",
+        "summary": "Selain Amran, dua Wakil Presiden RI juga lahir dari keturunan Bugis yakni Jusuf Kalla dan BJ Habibie.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BRI Life Perkuat Penerapan Tata Kelola Perusahaan",
+        "url": "https://keuangan.kontan.co.id/news/bri-life-perkuat-penerapan-tata-kelola-perusahaan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-11T19:55:50+07:00",
+        "summary": "BRI Life memperkuat penerapan tata kelola perusahaan melalui peningkatan kepatuhan, pengawasan internal, dan manajemen risiko",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Ungkap RI Dapat Investasi Nyaris Rp5.500 Triliun Dalam 3 Hari",
+        "url": "https://www.cnbcindonesia.com/market/20261211193405-17-793501/prabowo-ungkap-ri-dapat-investasi-nyaris-rp5500-triliun-dalam-3-hari",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:50:27+07:00",
+        "summary": "Presiden Prabowo Subianto mengatakan Indonesia mendapatkan komitmen investasi senilai nyaris US$300 miliar atau setara Rp5.517 triliun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Pamer Danantara Tak Rugi, SWF Dunia Ada yang Boncos 6 Tahun",
+        "url": "https://www.cnbcindonesia.com/market/20261211193829-17-793496/prabowo-pamer-danantara-tak-rugi-swf-dunia-ada-yang-boncos-6-tahun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:48:29+07:00",
+        "summary": "Presiden Prabowo Subianto bangga dengan kinerja Danantara yang mencatat laba Rp259,6 triliun pada 2025, tanpa kerugian di tahun awal operasionalnya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "laba"
+        ],
+        "negative_terms": [
+          "rugi",
+          "kerugian"
+        ]
+      },
+      {
+        "title": "Prabowo Pamer Danantara: Penghasilan BUMN Naik 3 Kali Lipat",
+        "url": "https://www.cnbcindonesia.com/market/20261211194015-17-793498/prabowo-pamer-danantara-penghasilan-bumn-naik-3-kali-lipat",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:41:50+07:00",
+        "summary": "Presiden Prabowo mengungkapkan peningkatan pendapatan BUMN hingga 300% di bawah Danantara. Ia menyoroti keberhasilan laporan keuangan",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "WIKA Raih Kontrak EPC Pabrik Pupuk NPK Phonska VI Senilai Rp574,74 M",
+        "url": "https://www.cnbcindonesia.com/market/20261211193307-17-793494/wika-raih-kontrak-epc-pabrik-pupuk-npk-phonska-vi-senilai-rp57474-m",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:35:44+07:00",
+        "summary": "PT Wijaya Karya dan WIKA Beton menandatangani kontrak pembangunan Pabrik NPK Phonska VI senilai Rp574,74 miliar untuk mendukung ketahanan pangan Indonesia.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Pegang Bukti Laporan Palsu Perusahaan Kertas RI, Ini Datanya",
+        "url": "https://www.cnbcindonesia.com/market/20261211192129-17-793491/prabowo-pegang-bukti-laporan-palsu-perusahaan-kertas-ri-ini-datanya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:32:38+07:00",
+        "summary": "Presiden Prabowo Subianto menyinggung soal masalah transfer pricing yang terjadi dalam dunia bisnis yang ada di Indonesia.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AAUI, APPI dan Perbarindo Harapkan Ini dari Wapres Baru Terpilih",
+        "url": "https://www.cnbcindonesia.com/market/20261211192403-17-793483/aaui-appi-dan-perbarindo-harapkan-ini-dari-wapres-baru-terpilih",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-11T19:29:02+07:00",
+        "summary": "Pelaku industri keuangan berharap Wakil Presiden baru, Andi Amran Sulaiman, dapat memperkuat peran asuransi dan stabilitas ekonomi nasional.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

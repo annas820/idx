@@ -1,0 +1,64 @@
+{
+  "schema": "idx.sentiment.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-12T03:32:39Z",
+  "cached": true,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": "INCO",
+    "matched_name": "VALE INDONESIA",
+    "label": "neutral",
+    "score": 0.0,
+    "items": 1,
+    "positive": 0,
+    "negative": 0,
+    "neutral": 1,
+    "oldest": "2026-12-10T08:55:09+07:00",
+    "newest": "2026-12-10T08:55:09+07:00",
+    "top_positive_terms": [
+      [
+        "cuan",
+        1
+      ],
+      [
+        "pertumbuhan",
+        1
+      ]
+    ],
+    "top_negative_terms": [
+      [
+        "jual",
+        1
+      ],
+      [
+        "turun",
+        1
+      ]
+    ],
+    "headlines": [
+      {
+        "title": "Siap Cari Ladang Cuan?, Simak 5 Saham Pilihan Hari Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261210081527-17-792776/siap-cari-ladang-cuan-simak-5-saham-pilihan-hari-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-10T08:55:09+07:00",
+        "summary": "IHSG turun 1,68% pada 9 Desember, dipengaruhi aksi jual asing. KETR dan INCO laporkan pertumbuhan pendapatan.",
+        "matched_by": "ticker",
+        "scope": "company",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "cuan",
+          "pertumbuhan"
+        ],
+        "negative_terms": [
+          "turun",
+          "jual"
+        ]
+      }
+    ],
+    "method": "lexicon: (positive - negative) / (positive + negative) per headline over title + summary, Indonesian and English finance terms; mean over matched items"
+  }
+}
