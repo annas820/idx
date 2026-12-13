@@ -1,31 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-12T22:13+07:00",
+ "generated_for": "2026-12-13T14:15+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 407,
- "kept": 66,
- "dropped_noise": 3,
+ "scanned": 141,
+ "kept": 19,
+ "dropped_noise": 2,
  "items": [
-  {
-   "published": "2026-12-11T16:37+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "ASII"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
   {
    "published": "2026-12-12T07:00+07:00",
    "source": "bloomberg_technoz",
@@ -42,45 +23,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-11T18:59+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-13T07:15+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Rupiah-IHSG Loyo di Momentum Pemilihan: Ini Bukan Soal Wapres!",
-   "link": "https://www.cnbcindonesia.com/market/20261211185251-17-793466/rupiah-ihsg-loyo-di-momentum-pemilihan-ini-bukan-soal-wapres",
-   "score": 6,
+   "title": "Suku Bunga Naik, Bank Jaga Likuiditas Valas dan Selektif Kerek Bunga Deposito",
+   "link": "https://keuangan.kontan.co.id/news/suku-bunga-naik-bank-jaga-likuiditas-valas-dan-selektif-kerek-bunga-deposito",
+   "score": 5,
    "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T18:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Kecemasan Investor Wall Street Terkait Saham Teknologi Surut",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130463/kecemasan-investor-wall-street-terkait-saham-teknologi-surut",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T11:52+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Sambut Cawapres, IHSG Anjlok 2%-Rupiah Longsor ke Rp18.400/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261211114315-19-793247/video-sambut-cawapres-ihsg-anjlok-2-rupiah-longsor-ke-rp18400-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
+    "kebijakan",
+    "makro"
    ],
    "tickers": [],
    "flags": [],
@@ -117,204 +68,58 @@
    "also_in": []
   },
   {
-   "published": "2026-12-11T18:03+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Banks Melemah Usai Wapres Amran Terpilih, BMRI Paling Banyak Dijual Asing",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-melemah-usai-wapres-amran-terpilih-bmri-paling-banyak-dijual-asing",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T17:42+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Ajaib Gandeng ICEx, Bidik Akses Saham RI ke Investor Global",
-   "link": "https://www.cnbcindonesia.com/market/20261211172859-17-793432/ajaib-gandeng-icex-bidik-akses-saham-ri-ke-investor-global",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-11T15:52+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Amran Sulaiman Sah Jadi Wapres, Saham Bayan (BYAN) Tiba-Tiba Anjlok",
-   "link": "https://www.cnbcindonesia.com/market/20261211154931-17-793370/amran-sulaiman-sah-jadi-wapres-saham-bayan--byan--tiba-tiba-anjlok",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BYAN"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T14:21+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Gelombang Delisting Hantam Bursa RI, Ini Penyebabnya",
-   "link": "https://www.cnbcindonesia.com/market/20261211141843-17-793336/gelombang-delisting-hantam-bursa-ri-ini-penyebabnya",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T13:47+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
-   "link": "https://keuangan.kontan.co.id/news/asing-lego-saham-bank-himbara-pada-sesi-i-jumat-1112-bbca-dan-bris-catat-net-buy",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BRIS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T13:40+07:00",
+   "published": "2026-12-13T11:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "RKAB Batu Bara 2027: Momentum Jaga Cadangan, Dongkrak Royalti",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130423/rkab-batu-bara-2027-momentum-jaga-cadangan-dongkrak-royalti",
-   "score": 5,
+   "title": "Apindo Ramal Rupiah Tembus Rp18.700 per Dolar AS pada 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130518/apindo-ramal-rupiah-tembus-rp18-700-per-dolar-as-pada-2027",
+   "score": 3,
    "categories": [
-    "kebijakan",
-    "komoditas"
+    "kurs"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-11T13:35+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "DSI: Nilai Ekspor Batu Bara Hingga Minyak Kelapa Sawit Tembus Rp800 T",
-   "link": "https://www.cnbcindonesia.com/news/20261211123929-4-793280/dsi-nilai-ekspor-batu-bara-hingga-minyak-kelapa-sawit-tembus-rp800-t",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T13:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham RI untuk Investor Global",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130425/ajaib-dan-icex-jajaki-tokenisasi-saham-ri-untuk-investor-global",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-11T13:17+07:00",
+   "published": "2026-12-13T10:45+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa?",
-   "link": "https://www.cnbcindonesia.com/market/20261211131508-17-793294/pendiri-gojek-kevin-aluwi-jual-seluruh-saham-goto-miliknya-ada-apa",
-   "score": 5,
+   "title": "Bos BI dan Menkeu Blak-blakan Alasan Dolar AS Sempat Rp18.400",
+   "link": "https://www.cnbcindonesia.com/market/20261213090324-17-793683/bos-bi-menkeu-blak-blakan-alasan-dolar-as-sempat-rp18400",
+   "score": 3,
    "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "GOTO"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T12:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Mau Hengkang dari Bursa, IGAR Tebus Saham Publik di Harga Rp1.200",
-   "link": "https://www.cnbcindonesia.com/market/20261211120943-17-793265/mau-hengkang-dari-bursa-igar-tebus-saham-publik-di-harga-rp1200",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "IGAR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-11T17:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "RKAB Batu Bara 2027 Dibatasi, Penambang Bisa Efisiensi hingga PHK",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130452/rkab-batu-bara-2027-dibatasi-penambang-bisa-efisiensi-hingga-phk",
-   "score": 4,
-   "categories": [
-    "komoditas"
+    "kebijakan"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-12-11T13:00+07:00",
+   "published": "2026-12-13T09:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Limbah Kelapa Jadi Produk Ekspor, BRI Bina UMKM Subang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130442/limbah-kelapa-jadi-produk-ekspor-bri-bina-umkm-subang",
-   "score": 4,
+   "title": "AS Sebut Kelebihan Produksi Meksiko Layak Dikenai Sanksi Dagang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130513/as-sebut-kelebihan-produksi-meksiko-layak-dikenai-sanksi-dagang",
+   "score": 3,
    "categories": [
-    "komoditas",
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "BBRI"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-13T07:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Sorotan Ekonomi Dunia: Arah Bunga The Fed hingga Deflasi China",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130509/sorotan-ekonomi-dunia-arah-bunga-the-fed-hingga-deflasi-china",
+   "score": 3,
+   "categories": [
+    "global"
    ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -401,27 +206,77 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  }
- ],
- "watchlist_hits": [
+  },
   {
-   "published": "2026-12-11T16:37+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-12T16:45+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah",
-   "score": 7,
+   "title": "Asing Buang Saham Rp2,85 T, Ada Transaksi Jumbo di Pasar Nego",
+   "link": "https://www.cnbcindonesia.com/market/20261212130523-17-793585/asing-buang-saham-rp285-t-ada-transaksi-jumbo-di-pasar-nego",
+   "score": 3,
    "categories": [
-    "kebijakan",
-    "emiten"
+    "pasar"
    ],
-   "tickers": [
-    "ASII"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T13:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Sepekan: Tertekan Hampir 4% dalam Seminggu",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130491/ihsg-sepekan-tertekan-hampir-4-dalam-seminggu",
+   "score": 3,
+   "categories": [
+    "pasar"
    ],
-   "flags": [
-    "watchlist"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T12:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Putin dan Zelenskyy Dukung Usulan Gencatan Senjata Trump",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130485/putin-dan-zelenskyy-dukung-usulan-gencatan-senjata-trump",
+   "score": 3,
+   "categories": [
+    "global"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T09:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Jurus Anak Presiden Selamatkan Rupiah, Ajak Warga Kompak Buang Dolar",
+   "link": "https://www.cnbcindonesia.com/market/20261211221423-17-793529/jurus-anak-presiden-selamatkan-rupiah-ajak-warga-kompak-buang-dolar",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-12T07:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "AS Minta Lebih Banyak Kapal Tanker Melintasi Selat Hormuz",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130473/as-minta-lebih-banyak-kapal-tanker-melintasi-selat-hormuz",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   }
- ]
+ ],
+ "watchlist_hits": []
 }
