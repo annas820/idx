@@ -1,6 +1,6 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261211
-- Modal awal Rp1.000.000; nilai sekarang **Rp982.088** (-1.79%); kas Rp818.088
-- Posisi terbuka 2, order menunggu 0, transaksi selesai 4 (menang 1)
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261214
+- Modal awal Rp1.000.000; nilai sekarang **Rp983.507** (-1.65%); kas Rp983.507
+- Posisi terbuka 0, order menunggu 0, transaksi selesai 6 (menang 2)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
 - Biaya: 0,7% pulang-pergi (asumsi spec, biaya IPOT sebenarnya belum diverifikasi). Tick harga dan pengisian sebagian diabaikan.
@@ -15,8 +15,8 @@
 | 20261113 | ESSA | 2 | 532.82 | tahan_habis | 532.82 | 520.0 | -3.11% |
 | 20261127 | PWON | 4 | 307.06 | tidak_terisi |  |  |  |
 | 20261127 | AMRT | 1 | 1018.88 | tidak_terisi |  |  |  |
-| 20261127 | PGEO | 1 | 858.07 | terbuka | 835.0 | 850.0 | +1.10% |
-| 20261127 | KLBF | 1 | 807.01 | terbuka | 805.0 | 790.0 | -2.56% |
+| 20261127 | PGEO | 1 | 858.07 | tahan_habis | 835.0 | 860.0 | +2.29% |
+| 20261127 | KLBF | 1 | 807.01 | tahan_habis | 805.0 | 800.0 | -1.32% |
 | 20261203 | PWON | 4 | 318.56 | kena_stop | 318.56 | 296.78 | -7.54% |
 | 20261203 | MAPA | 2 | 601.99 | tidak_terisi |  |  |  |
 
@@ -34,3 +34,4 @@
 - 20261209: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261210: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261211: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261214: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
