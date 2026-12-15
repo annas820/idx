@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-14T20:45+07:00",
+ "generated_for": "2026-12-15T18:18+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 417,
- "kept": 115,
- "dropped_noise": 16,
+ "scanned": 528,
+ "kept": 172,
+ "dropped_noise": 15,
  "items": [
   {
    "published": "2026-12-14T10:27+07:00",
@@ -27,6 +27,25 @@
    "also_in": []
   },
   {
+   "published": "2026-12-15T16:08+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Waskita Karya (WSKT) Bidik Suspensi Saham Berakhir Kuartal I-2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130737/waskita-karya-wskt-bidik-suspensi-saham-berakhir-kuartal-i-2027",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "WSKT"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-14T08:55+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -43,26 +62,60 @@
    "also_in": []
   },
   {
-   "published": "2026-12-13T15:02+07:00",
+   "published": "2026-12-15T13:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Asuransi Astra Syariah Resmi Kantongi Izin Usaha dari OJK",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130527/asuransi-astra-syariah-resmi-kantongi-izin-usaha-dari-ojk",
-   "score": 9,
+   "title": "BEI Bertemu Influencer Saat Transaksi Saham Sepi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130713/bei-bertemu-influencer-saat-transaksi-saham-sepi",
+   "score": 8,
    "categories": [
     "kebijakan",
-    "emiten"
+    "pasar"
    ],
-   "tickers": [
-    "ASII"
-   ],
+   "tickers": [],
    "flags": [
-    "watchlist",
     "terkonfirmasi"
    ],
    "also_in": [
-    "kontan_keuangan"
+    "cnbc_indonesia_market"
    ]
+  },
+  {
+   "published": "2026-12-15T11:58+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Transaksi Saham Sepi, BEI Minta Masukan Sekuritas hingga Influencer",
+   "link": "https://www.cnbcindonesia.com/market/20261215113501-17-794294/transaksi-saham-sepi-bei-minta-masukan-sekuritas-hingga-influencer",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-15T08:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Pengendali Genggam Saham 95% Lebih, BEI Soroti Austindo (ANJT)",
+   "link": "https://www.cnbcindonesia.com/market/20261215062635-17-794158/pengendali-genggam-saham-95-lebih-bei-soroti-austindo--anjt-",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ANJT"
+   ],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-14T17:25+07:00",
@@ -83,6 +136,42 @@
    "also_in": []
   },
   {
+   "published": "2026-12-15T15:02+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Laba BSI Tumbuh 10,1% per Oktober 2026, Saham BRIS Dinilai Masih Undervalued",
+   "link": "https://keuangan.kontan.co.id/news/laba-bsi-tumbuh-101-per-oktober-2026-saham-bris-dinilai-masih-undervalued",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BRIS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T13:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Haji Isam (PACK) Duet Bareng Taipan China Caplok Tambang Nikel",
+   "link": "https://www.cnbcindonesia.com/market/20261215123916-17-794320/emiten-haji-isam--pack--duet-bareng-taipan-china-caplok-tambang-nikel",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "PACK"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-14T18:25+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -97,6 +186,150 @@
    "tickers": [
     "BINA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T17:25+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Ditutup Melemah, Tersengat Pelemahan Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130754/ihsg-ditutup-melemah-tersengat-pelemahan-rupiah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T16:24+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Kurs dan Suku Bunga Bergerak di Luar Prediksi, Apa yang Perlu Disiapkan Perusahaan?",
+   "link": "https://keuangan.kontan.co.id/news/kurs-dan-suku-bunga-bergerak-di-luar-prediksi-apa-yang-perlu-disiapkan-perusahaan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T15:12+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BCA Siapkan Uang Tunai Rp40,8 Triliun Sambut Libur Nataru",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130726/bca-siapkan-uang-tunai-rp40-8-triliun-sambut-libur-nataru",
+   "score": 6,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-15T12:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video:Efek Yield SBN dan Harga Minyak Naik ke Subsidi-Beban Bunga Utang",
+   "link": "https://www.cnbcindonesia.com/market/20261215111120-19-794272/videoefek-yield-sbn-harga-minyak-naik-ke-subsidi-beban-bunga-utang",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T11:38+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: IHSG Anjlok Lebih 2% dan Rupiah Melemah di Rp 18.435 per USD",
+   "link": "https://www.cnbcindonesia.com/market/20261215112815-19-794281/video-ihsg-anjlok-lebih-2-rupiah-melemah-di-rp-18435-per-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T10:53+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Transaksi Saham RI Lesu, Bos BEI Buka-Bukaan Penyebabnya",
+   "link": "https://www.cnbcindonesia.com/market/20261215104513-17-794257/transaksi-saham-ri-lesu-bos-bei-buka-bukaan-penyebabnya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T08:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Turun Rp24.000, Buyback Lebih Dalam",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130677/harga-emas-antam-hari-ini-turun-rp24-000-buyback-lebih-dalam",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T08:25+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Asia Dibuka Merah Terseret Wall Street, Kospi Longsor 1,35%",
+   "link": "https://www.cnbcindonesia.com/market/20261215075634-17-794179/bursa-asia-dibuka-merah-terseret-wall-street-kospi-longsor-135",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T07:48+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Sehari Jelang Pengumuman BI Rate, Begini Prediksi Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130669/sehari-jelang-pengumuman-bi-rate-begini-prediksi-rupiah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -191,274 +424,20 @@
    "also_in": []
   },
   {
-   "published": "2026-12-14T05:45+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Cek Rekomendasi Saham Energi Mega Persada (ENRG) Saat Ekspansi & Produksi Migas Naik",
-   "link": "https://investasi.kontan.co.id/news/cek-rekomendasi-saham-energi-mega-persada-enrg-saat-ekspansi-produksi-migas-naik",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "ENRG"
-   ],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T05:30+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Rupiah Berpeluang Rebound pada Senin (14/12), Pasar Cermati Hasil RDG BI",
-   "link": "https://investasi.kontan.co.id/news/rupiah-berpeluang-rebound-pada-senin-1412-pasar-cermati-hasil-rdg-bi",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-13T18:03+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BNI Siapkan Uang Tunai Rp 19,88 Triliun untuk Kebutuhan Libur Natal dan Tahun Baru",
-   "link": "https://keuangan.kontan.co.id/news/bni-siapkan-uang-tunai-rp-1988-triliun-untuk-kebutuhan-libur-natal-dan-tahun-baru",
-   "score": 6,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-13T15:08+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Era Suku Bunga Tinggi Belum Tentu Menambah Tekanan ke Pasar Saham",
-   "link": "https://investasi.kontan.co.id/news/era-suku-bunga-tinggi-belum-tentu-menambah-tekanan-ke-pasar-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-13T14:28+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Keputusan MSCI Jadi Penentu Kenaikan Valuasi Saham LQ45 pada 2027",
-   "link": "https://investasi.kontan.co.id/news/keputusan-msci-jadi-penentu-kenaikan-valuasi-saham-lq45-pada-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-13T12:32+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Rupiah Berpotensi Rebound, Sentimen Politik dan RDG BI Jadi Penentu",
-   "link": "https://investasi.kontan.co.id/news/rupiah-berpotensi-rebound-sentimen-politik-dan-rdg-bi-jadi-penentu",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T20:00+07:00",
+   "published": "2026-12-15T15:50+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Resmi! Putin Kerahkan Rudal \"Setan\", Siaga Perang Lawan NATO",
-   "link": "https://www.cnbcindonesia.com/news/20261214171059-4-794098/resmi-putin-kerahkan-rudal-setan-siaga-perang-lawan-nato",
+   "title": "Video: Inflasi Iran Tembus 85,8%, Harga Barang Melonjak 118,3%",
+   "link": "https://www.cnbcindonesia.com/news/20261215141449-8-794375/video-inflasi-iran-tembus-858-harga-barang-melonjak-1183",
    "score": 5,
    "categories": [
     "global",
-    "emiten"
-   ],
-   "tickers": [
-    "NATO"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T18:56+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BI Menambah Opsi Likuiditas Rupiah, Peluang Bagi Bank Kecil dan Menengah",
-   "link": "https://keuangan.kontan.co.id/news/bi-menambah-opsi-likuiditas-rupiah-peluang-bagi-bank-kecil-dan-menengah",
-   "score": 5,
-   "categories": [
-    "kurs",
     "makro"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-14T16:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Angka PHK Naik, Risiko Gagal Bayar BNPL Menghantui",
-   "link": "https://www.cnbcindonesia.com/market/20261214144016-17-794024/angka-phk-naik-risiko-gagal-bayar-bnpl-menghantui",
-   "score": 5,
-   "categories": [
-    "kredit",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T16:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Emas Kena Bea Keluar, Pengusaha Ramai-ramai Tahan Ekspor!",
-   "link": "https://www.cnbcindonesia.com/news/20261214134556-4-793997/emas-kena-bea-keluar-pengusaha-ramai-ramai-tahan-ekspor",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T15:39+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menerawang Tantangan dan Peluang Calon Emiten IPO 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130634/menerawang-tantangan-dan-peluang-calon-emiten-ipo-2027",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T14:50+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bisa Veto UU Pertahanan AS, Trump Ancam Lanjutkan Serangan ke Iran",
-   "link": "https://www.cnbcindonesia.com/news/20261214130122-8-793960/bisa-veto-uu-pertahanan-as-trump-ancam-lanjutkan-serangan-ke-iran",
-   "score": 5,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-14T13:37+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "IHSG Hijau Tapi Asing Buang 10 Saham Ini, BCA Paling Banyak Dilepas",
-   "link": "https://www.cnbcindonesia.com/market/20261214133335-17-793988/ihsg-hijau-tapi-asing-buang-10-saham-ini-bca-paling-banyak-dilepas",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T12:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Fitch Tempatkan Afiliasi BUMA (DOID) ke Rating Watch Negative",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130581/fitch-tempatkan-afiliasi-buma-doid-ke-rating-watch-negative",
-   "score": 5,
-   "categories": [
-    "kredit",
-    "emiten"
-   ],
-   "tickers": [
-    "DOID"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T11:37+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Pendiri dan Eks Bos GOTO Alihkan Saham ke Andre Soelistyo, Ada Apa?",
-   "link": "https://www.cnbcindonesia.com/market/20261214113453-17-793916/pendiri-dan-eks-bos-goto-alihkan-saham-ke-andre-soelistyo-ada-apa",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "GOTO"
-   ],
-   "flags": [],
-   "also_in": []
   }
  ],
- "watchlist_hits": [
-  {
-   "published": "2026-12-13T15:02+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Asuransi Astra Syariah Resmi Kantongi Izin Usaha dari OJK",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130527/asuransi-astra-syariah-resmi-kantongi-izin-usaha-dari-ojk",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "ASII"
-   ],
-   "flags": [
-    "watchlist",
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  }
- ]
+ "watchlist_hits": []
 }
