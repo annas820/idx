@@ -1,0 +1,292 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-15T07:49:02Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "BSI Pindahkan Kantor Cabang Dubai ke DIFC, Mulai Beroperasi Januari 2027",
+        "url": "https://keuangan.kontan.co.id/news/bsi-pindahkan-kantor-cabang-dubai-ke-difc-mulai-beroperasi-januari-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T14:45:43+07:00",
+        "summary": "BSI merelokasi kantor cabang Dubai ke kawasan DIFC. Kantor baru dijadwalkan mulai beroperasi pada 11 Januari 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Banten (BEKS) Angkat Deden Apriandhi sebagai Komisaris Non Independen",
+        "url": "https://keuangan.kontan.co.id/news/bank-banten-beks-angkat-deden-apriandhi-sebagai-komisaris-non-independen",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T14:39:14+07:00",
+        "summary": "PT Bank Pembangunan Daerah Banten Tbk (Bank Banten) mengangkat Deden Apriandhi sebagai Komisaris Non Independen.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Tak Semua Negara Rayakan Tahun Baru 1 Januari, Mana Saja?",
+        "url": "https://www.cnbcindonesia.com/research/20261215135527-128-794359/tak-semua-negara-rayakan-tahun-baru-1-januari-mana-saja",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-15T14:35:00+07:00",
+        "summary": "Berbagai negara merayakan tahun baru dengan tradisi unik. Dari China hingga Ethiopia, simak perayaan khas yang berbeda dari 1 Januari.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Redam Volatilitas, Bank Nationalnobu (NOBU) Siapkan Buyback Rp 50 Miliar",
+        "url": "https://keuangan.kontan.co.id/news/redam-volatilitas-bank-nationalnobu-nobu-siapkan-buyback-rp-50-miliar",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T14:23:10+07:00",
+        "summary": "PT Bank Nationalnobu Tbk (NOBU) berencana melakukan pembelian kembali (buyback) saham dengan menyiapkan dana maksimal Rp 50 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "buyback"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Laba Bank of India Indonesia (BSWD) Melonjak 145,58% November 2026, Ini Penopangnya",
+        "url": "https://keuangan.kontan.co.id/news/laba-bank-of-india-indonesia-bswd-melonjak-14558-november-2026-ini-penopangnya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T14:21:00+07:00",
+        "summary": "PT Bank of India Indonesia Tbk (BSWD) mencatatkan pertumbuhan laba bersih signifikan jelang akhir tahun 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak",
+          "laba",
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Amar Bank Salurkan Pembiayaan Hijau Perdana Rp 500 Miliar ke Indorent",
+        "url": "https://keuangan.kontan.co.id/news/amar-bank-salurkan-pembiayaan-hijau-perdana-rp-500-miliar-ke-indorent",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T14:19:08+07:00",
+        "summary": "Amar Bank salurkan pembiayaan Rp 500 miliar kepada Indorent untuk pengadaan kendaraan listrik, sekaligus ekspansi portofolio green financing.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Banyak Perempuan RI Melahirkan di Usia Belasan, Daerah Mana Terbanyak?",
+        "url": "https://www.cnbcindonesia.com/research/20261215121610-131-794310/banyak-perempuan-ri-melahirkan-di-usia-belasan-daerah-mana-terbanyak",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-15T14:05:27+07:00",
+        "summary": "Di usia belasan tahun, sebagian remaja perempuan Indonesia sudah melahirkan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Danantara Kalahkan Temasek-GIC, 21 Bulan Langsung Buka Lapkeu",
+        "url": "https://www.cnbcindonesia.com/market/20261215140021-17-794365/danantara-kalahkan-temasek-gic-21-bulan-langsung-buka-lapkeu",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T14:02:35+07:00",
+        "summary": "BPI Danantara Indonesia terbitkan laporan keuangan pertama dalam 21 bulan, jauh lebih cepat dibandingkan SWF global.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Likuiditas Ketat, Permata Bank Berhati-hati Atur Bunga Deposito dan Kredit",
+        "url": "https://keuangan.kontan.co.id/news/likuiditas-ketat-permata-bank-berhati-hati-atur-bunga-deposito-dan-kredit",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T13:47:10+07:00",
+        "summary": "PT Bank Permata Tbk (BNLI) memilih bersikap prudent dalam menyesuaikan suku bunga deposito maupun kredit sembari meredam tekanan biaya dana.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Asing Borong BBCA, BMRI, dan BRIS pada Sesi I (15/12), Lego BBNI dan BBRI",
+        "url": "https://keuangan.kontan.co.id/news/asing-borong-bbca-bmri-dan-bris-pada-sesi-i-1512-lego-bbni-dan-bbri",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T13:36:23+07:00",
+        "summary": "Pasar saham secara keseluruhan membukukan net foreign sell sebesar Rp 44,88 miliar hingga jeda siang.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sell"
+        ]
+      },
+      {
+        "title": "Jaga Budget Liburan Akhir Tahun, ShopeePay Hadirkan Promo QRIS dan Cashback",
+        "url": "https://keuangan.kontan.co.id/news/jaga-budget-liburan-akhir-tahun-shopeepay-hadirkan-promo-qris-dan-cashback",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T13:26:11+07:00",
+        "summary": "Memasuki musim liburan akhir tahun, pengeluaran masyarakat kerap membengkak di luar pos utama seperti transportasi dan akomodasi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "KBank Indonesia (BMAS) Siapkan Divestasi Saham untuk Penuhi Ketentuan Free Float",
+        "url": "https://keuangan.kontan.co.id/news/kbank-indonesia-bmas-siapkan-divestasi-saham-untuk-penuhi-ketentuan-free-float",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T13:26:09+07:00",
+        "summary": "KBank Indonesia mengungkapkan rencana pemegang saham pengendali, Kasikorn Vision Financial Company (KVF), untuk melakukan divestasi saham",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bedah Kinerja Emiten Kapal RI: Siapa Melaju Paling Kencang?",
+        "url": "https://www.cnbcindonesia.com/research/20261215093143-128-794213/bedah-kinerja-emiten-kapal-ri-siapa-melaju-paling-kencang",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-15T13:25:02+07:00",
+        "summary": "Kinerja emiten perkapalan Indonesia bervariasi di 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BCA Siapkan Uang Tunai Rp 40,8 Triliun untuk Nataru 2026, Ini Jadwal Puncaknya",
+        "url": "https://keuangan.kontan.co.id/news/bca-siapkan-uang-tunai-rp-408-triliun-untuk-nataru-2026-ini-jadwal-puncaknya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-15T13:18:54+07:00",
+        "summary": "BCA menyiapkan uang tunai Rp 40,8 triliun untuk menghadapi lonjakan transaksi masyarakat selama libur Natal 2026 dan Tahun Baru 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Emiten Haji Isam (PACK) Duet Bareng Taipan China Caplok Tambang Nikel",
+        "url": "https://www.cnbcindonesia.com/market/20261215123916-17-794320/emiten-haji-isam--pack--duet-bareng-taipan-china-caplok-tambang-nikel",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T13:10:23+07:00",
+        "summary": "PACK rencanakan ekspansi besar-besaran di sektor nikel melalui akuisisi dan penerbitan saham baru, total nilai hingga Rp9,6 triliun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi",
+          "akuisisi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Merah di Sesi I, Tapi Asing Borong 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261215130427-17-794336/ihsg-merah-di-sesi-i-tapi-asing-borong-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T13:06:19+07:00",
+        "summary": "IHSG melemah 0,66% di level 5.136,16 dengan aksi jual bersih asing Rp44,88 miliar. beberapa saham masih diminati investor asing.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah",
+          "jual"
+        ]
+      },
+      {
+        "title": "Dana Asing Kabur Rp44,8 Miliar di Sesi I, Asing Lepas 10 Saham Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261215125510-17-794328/dana-asing-kabur-rp448-miliar-di-sesi-i-asing-lepas-10-saham-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T12:57:28+07:00",
+        "summary": "IHSG melemah 0,66% ke level 5.136,16 dengan 621 saham turun. Investor asing mencatat aksi jual bersih Rp44,88 miliar di sesi I.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah",
+          "jual"
+        ]
+      },
+      {
+        "title": "Dolar AS Melonjak Tajam: Raksasa Tambang - Sawit RI Kipas-Kipas Duit",
+        "url": "https://www.cnbcindonesia.com/research/20261215105121-128-794266/dolar-as-melonjak-tajam-raksasa-tambang--sawit-ri-kipas-kipas-duit",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-15T12:45:28+07:00",
+        "summary": "Penguatan dolar AS menekan mata uang negara berkembang, termasuk rupiah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "PTPP Garap Jaringan Gas Bumi Buat Rumah Tangga Senilai Rp4,19 Triliun",
+        "url": "https://www.cnbcindonesia.com/market/20261215122501-17-794313/ptpp-garap-jaringan-gas-bumi-buat-rumah-tangga-senilai-rp419-triliun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T12:27:12+07:00",
+        "summary": "PTPP akan bangun jaringan gas bumi di Bogor, Tangerang, Bekasi, dan Cirebon senilai Rp4,19 triliun, melayani 520.745 sambungan rumah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Akhir Sesi I IHSG Melemah 0,66% ke Level 5.136",
+        "url": "https://www.cnbcindonesia.com/market/20261215120436-17-794305/akhir-sesi-i-ihsg-melemah-066-ke-level-5136",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-15T12:06:26+07:00",
+        "summary": "IHSG melemah di level 5.136,16, turun 0,66%. Aktivitas perdagangan mencatat transaksi Rp4,93 triliun. Investor menanti data ekonomi global penting.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah"
+        ]
+      }
+    ]
+  }
+}
