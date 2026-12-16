@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-16T22:37+07:00",
+ "generated_for": "2026-12-17T06:15+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 668,
- "kept": 219,
- "dropped_noise": 13,
+ "scanned": 470,
+ "kept": 166,
+ "dropped_noise": 12,
  "items": [
   {
    "published": "2026-12-16T10:32+07:00",
@@ -104,29 +104,6 @@
    ],
    "also_in": [
     "cnbc_indonesia_market",
-    "kontan_investasi"
-   ]
-  },
-  {
-   "published": "2026-12-15T16:08+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Waskita Karya (WSKT) Bidik Suspensi Saham Berakhir Kuartal I-2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130737/waskita-karya-wskt-bidik-suspensi-saham-berakhir-kuartal-i-2027",
-   "score": 12,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "WSKT"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
     "kontan_investasi"
    ]
   },
@@ -390,44 +367,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-15T13:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Bertemu Influencer Saat Transaksi Saham Sepi",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130713/bei-bertemu-influencer-saat-transaksi-saham-sepi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-15T11:58+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Transaksi Saham Sepi, BEI Minta Masukan Sekuritas hingga Influencer",
-   "link": "https://www.cnbcindonesia.com/market/20261215113501-17-794294/transaksi-saham-sepi-bei-minta-masukan-sekuritas-hingga-influencer",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
    "published": "2026-12-16T12:20+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
@@ -500,6 +439,51 @@
     "bloomberg_technoz",
     "cnbc_indonesia_news"
    ]
+  },
+  {
+   "published": "2026-12-17T05:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Investor Asing Net Sell di Pasar Saham Kala BI Rate Naik ke 6,25%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130914/investor-asing-net-sell-di-pasar-saham-kala-bi-rate-naik-ke-6-25",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T05:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Penyebab IHSG Melemah Kala BI Rate Naik Jadi 6,25%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130915/penyebab-ihsg-melemah-kala-bi-rate-naik-jadi-6-25",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-16T21:10+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Kemlu Ungkap 46 WNI Gabung Militer Asing di Perang Rusia-Ukraina",
+   "link": "https://www.cnbcindonesia.com/news/20261216203508-4-794911/kemlu-ungkap-46-wni-gabung-militer-asing-di-perang-rusia-ukraina",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": [
