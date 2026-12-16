@@ -1,38 +1,69 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-15T18:18+07:00",
+ "generated_for": "2026-12-16T12:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 528,
- "kept": 172,
- "dropped_noise": 15,
+ "scanned": 511,
+ "kept": 191,
+ "dropped_noise": 8,
  "items": [
   {
-   "published": "2026-12-14T10:27+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-16T10:32+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Video: Arah IHSG dan Rupiah Saat Pasar Pantau Rilis Data APBN - BI Rate",
-   "link": "https://www.cnbcindonesia.com/market/20261214100211-19-793854/video-arah-ihsg-rupiah-saat-pasar-pantau-rilis-data-apbn--bi-rate",
-   "score": 12,
+   "title": "OJK Beri Sanksi Pelanggaran Manipulasi Saham LUCY, RONY dan POLL",
+   "link": "https://investasi.kontan.co.id/news/ojk-beri-sanksi-pelanggaran-manipulasi-saham-lucy-rony-dan-poll",
+   "score": 13,
    "categories": [
     "kebijakan",
+    "global",
     "pasar",
-    "kurs",
-    "makro"
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "LUCY",
+    "POLL",
+    "RONY"
+   ],
    "flags": [
-    "petunjuk"
+    "terkonfirmasi"
    ],
-   "also_in": []
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
   },
   {
-   "published": "2026-12-15T16:08+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-16T08:19+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Waskita Karya (WSKT) Bidik Suspensi Saham Berakhir Kuartal I-2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130737/waskita-karya-wskt-bidik-suspensi-saham-berakhir-kuartal-i-2027",
-   "score": 10,
+   "title": "OJK Tetapkan Sanksi Kasus Manipulasi Saham LUCY, RONY dan POLL",
+   "link": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll",
+   "score": 13,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "LUCY",
+    "POLL",
+    "RONY"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-16T09:38+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Waskita Karya (WSKT) Targetkan Suspensi Saham Dibuka pada Kuartal I-2027",
+   "link": "https://investasi.kontan.co.id/news/waskita-karya-wskt-targetkan-suspensi-saham-dibuka-pada-kuartal-i-2027",
+   "score": 12,
    "categories": [
     "kebijakan",
     "pasar",
@@ -42,20 +73,123 @@
    "tickers": [
     "WSKT"
    ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-15T16:08+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Waskita Karya (WSKT) Bidik Suspensi Saham Berakhir Kuartal I-2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130737/waskita-karya-wskt-bidik-suspensi-saham-berakhir-kuartal-i-2027",
+   "score": 12,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "WSKT"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-15T20:37+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Royalti Nikel Bisa Naik Hingga 19%, Fitch Wanti-wanti Risiko bagi Emiten Tambang",
+   "link": "https://industri.kontan.co.id/news/royalti-nikel-bisa-naik-hingga-19-fitch-wanti-wanti-risiko-bagi-emiten-tambang",
+   "score": 11,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "kredit",
+    "komoditas"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-14T08:55+07:00",
+   "published": "2026-12-16T08:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Dibayangi Tekanan Rupiah, Investor Tunggu Pengumuman BI Rate",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130559/ihsg-dibayangi-tekanan-rupiah-investor-tunggu-pengumuman-bi-rate",
-   "score": 9,
+   "title": "Prediksi IHSG: Tunggu Pengumuman BI Rate Kala Rupiah Lesu",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130812/prediksi-ihsg-tunggu-pengumuman-bi-rate-kala-rupiah-lesu",
+   "score": 10,
    "categories": [
     "kebijakan",
     "pasar",
     "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-16T09:35+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Temukan Manipulasi Perdagangan Saham LUCY hingga POLL",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130828/ojk-temukan-manipulasi-perdagangan-saham-lucy-hingga-poll",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "LUCY",
+    "POLL"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-16T07:52+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Penyebab Harga Emas Antam dan Buyback Naik Hari Ini",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130810/penyebab-harga-emas-antam-dan-buyback-naik-hari-ini",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-16T06:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Inflasi IHP AS Naik di November, The Fed Siap Kerek Suku Bunga",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130800/inflasi-ihp-as-naik-di-november-the-fed-siap-kerek-suku-bunga",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "makro"
    ],
    "tickers": [],
    "flags": [],
@@ -118,22 +252,78 @@
    "also_in": []
   },
   {
-   "published": "2026-12-14T17:25+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-16T12:20+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Jelang RDG BI, Saham Big Bank Berguguran, BBCA Turun Paling Dalam",
-   "link": "https://keuangan.kontan.co.id/news/jelang-rdg-bi-saham-big-bank-berguguran-bbca-turun-paling-dalam",
-   "score": 8,
+   "title": "Video: Ekonom Proyeksi BI Rate Bisa Naik ke 6-6,5% pada 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
+   "score": 7,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-16T12:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Telusuri Dampak Boikot Sawit First Resources ke ANJT",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130846/bei-telusuri-dampak-boikot-sawit-first-resources-ke-anjt",
+   "score": 7,
    "categories": [
     "kebijakan",
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BBCA"
+    "ANJT"
    ],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-15T20:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Free Float Baru 7,8%, GIAA Gelar Right Issue",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130776/free-float-baru-7-8-giaa-gelar-right-issue",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "GIAA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-15T19:37+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Perbanas Proyeksi BI Rate Berpotensi Naik hingga 6,5% pada 2027",
+   "link": "https://keuangan.kontan.co.id/news/perbanas-proyeksi-bi-rate-berpotensi-naik-hingga-65-pada-2027",
+   "score": 7,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "cnbc_indonesia_news"
+   ]
   },
   {
    "published": "2026-12-15T15:02+07:00",
@@ -172,95 +362,41 @@
    "also_in": []
   },
   {
-   "published": "2026-12-14T18:25+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Ina (BINA) Tambah Dua Direktur dan Siapkan Private Placement 350 Juta Saham",
-   "link": "https://keuangan.kontan.co.id/news/bank-ina-bina-tambah-dua-direktur-dan-siapkan-private-placement-350-juta-saham",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BINA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T17:25+07:00",
+   "published": "2026-12-16T12:50+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "IHSG Ditutup Melemah, Tersengat Pelemahan Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130754/ihsg-ditutup-melemah-tersengat-pelemahan-rupiah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T16:24+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Kurs dan Suku Bunga Bergerak di Luar Prediksi, Apa yang Perlu Disiapkan Perusahaan?",
-   "link": "https://keuangan.kontan.co.id/news/kurs-dan-suku-bunga-bergerak-di-luar-prediksi-apa-yang-perlu-disiapkan-perusahaan",
+   "title": "Sikap Wait and See BI Rate Seret IHSG Melemah pada Sesi I",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130856/sikap-wait-and-see-bi-rate-seret-ihsg-melemah-pada-sesi-i",
    "score": 6,
    "categories": [
     "kebijakan",
-    "kurs"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-15T15:12+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-16T12:45+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "BCA Siapkan Uang Tunai Rp40,8 Triliun Sambut Libur Nataru",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130726/bca-siapkan-uang-tunai-rp40-8-triliun-sambut-libur-nataru",
+   "title": "IHSG Melemah Jelang Pengumuman Suku Bunga BI, Begini Proyeksinya ke Depan",
+   "link": "https://investasi.kontan.co.id/news/ihsg-melemah-jelang-pengumuman-suku-bunga-bi-begini-proyeksinya-ke-depan",
    "score": 6,
    "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-15T12:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video:Efek Yield SBN dan Harga Minyak Naik ke Subsidi-Beban Bunga Utang",
-   "link": "https://www.cnbcindonesia.com/market/20261215111120-19-794272/videoefek-yield-sbn-harga-minyak-naik-ke-subsidi-beban-bunga-utang",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
+    "kebijakan",
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-15T11:38+07:00",
+   "published": "2026-12-16T12:36+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Video: IHSG Anjlok Lebih 2% dan Rupiah Melemah di Rp 18.435 per USD",
-   "link": "https://www.cnbcindonesia.com/market/20261215112815-19-794281/video-ihsg-anjlok-lebih-2-rupiah-melemah-di-rp-18435-per-usd",
+   "title": "Video: Santa Claus Rally Tak Kunjung Datang, IHSG-Rupiah Terus Melemah",
+   "link": "https://www.cnbcindonesia.com/market/20261216114716-19-794683/video-santa-claus-rally-tak-kunjung-datang-ihsg-rupiah-terus-melemah",
    "score": 6,
    "categories": [
     "pasar",
@@ -271,11 +407,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-15T10:53+07:00",
+   "published": "2026-12-16T11:48+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Transaksi Saham RI Lesu, Bos BEI Buka-Bukaan Penyebabnya",
-   "link": "https://www.cnbcindonesia.com/market/20261215104513-17-794257/transaksi-saham-ri-lesu-bos-bei-buka-bukaan-penyebabnya",
+   "title": "Daftar 9 Saham Terseret Kasus Manipulasi yang Diburu OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261216114057-17-794680/daftar-9-saham-terseret-kasus-manipulasi-yang-diburu-ojk",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -286,80 +422,30 @@
    "also_in": []
   },
   {
-   "published": "2026-12-15T08:45+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-16T11:44+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Turun Rp24.000, Buyback Lebih Dalam",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130677/harga-emas-antam-hari-ini-turun-rp24-000-buyback-lebih-dalam",
+   "title": "Cek Rekomendasi Saham Mitra Keluarga (MIKA) di Tengah Perlambatan Pendapatan",
+   "link": "https://investasi.kontan.co.id/news/cek-rekomendasi-saham-mitra-keluarga-mika-di-tengah-perlambatan-pendapatan",
    "score": 6,
    "categories": [
-    "korporasi",
-    "komoditas",
+    "pasar",
     "emiten"
    ],
    "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T08:25+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Asia Dibuka Merah Terseret Wall Street, Kospi Longsor 1,35%",
-   "link": "https://www.cnbcindonesia.com/market/20261215075634-17-794179/bursa-asia-dibuka-merah-terseret-wall-street-kospi-longsor-135",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T07:48+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Sehari Jelang Pengumuman BI Rate, Begini Prediksi Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130669/sehari-jelang-pengumuman-bi-rate-begini-prediksi-rupiah",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T12:42+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BNI Siapkan Uang Tunai Rp19,88 T untuk Kebutuhan Libur Nataru",
-   "link": "https://www.cnbcindonesia.com/market/20261214123905-17-793940/bni-siapkan-uang-tunai-rp1988-t-untuk-kebutuhan-libur-nataru",
-   "score": 6,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI"
+    "MIKA"
    ],
    "flags": [
-    "terkonfirmasi"
+    "petunjuk"
    ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_keuangan"
-   ]
+   "also_in": []
   },
   {
-   "published": "2026-12-14T11:14+07:00",
+   "published": "2026-12-16T09:58+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Modal Asing Keluar Rp104 T di Pasar Saham, Menkeu Peringatkan OJK-BEI",
-   "link": "https://www.cnbcindonesia.com/market/20261214110702-17-793898/modal-asing-keluar-rp104-t-di-pasar-saham-menkeu-peringatkan-ojk-bei",
+   "title": "Cuan Ilegal dari Saham 3 Emiten, OJK Paksa Kembalikan Dana Rp1,16 M",
+   "link": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -370,69 +456,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-14T10:57+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BNI Siapkan Uang Tunai Rp19,88 Triliun untuk Libur Nataru",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130575/bni-siapkan-uang-tunai-rp19-88-triliun-untuk-libur-nataru",
-   "score": 6,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-14T08:45+07:00",
+   "published": "2026-12-16T09:33+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Indeks Global Tendang Saham RI Berjamaah, dari MSCI-MarketVector",
-   "link": "https://www.cnbcindonesia.com/market/20261214075929-17-793805/indeks-global-tendang-saham-ri-berjamaah-dari-msci-marketvector",
+   "title": "Buntut Manipulasi Saham, Ini Daftar Rekening Investor yang Ditutup OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261216092640-17-794618/buntut-manipulasi-saham-ini-daftar-rekening-investor-yang-ditutup-ojk",
    "score": 6,
    "categories": [
     "kebijakan",
     "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-14T07:54+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam dan Buyback Kompak Tak Bergerak",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130554/harga-emas-antam-dan-buyback-kompak-tak-bergerak",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T15:50+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Inflasi Iran Tembus 85,8%, Harga Barang Melonjak 118,3%",
-   "link": "https://www.cnbcindonesia.com/news/20261215141449-8-794375/video-inflasi-iran-tembus-858-harga-barang-melonjak-1183",
-   "score": 5,
-   "categories": [
-    "global",
-    "makro"
    ],
    "tickers": [],
    "flags": [],
