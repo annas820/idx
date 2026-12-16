@@ -1,0 +1,71 @@
+{
+  "schema": "idx.technical.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-16T04:49:32Z",
+  "cached": true,
+  "stale": false,
+  "data": {
+    "symbol": "ASII",
+    "name": "PT Astra International Tbk",
+    "currency": "IDR",
+    "as_of": "2026-12-16T09:00:00+07:00",
+    "period": "1y",
+    "candles_used": 240,
+    "price": 5475.0,
+    "change_pct_1d": -1.7937219730941705,
+    "change_pct_1w": -1.7937219730941705,
+    "change_pct_1m": -3.9473684210526314,
+    "change_pct_3m": 12.886597938144329,
+    "high_52w": 7475.0,
+    "low_52w": 3920.0,
+    "moving_averages": {
+      "sma20": 5595.0,
+      "sma50": 5174.4,
+      "sma200": 5306.325,
+      "ema20": 5539.521430695938,
+      "ema50": 5311.889617110582,
+      "ema200": 5514.338047664038
+    },
+    "rsi14": 49.77960719539654,
+    "macd": {
+      "line": 91.16594687672932,
+      "signal": 141.02709153520036,
+      "histogram": -49.861144658471034
+    },
+    "bollinger": {
+      "upper": 5886.804729228297,
+      "middle": 5595.0,
+      "lower": 5303.195270771703,
+      "percent_b": 0.29438304458370096,
+      "bandwidth_pct": 10.430910785640652
+    },
+    "atr14": 174.49341250500893,
+    "volume": {
+      "last": 11495700,
+      "avg20": 38616705,
+      "ratio": 0.29768723147145776
+    },
+    "levels": {
+      "support": [
+        5200.0,
+        4870.0,
+        4720.0
+      ],
+      "resistance": [
+        5800.0,
+        5900.0
+      ]
+    },
+    "trend": "sideways",
+    "signal": {
+      "label": "neutral",
+      "score": 0,
+      "reasons": [
+        "moving averages disagree: no clear trend",
+        "RSI 50 is neutral",
+        "MACD below its signal line (bearish momentum)",
+        "price above the 200-day average"
+      ]
+    }
+  }
+}

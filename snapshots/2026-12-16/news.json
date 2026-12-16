@@ -1,0 +1,291 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-16T04:47:54Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Hacker Makin Ganas, Begini Cara OJK Jaga Bank RI",
+        "url": "https://www.cnbcindonesia.com/market/20261216105629-17-794657/hacker-makin-ganas-begini-cara-ojk-jaga-bank-ri",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T11:45:29+07:00",
+        "summary": "Serangan siber mengancam perbankan Indonesia. OJK terbitkan aturan baru untuk keamanan TI.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Breaking! Yield SBN Tembus 8%, Tertinggi Sejak April 2020",
+        "url": "https://www.cnbcindonesia.com/research/20261216111704-128-794664/breaking-yield-sbn-tembus-8-tertinggi-sejak-april-2020",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-16T11:29:42+07:00",
+        "summary": "Imbal hasil (yield) Surat Berharga Negara (SBN) tenor 10 tahun telah melampaui level psikologis nya di 8%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tertinggi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Anak Usaha Total Bangun Persada (TOTL) Dibubarkan, Ini Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261216112244-17-794665/anak-usaha-total-bangun-persada--totl--dibubarkan-ini-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T11:26:13+07:00",
+        "summary": "TOTL berencana membubarkan anak usahanya, PT Total Pola Formwork, untuk merampingkan struktur bisnis dan optimalkan usaha.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Minyak Anjlok Terendah 4 Bulan, Ancaman Surplus Bikin Was-Was",
+        "url": "https://www.cnbcindonesia.com/research/20261216100010-128-794630/harga-minyak-anjlok-terendah-4-bulan-ancaman-surplus-bikin-was-was",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-16T11:10:02+07:00",
+        "summary": "Harga minyak mentah dunia bergerak bervariasi pada perdagangan Rabu (16/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "surplus"
+        ],
+        "negative_terms": [
+          "anjlok",
+          "terendah"
+        ]
+      },
+      {
+        "title": "Isu Nestle dan Karhutla Seret Entitas Usaha, Austindo (ANJT) Buka Suara",
+        "url": "https://www.cnbcindonesia.com/market/20261216105428-17-794655/isu-nestle-karhutla-seret-entitas-usaha-austindo--anjt--buka-suara",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T11:02:06+07:00",
+        "summary": "PT Austindo Nusantara Jaya Tbk (ANJT) menjelaskan dampak isu lingkungan terkait pemegang sahamnya, First Resources Limited.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Won Korea Anjlok Hampir 1%, Rupiah-Ringgit Masih Selamat Lawan Dolar",
+        "url": "https://www.cnbcindonesia.com/research/20261216095210-128-794632/won-korea-anjlok-hampir-1-rupiah-ringgit-masih-selamat-lawan-dolar",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-16T10:25:19+07:00",
+        "summary": "Mayoritas mata uang Asia melemah terhadap dolar Amerika Serikat (AS) pada perdagangan pagi ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah",
+          "anjlok"
+        ]
+      },
+      {
+        "title": "Masih Dikaji, BEI Bantah Berlakukan ARA dan ARB Simetris Mulai 2027",
+        "url": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T10:23:30+07:00",
+        "summary": "Bursa Efek Indonesia menegaskan kabar auto rejection simetris mulai 2 Januari 2027 tidak benar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Sebut Hapus Buku Bisa Picu Penyusutan Rekening Kredit UMKM",
+        "url": "https://keuangan.kontan.co.id/news/ojk-sebut-hapus-buku-bisa-picu-penyusutan-rekening-kredit-umkm",
+        "source": "kontan/keuangan",
+        "published": "2026-12-16T10:15:53+07:00",
+        "summary": "OJK sebut langkah perbankan menyelesaikan kredit bermasalah melalui hapus buku menjadi salah satu faktor penyusutan jumlah rekening kredit UMKM.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Cuan Ilegal dari Saham 3 Emiten, OJK Paksa Kembalikan Dana Rp1,16 M",
+        "url": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:58:26+07:00",
+        "summary": "OJK memerintahkan pengembalian keuntungan tidak sah Rp1,16 miliar terkait manipulasi saham LUCY, RONY, dan POLL.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "cuan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Ritel Lagi Survival Mode: Khawatir Pemeriksaan Pajak Tambah Beban",
+        "url": "https://www.cnbcindonesia.com/market/20261216091248-17-794616/ritel-lagi-survival-mode-khawatir-pemeriksaan-pajak-tambah-beban",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:40:00+07:00",
+        "summary": "Pengusaha ritel fokus pada kelangsungan usaha di tengah tekanan ekonomi dan mendukung tax amnesty untuk perbaikan administrasi pajak.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Buntut Manipulasi Saham, Ini Daftar Rekening Investor yang Ditutup OJK",
+        "url": "https://www.cnbcindonesia.com/market/20261216092640-17-794618/buntut-manipulasi-saham-ini-daftar-rekening-investor-yang-ditutup-ojk",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:33:01+07:00",
+        "summary": "OJK tutup 15 rekening efek terkait manipulasi saham 3 emiten. Total keuntungan tidak sah harus dikembalikan mencapai Rp1,16 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Warning! Likuiditas Ketat Ancam Bank di 2027",
+        "url": "https://www.cnbcindonesia.com/market/20261216085901-17-794612/warning-likuiditas-ketat-ancam-bank-di-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:30:01+07:00",
+        "summary": "Kepala Ekonom Bank Syariah Indonesia, Banjaran Indrastomo, memprediksi likuiditas perbankan akan ketat hingga 2027",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Kalsel Batasi Transaksi Digital Nasabah, Gubernur Beri Penjelasan",
+        "url": "https://www.cnbcindonesia.com/market/20261216082438-17-794599/bank-kalsel-batasi-transaksi-digital-nasabah-gubernur-beri-penjelasan",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:25:07+07:00",
+        "summary": "Gubernur Kalsel menjelaskan pembatasan layanan digital Bank Kalsel akibat insiden siber.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dari BBM - Listrik, SPBU-SPKLU: RI Pasang Benteng Energi Hadapi Nataru",
+        "url": "https://www.cnbcindonesia.com/research/20261214095311-128-793850/dari-bbm--listrik-spbu-spklu-ri-pasang-benteng-energi-hadapi-nataru",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-16T09:20:01+07:00",
+        "summary": "Menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru), mobilitas masyarakat Indonesia diperkirakan kembali meningkat",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Rupiah Pagi Ini Dibuka ke Rp18.438 per Dolar AS",
+        "url": "https://www.cnbcindonesia.com/market/20261216090513-17-794614/rupiah-pagi-ini-dibuka-ke-rp18438-per-dolar-as",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:07:10+07:00",
+        "summary": "Rupiah dibuka melemah 0,15% terhadap dolar AS. Fokus pasar tertuju pada keputusan suku bunga BI hari ini, dengan ekspektasi beragam di kalangan analis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "IHSG Dibuka Melemah 0,28% ke Level 5.106",
+        "url": "https://www.cnbcindonesia.com/market/20261216085453-17-794611/ihsg-dibuka-melemah-028-ke-level-5106",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T09:02:04+07:00",
+        "summary": "IHSG dibuka di zona merah pada 16 Desember 2026, turun 0,65%. Fokus pasar pada keputusan suku bunga BI dan data ekonomi penting.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "melemah"
+        ]
+      },
+      {
+        "title": "AAUI Ungkap Aksi Korporasi di Industri Perasuransian Cukup Terbuka ke Depannya",
+        "url": "https://keuangan.kontan.co.id/news/aaui-ungkap-aksi-korporasi-di-industri-perasuransian-cukup-terbuka-ke-depannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-16T08:57:20+07:00",
+        "summary": "OJK mewajibkan perusahaan perasuransian untuk memenuhi kewajiban ekuitas minimum tahap pertama pada 2026 dan tahap kedua pada 2028",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "DJP Periksa Lagi Peserta Tax Amnesty, Kepercayaan Pengusaha Bisa Pudar",
+        "url": "https://www.cnbcindonesia.com/market/20261216084330-17-794609/djp-periksa-lagi-peserta-tax-amnesty-kepercayaan-pengusaha-bisa-pudar",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T08:55:04+07:00",
+        "summary": "Pengusaha khawatir pemeriksaan ulang pajak dapat merusak kepercayaan terhadap kebijakan pemerintah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Kalsel Kena Serangan Siber, Transaksi Digital Dibatasi",
+        "url": "https://www.cnbcindonesia.com/market/20261216081046-17-794586/bank-kalsel-kena-serangan-siber-transaksi-digital-dibatasi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T08:50:31+07:00",
+        "summary": "Bank Kalsel mengalami serangan siber yang membatasi transaksi digital nasabah. Keamanan dana nasabah jadi prioritas utama dalam pemulihan layanan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pemulihan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Cari Cuan Kala IHSG Merah, Simak 5 Saham Pilihan Hari Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261216081649-17-794588/cari-cuan-kala-ihsg-merah-simak-5-saham-pilihan-hari-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-16T08:47:47+07:00",
+        "summary": "IHSG melemah 0,97% ke 5.120,50. Sektor Consumer Non-Cyclical turun 2,46%. PT PP Tbk raih kontrak Rp4,19 triliun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "cuan"
+        ],
+        "negative_terms": [
+          "turun",
+          "melemah"
+        ]
+      }
+    ]
+  }
+}

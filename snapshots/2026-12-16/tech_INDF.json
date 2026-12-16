@@ -1,0 +1,71 @@
+{
+  "schema": "idx.technical.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-16T04:49:29Z",
+  "cached": true,
+  "stale": false,
+  "data": {
+    "symbol": "INDF",
+    "name": "PT Indofood Sukses Makmur Tbk",
+    "currency": "IDR",
+    "as_of": "2026-12-16T09:00:00+07:00",
+    "period": "1y",
+    "candles_used": 240,
+    "price": 7250.0,
+    "change_pct_1d": -1.3605442176870748,
+    "change_pct_1w": -2.684563758389262,
+    "change_pct_1m": 1.7543859649122806,
+    "change_pct_3m": 0.34602076124567477,
+    "high_52w": 7650.0,
+    "low_52w": 5850.0,
+    "moving_averages": {
+      "sma20": 7301.25,
+      "sma50": 6983.0,
+      "sma200": 6841.0,
+      "ema20": 7298.300582482488,
+      "ema50": 7121.524337048222,
+      "ema200": 6883.87525152733
+    },
+    "rsi14": 50.51056855841432,
+    "macd": {
+      "line": 127.28614878823373,
+      "signal": 143.06044452172213,
+      "histogram": -15.774295733488401
+    },
+    "bollinger": {
+      "upper": 7642.378641424317,
+      "middle": 7301.25,
+      "lower": 6960.121358575683,
+      "percent_b": 0.42488171062679536,
+      "bandwidth_pct": 9.344390109209158
+    },
+    "atr14": 187.8034655279646,
+    "volume": {
+      "last": 1071700,
+      "avg20": 6857890,
+      "ratio": 0.156272556136071
+    },
+    "levels": {
+      "support": [
+        7075.0,
+        6600.0,
+        6200.0
+      ],
+      "resistance": [
+        7350.0,
+        7600.0
+      ]
+    },
+    "trend": "uptrend",
+    "signal": {
+      "label": "neutral",
+      "score": 1,
+      "reasons": [
+        "price above a rising 50-day average that sits above the 200-day: uptrend",
+        "RSI 51 is neutral",
+        "MACD just crossed below its signal line",
+        "price above the 200-day average"
+      ]
+    }
+  }
+}
