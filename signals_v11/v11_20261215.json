@@ -1,0 +1,155 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261215",
+ "sessions": 45,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "GOTO",
+   "signal_date": "20261215",
+   "close": 23.0,
+   "atr": 1.46,
+   "limit": 22.27,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BIPI",
+   "signal_date": "20261215",
+   "close": 76.0,
+   "atr": 5.4,
+   "limit": 73.3,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "JARR",
+   "signal_date": "20261215",
+   "close": 2200.0,
+   "atr": 136.94,
+   "limit": 2131.53,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "DOID",
+   "signal_date": "20261215",
+   "close": 172.0,
+   "atr": 16.68,
+   "limit": 163.66,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261215",
+   "close": 765.0,
+   "atr": 26.31,
+   "limit": 751.85,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.22,
+ "breadth_1d": 0.21,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.319,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.312,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.218,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ISAT",
+   "ratio_5d": 0.21,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BRIS",
+   "ratio_5d": 0.209,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "TLKM",
+   "ratio_5d": 0.179,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.171,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "DKFT",
+   "ratio_5d": 0.168,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.155,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "PGAS",
+   "ratio_5d": 0.151,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "HMSP",
+   "ratio_5d": 0.14,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "HEAL",
+   "ratio_5d": 0.136,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "CTRA",
+   "ratio_5d": 0.134,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ASII",
+   "ratio_5d": 0.113,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "UNTR",
+   "ratio_5d": 0.107,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "GULA",
+   "ratio_5d": 0.103,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
+}
