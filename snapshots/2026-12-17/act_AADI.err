@@ -1,1 +1,1 @@
-{"error":{"code":"provider","message":"ipot: corporate actions for AADI: HTTP 502"},"exit_code":3}
+{"error":{"code":"network","message":"network: timed out waiting for https://www.indopremier.com/module/saham/include/corporateaction.php?code=AADI&start=12/17/2025"},"exit_code":3}

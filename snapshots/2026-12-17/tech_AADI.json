@@ -1,49 +1,49 @@
 {
   "schema": "idx.technical.v1",
   "provider": "yahoo",
-  "fetched_at": "2026-12-16T19:59:21Z",
+  "fetched_at": "2026-12-17T16:45:48Z",
   "cached": true,
   "stale": false,
   "data": {
     "symbol": "AADI",
     "name": "PT Adaro Andalan Indonesia Tbk",
     "currency": "IDR",
-    "as_of": "2026-12-15T09:00:00+07:00",
+    "as_of": "2026-12-17T09:00:00+07:00",
     "period": "1y",
-    "candles_used": 239,
-    "price": 8925.0,
-    "change_pct_1d": -1.6528925619834711,
-    "change_pct_1w": -5.305039787798409,
-    "change_pct_1m": -16.588785046728972,
-    "change_pct_3m": -27.29124236252546,
+    "candles_used": 240,
+    "price": 9025.0,
+    "change_pct_1d": 1.1204481792717087,
+    "change_pct_1w": -3.4759358288770055,
+    "change_pct_1m": -11.302211302211303,
+    "change_pct_3m": -27.070707070707073,
     "high_52w": 12925.0,
     "low_52w": 6750.0,
     "moving_averages": {
-      "sma20": 9873.75,
-      "sma50": 10515.0,
-      "sma200": 9959.125,
-      "ema20": 9781.8438615717,
-      "ema50": 10236.662723673177,
-      "ema200": 9694.28475172229
+      "sma20": 9778.75,
+      "sma50": 10397.5,
+      "sma200": 9956.625,
+      "ema20": 9635.931142916239,
+      "ema50": 10139.713183190972,
+      "ema200": 9681.680900329686
     },
-    "rsi14": 32.76294226129612,
+    "rsi14": 35.12579463515496,
     "macd": {
-      "line": -396.1706975722882,
-      "signal": -288.9209929002459,
-      "histogram": -107.2497046720423
+      "line": -416.83218573305203,
+      "signal": -334.65658982975094,
+      "histogram": -82.17559590330109
     },
     "bollinger": {
-      "upper": 11063.757878125183,
-      "middle": 9873.75,
-      "lower": 8683.742121874817,
-      "percent_b": 0.10136818527003232,
-      "bandwidth_pct": 24.10447657931755
+      "upper": 11079.064865715223,
+      "middle": 9778.75,
+      "lower": 8478.435134284777,
+      "percent_b": 0.21016635282970159,
+      "bandwidth_pct": 26.594705166104525
     },
-    "atr14": 366.47157574604717,
+    "atr14": 341.75355262967645,
     "volume": {
-      "last": 11376000,
-      "avg20": 15274020,
-      "ratio": 0.7447941013564209
+      "last": 5755900,
+      "avg20": 14686685,
+      "ratio": 0.3919128108215026
     },
     "levels": {
       "support": [],
@@ -59,7 +59,7 @@
       "score": -2,
       "reasons": [
         "moving averages disagree: no clear trend",
-        "RSI 33 is neutral",
+        "RSI 35 is neutral",
         "MACD below its signal line (bearish momentum)",
         "price below the 200-day average"
       ]

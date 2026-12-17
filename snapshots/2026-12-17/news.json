@@ -1,7 +1,7 @@
 {
   "schema": "idx.news.v1",
   "provider": "news",
-  "fetched_at": "2026-12-16T19:58:55Z",
+  "fetched_at": "2026-12-17T16:45:08Z",
   "cached": false,
   "stale": false,
   "warnings": [
@@ -23,11 +23,11 @@
     "company_only": false,
     "items": [
       {
-        "title": "Samir Salurkan Pembiayaan Rp 4,2 Triliun per November 2026 kepada 2 Juta Peminjam",
-        "url": "https://keuangan.kontan.co.id/news/samir-salurkan-pembiayaan-rp-42-triliun-per-november-2026-kepada-2-juta-peminjam",
+        "title": "Chubb Life Kolaborasi dengan Indosat Business Perluas Akses Perlindungan Asuransi",
+        "url": "https://keuangan.kontan.co.id/news/chubb-life-kolaborasi-dengan-indosat-business-perluas-akses-perlindungan-asuransi",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T22:37:19+07:00",
-        "summary": "Samir menyalurkan pembiayaan sebesar Rp 4,2 triliun per November 2026 kepada 2 juta peminjam yang berasal dari masyarakat maupun UMKM.",
+        "published": "2026-12-17T22:53:57+07:00",
+        "summary": "PT Chubb Life Insurance Indonesia berkolaborasi dengan Indosat Business guna memperluas akses perlindungan asuransi.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
@@ -35,11 +35,11 @@
         "negative_terms": []
       },
       {
-        "title": "Asei Ungkap Tantangan yang Perlu Diantisipasi Perusahaan Asuransi Penuhi Syarat PPP",
-        "url": "https://keuangan.kontan.co.id/news/asei-ungkap-tantangan-yang-perlu-diantisipasi-perusahaan-asuransi-penuhi-syarat-ppp",
+        "title": "Ciputra Life Terapkan Upaya Ini Guna Menjaga Rasio Klaim Kesehatan Tetap Terkendali",
+        "url": "https://keuangan.kontan.co.id/news/ciputra-life-terapkan-upaya-ini-guna-menjaga-rasio-klaim-kesehatan-tetap-terkendali",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T22:33:24+07:00",
-        "summary": "Asuransi Asei mengungkapkan tantangan yang perlu diantisipasi oleh perusahaan asuransi guna penuhi syarat terkait Program Penjaminan Polis (PPP).",
+        "published": "2026-12-17T22:47:04+07:00",
+        "summary": "Ciputra Life terapkan ini guna menjaga rasio klaim kesehatan tetap terkendali. Pendapatan premi kesehatan Rp 20,75 triliun per kuartal III-2026.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
@@ -47,11 +47,25 @@
         "negative_terms": []
       },
       {
-        "title": "Antisipasi Outflow Nataru, Allo Bank Andalkan Ekosistem dan Bunga Deposito hingga 9%",
-        "url": "https://keuangan.kontan.co.id/news/antisipasi-outflow-nataru-allo-bank-andalkan-ekosistem-dan-bunga-deposito-hingga-9",
+        "title": "BFI Finance Sebut Kenaikan BI Rate Dapat Pengaruhi Biaya Dana Multifinance",
+        "url": "https://keuangan.kontan.co.id/news/bfi-finance-sebut-kenaikan-bi-rate-dapat-pengaruhi-biaya-dana-multifinance",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T22:14:49+07:00",
-        "summary": "Antisipasi outflow Nataru, Allo Bank mengandalkan ekosistem dan bunga deposito hingga 9% per tahun.",
+        "published": "2026-12-17T21:42:03+07:00",
+        "summary": "BFI Finance menyebut kenaikan BI rate menjadi sebesar 6,25% dapat mempengaruhi biaya dana multifinance.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Dari BBM-Listrik, SPBU-SKLU: RI Pasang Benteng Energi Hadapi Nataru",
+        "url": "https://www.cnbcindonesia.com/research/20261217211905-131-795205/dari-bbm-listrik-spbu-sklu-ri-pasang-benteng-energi-hadapi-nataru",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-17T21:38:05+07:00",
+        "summary": "Pemerintah, Pertamina, dan PLN siapkan rantai pasokan energi untuk Nataru 2026/2027. Fokus pada infrastruktur BBM, LPG, dan listrik untuk kelancaran mobilitas.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
@@ -59,11 +73,51 @@
         "negative_terms": []
       },
       {
-        "title": "CASA Capai Rp1,6 Triliun, Allo Bank Bidik Tabungan Ritel Tumbuh 20% di Awal 2027",
-        "url": "https://keuangan.kontan.co.id/news/casa-capai-rp16-triliun-allo-bank-bidik-tabungan-ritel-tumbuh-20-di-awal-2027",
+        "title": "Asippindo Sebut Profitabilitas Industri Penjaminan Punya Peluang Membaik pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/asippindo-sebut-profitabilitas-industri-penjaminan-punya-peluang-membaik-pada-2027",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T21:49:19+07:00",
-        "summary": "PT Allo Bank Indonesia Tbk (BBHI) memproyeksikan tabungan ritel mampu tumbuh 15% hingga 20% secara tahunan pada kuartal I-2027.",
+        "published": "2026-12-17T21:35:14+07:00",
+        "summary": "Asosiasi Perusahaan Penjaminan Indonesia (Asippindo) menyebut profitabilitas industri penjaminan punya peluang membaik pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "membaik"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BI Rate Jadi 6,25%, MUF Sebut Ada Peluang Kenaikan Suku Bunga Pembiayaan pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/bi-rate-jadi-625-muf-sebut-ada-peluang-kenaikan-suku-bunga-pembiayaan-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T21:28:16+07:00",
+        "summary": "BI rate menjadi 6,25%, Mandiri Utama Finance (MUF) menyebut ada peluang kenaikan suku bunga pembiayaan pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Satgas PASTI Hentikan 1.529 Aktivitas Keuangan Ilegal hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/satgas-pasti-hentikan-1529-aktivitas-keuangan-ilegal-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T21:18:59+07:00",
+        "summary": "Satuan Tugas Pemberantasan Aktivitas Keuangan Ilegal (Satgas PASTI) menghentikan 1.529 entitas, penawaran, dan aktivitas keuangan ilegal",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Premi Prudential Indonesia dari Produk Tradisional Tumbuh 16% per Kuartal III-2026",
+        "url": "https://keuangan.kontan.co.id/news/premi-prudential-indonesia-dari-produk-tradisional-tumbuh-16-per-kuartal-iii-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T21:05:42+07:00",
+        "summary": "Premi Prudential Indonesia dari produk tradisional tumbuh 16% yakni mencapai Rp 5 triliun per kuartal III-2026.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 1.0,
@@ -73,65 +127,76 @@
         "negative_terms": []
       },
       {
-        "title": "Gubernur BI Buka Suara Soal Rapat Bareng Menkeu dan Dasco Jelang RDG",
-        "url": "https://www.cnbcindonesia.com/market/20261216174116-17-794867/gubernur-bi-buka-suara-soal-rapat-bareng-menkeu-dasco-jelang-rdg",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T21:20:17+07:00",
-        "summary": "Dascomengadakan rapat dengan Gubernur BI Destry Damayanti, Menkeu Suahasil Nazara, Mensesneg Prasetyo Hadi, serta COO Danantara Dony Oskaria",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Ada Jurus Baru BI Jaga Rupiah, Investor Kakap Pede Transaksi di RI",
-        "url": "https://www.cnbcindonesia.com/market/20261216170606-17-794862/ada-jurus-baru-bi-jaga-rupiah-investor-kakap-pede-transaksi-di-ri",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T20:50:00+07:00",
-        "summary": "Bank Indonesia melaporkan transaksi VASTRA mencapai US$371 juta dalam sebulan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
-        "url": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T20:22:02+07:00",
-        "summary": "BEI meminta penjelasan dari PT Personel Alih Daya Tbk (PADA) terkait penurunan harga saham 21,98% dalam sepekan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": -1.0,
-        "positive_terms": [],
-        "negative_terms": [
-          "turun",
-          "penurunan"
-        ]
-      },
-      {
-        "title": "Restrukturisasi Kredit Perbankan Berpotensi Meningkat pada 2027",
-        "url": "https://keuangan.kontan.co.id/news/restrukturisasi-kredit-perbankan-berpotensi-meningkat-pada-2027",
+        "title": "Bisnis Hedging Topang Pendapatan Nonbunga BCA",
+        "url": "https://keuangan.kontan.co.id/news/bisnis-hedging-topang-pendapatan-nonbunga-bca",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T20:21:00+07:00",
-        "summary": "Kenaikan biaya pinjaman dan pemulihan kemampuan bayar debitur yang belum merata berisiko mendorong peningkatan restrukturisasi kredit pada 2027.",
+        "published": "2026-12-17T20:54:22+07:00",
+        "summary": "Bisnis lindung nilai atau hedging menopang pendapatan nonbunga BCA. Kebutuhan lindung nilai penting bagi nasabah, terutama yang punya utang valas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "JTrust Bank Angkat Abdullah Firman Wibowo sebagai Direktur Utama",
+        "url": "https://keuangan.kontan.co.id/news/jtrust-bank-angkat-abdullah-firman-wibowo-sebagai-direktur-utama",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T20:52:03+07:00",
+        "summary": "PT Bank JTrust Indonesia Tbk (BCIC) merombak jajaran direksi dan dewan komisaris melalui RUPSLB yang digelar pada Kamis (17/12/2026).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Satgas PASTI Siapkan Langkah Baru Berantas Kejahatan Keuangan pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/satgas-pasti-siapkan-langkah-baru-berantas-kejahatan-keuangan-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T20:45:12+07:00",
+        "summary": "Satgas PASTI menyiapkan sejumlah langkah strategis untuk memperkuat pemberantasan kejahatan keuangan pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ke Mana Mojtaba Khamenei? Sembilan Bulan Berkuasa Tak Pernah Muncul",
+        "url": "https://www.cnbcindonesia.com/research/20261217154352-128-795142/ke-mana-mojtaba-khamenei-sembilan-bulan-berkuasa-tak-pernah-muncul",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-17T20:30:00+07:00",
+        "summary": "Sudah 284 hari Mojtaba Khamenei menjabat sebagai Pemimpin Tertinggi Iran. Namun, hingga kini belum ada kemunculannya di publik.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 1.0,
         "positive_terms": [
-          "kenaikan",
-          "pemulihan"
+          "tertinggi"
         ],
         "negative_terms": []
       },
       {
-        "title": "China Makin Canggih, Tapi Ekonominya Terancam Babak Belur di 2027",
-        "url": "https://www.cnbcindonesia.com/research/20261216110819-128-794659/china-makin-canggih-tapi-ekonominya-terancam-babak-belur-di-2027",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-16T20:20:01+07:00",
-        "summary": "Kemajuan teknologi China belum mampu mengatasi lemahnya konsumsi dan persoalan lapangan kerja",
+        "title": "Laju Paylater Bank Melandai, Baki Debet Akhir Tahun Diproyeksi Capai Rp 34 Triliun",
+        "url": "https://keuangan.kontan.co.id/news/laju-paylater-bank-melandai-baki-debet-akhir-tahun-diproyeksi-capai-rp-34-triliun",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T20:11:52+07:00",
+        "summary": "Paylater perbankan diproyeksikan tumbuh hingga Rp 34 triliun pada 2026 berkat belanja akhir tahun, tetapi kenaikan NPL menjadi perhatian bank.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Sesuaikan Tiga Peta Jalan Industri PPDP, Bidik Penguatan Sektor pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/ojk-sesuaikan-tiga-peta-jalan-industri-ppdp-bidik-penguatan-sektor-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T20:08:52+07:00",
+        "summary": "OJK menyesuaikan tiga peta jalan industri asuransi, penjaminan, dan dana pensiun pada 2027 memperkuat ketahanan industri & pelindungan masyarakat.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 0.0,
@@ -139,155 +204,79 @@
         "negative_terms": []
       },
       {
-        "title": "Ekspansi Kredit Perbankan Tahun Depan Dihadapkan pada Tantangan Likuiditas",
-        "url": "https://keuangan.kontan.co.id/news/ekspansi-kredit-perbankan-tahun-depan-dihadapkan-pada-tantangan-likuiditas",
+        "title": "Amerika Sesumbar Bisa Kuasai Dunia hingga 2051, Ini Senjata Andalannya",
+        "url": "https://www.cnbcindonesia.com/research/20261217133513-128-795103/amerika-sesumbar-bisa-kuasai-dunia-hingga-2051-ini-senjata-andalannya",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-17T20:00:02+07:00",
+        "summary": "Di tengah upaya dedolarisasi, AS meyakini dolar AS masih akan menjadi mata uang cadangan utama dunia hingga 2051.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "LPEI Catat Efek Berganda Ekspor 3,5 Kali, Kontribusi Tembus Rp 120,3 Triliun",
+        "url": "https://keuangan.kontan.co.id/news/lpei-catat-efek-berganda-ekspor-35-kali-kontribusi-tembus-rp-1203-triliun",
         "source": "kontan/keuangan",
-        "published": "2026-12-16T20:19:39+07:00",
-        "summary": "Pertumbuhan kredit perbankan 2027 diproyeksikan mencapai 9%-13%, tetapi bank memasang target beragam di tengah tekanan likuiditas dan biaya dana.",
+        "published": "2026-12-17T19:52:35+07:00",
+        "summary": "Pembiayaan LPEI diperkirakan sumbang Rp 83,9 triliun ke PDB dan mendukung penciptaan lapangan kerja hingga 19 orang per Rp 1 miliar pembiayaan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Meski Menurun, Bank Masih Kejar Kinerja Kartu ATM",
+        "url": "https://keuangan.kontan.co.id/news/meski-menurun-bank-masih-kejar-kinerja-kartu-atm",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T19:44:59+07:00",
+        "summary": "Meski menurun, bank masih mengejar kinerja kartu ATM. Sebab ATM masih diperlukan untuk transaksi tunai dan nasabah yang butuh layanan fisik.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Alokasi Uang Tunai Nataru Bank Besar Bervariasi, Simak Rinciannya",
+        "url": "https://keuangan.kontan.co.id/news/alokasi-uang-tunai-nataru-bank-besar-bervariasi-simak-rinciannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T19:30:00+07:00",
+        "summary": "Mandiri, BSI, dan BNI menaikkan alokasi uang tunai Nataru 2026/2027, sementara BCA justru memangkas proyeksinya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Sambut 2027, AXA Financial Tawarkan Asuransi Jiwa dengan Pengembalian Premi 195%",
+        "url": "https://keuangan.kontan.co.id/news/sambut-2027-axa-financial-tawarkan-asuransi-jiwa-dengan-pengembalian-premi-195",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T19:27:04+07:00",
+        "summary": "Sambut 2027, PT AXA Financial Indonesia menawarkan produk asuransi jiwa dengan pengembalian premi hingga 195% dari total premi yang dibayarkan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BRI Optimistis Kredit Tetap Melaju di 2027, Tetap Andalkan Strategi Selective Growth",
+        "url": "https://keuangan.kontan.co.id/news/bri-optimistis-kredit-tetap-melaju-di-2027-tetap-andalkan-strategi-selective-growth",
+        "source": "kontan/keuangan",
+        "published": "2026-12-17T19:26:59+07:00",
+        "summary": "PT Bank Rakyat Indonesia Tbk (BRI) optimistis dapat menjaga pertumbuhan kredit pada 2027. Namun, BRI tetap akan hati-hati menyalurkan kredit.",
         "matched_by": "all",
         "scope": "market",
         "sentiment": 1.0,
         "positive_terms": [
           "pertumbuhan",
-          "ekspansi"
+          "optimistis",
+          "growth"
         ],
-        "negative_terms": []
-      },
-      {
-        "title": "Kenaikan BI Rate Ancam Pertumbuhan Kredit Perbankan pada 2027",
-        "url": "https://keuangan.kontan.co.id/news/kenaikan-bi-rate-ancam-pertumbuhan-kredit-perbankan-pada-2027",
-        "source": "kontan/keuangan",
-        "published": "2026-12-16T19:52:45+07:00",
-        "summary": "Akumulasi kenaikan BI Rate berpotensi menekan daya beli dan investasi, sehingga permintaan kredit perbankan terancam melambat pada 2027.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.6,
-        "positive_terms": [
-          "pertumbuhan",
-          "kenaikan",
-          "beli",
-          "akumulasi"
-        ],
-        "negative_terms": [
-          "melambat"
-        ]
-      },
-      {
-        "title": "Pembiayaan Restrukturisasi BCA Syariah Naik 28,34%, Ini Strategi di 2027",
-        "url": "https://keuangan.kontan.co.id/news/pembiayaan-restrukturisasi-bca-syariah-naik-2834-ini-strategi-di-2027",
-        "source": "kontan/keuangan",
-        "published": "2026-12-16T19:34:40+07:00",
-        "summary": "BCA Syariah memperkuat manajemen risiko pembiayaan menjelang 2027 setelah restrukturisasi pembiayaan tumbuh 28,34% dan rasio NPF meningkat.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "naik",
-          "tumbuh"
-        ],
-        "negative_terms": []
-      },
-      {
-        "title": "BI Siapkan Paket Tukar Uang Natur 2026/2027 Hingga Rp7,5 Juta!",
-        "url": "https://www.cnbcindonesia.com/market/20261216163728-17-794850/bi-siapkan-paket-tukar-uang-natur-2026-2027-hingga-rp75-juta",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T19:30:00+07:00",
-        "summary": "Bank Indonesia meningkatkan ketersediaan uang tunai 11,6% untuk Natal 2026 dan Tahun Baru 2027.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Kredit Macet UMKM Membayangi Bank, Bank Pilih Jalan Hapus Buku",
-        "url": "https://keuangan.kontan.co.id/news/kredit-macet-umkm-membayangi-bank-bank-pilih-jalan-hapus-buku",
-        "source": "kontan/keuangan",
-        "published": "2026-12-16T19:28:08+07:00",
-        "summary": "Kredit UMKM tumbuh 3,19% pada Oktober 2026, tetapi risiko NPL masih membayangi. Perbankan memperkuat hapus buku dan penagihan untuk jaga kualitas",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 1.0,
-        "positive_terms": [
-          "tumbuh"
-        ],
-        "negative_terms": []
-      },
-      {
-        "title": "Lesca Gadai Premier Memperkuat Standar Keamanan dan Tata Kelola Bisnis Pergadaian",
-        "url": "https://keuangan.kontan.co.id/news/lesca-gadai-premier-memperkuat-standar-keamanan-dan-tata-kelola-bisnis-pergadaian",
-        "source": "kontan/keuangan",
-        "published": "2026-12-16T19:20:00+07:00",
-        "summary": "Setiap tahun kami berkoordinasi dengan lembaga sertifikasi terkait untuk menjalani pengecekan dan audit pengawasan secara menyeluruh",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Gubernur BI Pamer Kartu Kredit Indonesia Bakal Makin Agresif di 2027",
-        "url": "https://www.cnbcindonesia.com/market/20261216184705-18-794891/gubernur-bi-pamer-kartu-kredit-indonesia-bakal-makin-agresif-di-2027",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T19:09:00+07:00",
-        "summary": "Mulai Januari 2027, BI akan perkuat akseptasi Kartu Kredit Indonesia (KKI) segmen ritel dan pemerintah lewat kampanye dan perluasan kepesertaan.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Video: BI Rate Naik Jadi 6,25%, IHSG Melemah dan Rupiah Menguat",
-        "url": "https://www.cnbcindonesia.com/market/20261216171942-19-794865/video-bi-rate-naik-jadi-625-ihsg-melemah-rupiah-menguat",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T18:41:16+07:00",
-        "summary": "BI Rate Naik Jadi 6,25%, IHSG Melemah dan Rupiah Menguat di Rp 18.385 per USD",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.3333333333333333,
-        "positive_terms": [
-          "naik",
-          "menguat"
-        ],
-        "negative_terms": [
-          "melemah"
-        ]
-      },
-      {
-        "title": "Trump-Putin Kebanyakan Bicara, Dunia Butuh Pemimpin yang Irit Ngomong",
-        "url": "https://www.cnbcindonesia.com/research/20261216161502-128-794842/trump-putin-kebanyakan-bicara-dunia-butuh-pemimpin-yang-irit-ngomong",
-        "source": "cnbcindonesia/research",
-        "published": "2026-12-16T18:40:24+07:00",
-        "summary": "Satu kalimat dapat mengubah arah negosiasi, memicu ketegangan diplomatik, atau membuat seseorang kehilangan kepercayaan publik.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Jadi Prioritas BI! QRIS Segera Bisa Dipakai di Arab Saudi-Uzbekistan",
-        "url": "https://www.cnbcindonesia.com/market/20261216161707-17-794840/jadi-prioritas-bi-qris-segera-bisa-dipakai-di-arab-saudi-uzbekistan",
-        "source": "cnbcindonesia/market",
-        "published": "2026-12-16T18:20:00+07:00",
-        "summary": "Bank Indonesia mempercepat pengembangan QRIS lintas negara dengan Arab Saudi dan Uzbekistan",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
-        "negative_terms": []
-      },
-      {
-        "title": "Bank Victoria Bayar Kupon Tiga Obligasi Rp 31,68 Miliar pada Januari 2027",
-        "url": "https://keuangan.kontan.co.id/news/bank-victoria-bayar-kupon-tiga-obligasi-rp-3168-miliar-pada-januari-2027",
-        "source": "kontan/keuangan",
-        "published": "2026-12-16T18:18:58+07:00",
-        "summary": "PT Bank Victoria International Tbk menyiapkan pembayaran kupon tiga seri obligasi dengan total nilai Rp 31,68 miliar pada 4 Januari 2027.",
-        "matched_by": "all",
-        "scope": "market",
-        "sentiment": 0.0,
-        "positive_terms": [],
         "negative_terms": []
       }
     ]
