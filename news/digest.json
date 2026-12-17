@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-17T22:53+07:00",
+ "generated_for": "2026-12-18T05:35+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 656,
- "kept": 213,
- "dropped_noise": 18,
+ "scanned": 468,
+ "kept": 147,
+ "dropped_noise": 9,
  "items": [
   {
    "published": "2026-12-16T18:41+07:00",
@@ -25,26 +25,6 @@
    ],
    "also_in": [
     "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-16T15:32+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130880/ihsg-saham-bank-besar-tertekan-usai-bi-rate-naik-jadi-6-25",
-   "score": 10,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
    ]
   },
   {
@@ -89,22 +69,6 @@
    "categories": [
     "kebijakan",
     "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-16T16:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Ini Strategi Investasi Saham dan Obligasi Hadapi Ancaman MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261216160122-19-794837/video-ini-strategi-investasi-saham-obligasi-hadapi-ancaman-msci",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "pasar",
     "kurs"
    ],
    "tickers": [],
@@ -260,81 +224,6 @@
    ]
   },
   {
-   "published": "2026-12-16T15:25+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BI Rate Naik Jadi 6,25%, Rupiah Menguat ke Bawah Rp18.400/US$",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130879/bi-rate-naik-jadi-6-25-rupiah-menguat-ke-bawah-rp18-400-us",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-16T14:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BI Rate Naik ke 6,25%, Saham Bank Berguguran",
-   "link": "https://www.cnbcindonesia.com/market/20261216144353-17-794794/bi-rate-naik-ke-625-saham-bank-berguguran",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-16T14:26+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Nilai Tukar Rupiah Menguat ke Rp18.380/US$, Usai BI Rate Naik ke 6,25%",
-   "link": "https://www.cnbcindonesia.com/market/20261216141113-17-794776/nilai-tukar-rupiah-menguat-ke-rp18380-us--usai-bi-rate-naik-ke-625",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-16T13:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Dicecar BEI soal Volatilitas Saham, Emiten Haji Isam (JARR) Buka Suara",
-   "link": "https://www.cnbcindonesia.com/market/20261216123840-17-794709/dicecar-bei-soal-volatilitas-saham-emiten-haji-isam--jarr--buka-suara",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "JARR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-17T17:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -409,43 +298,6 @@
    ]
   },
   {
-   "published": "2026-12-16T12:20+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Ekonom Proyeksi BI Rate Bisa Naik ke 6-6,5% pada 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-16T12:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Telusuri Dampak Boikot Sawit First Resources ke ANJT",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130846/bei-telusuri-dampak-boikot-sawit-first-resources-ke-anjt",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANJT"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-17T22:03+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -459,26 +311,127 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  }
- ],
- "watchlist_hits": [
+  },
   {
-   "published": "2026-12-16T16:30+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-17T18:04+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Astra Credit (ACC) Andalkan Efisiensi dan Digitalisasi untuk Menekan Rasio BOPO",
-   "link": "https://keuangan.kontan.co.id/news/astra-credit-acc-andalkan-efisiensi-dan-digitalisasi-untuk-menekan-rasio-bopo",
-   "score": 4,
+   "title": "BEI Yakin Dana Asing US$ 5,5 Miliar Kembali ke Pasar Saham Indonesia",
+   "link": "https://investasi.kontan.co.id/news/bei-yakin-dana-asing-us-55-miliar-kembali-ke-pasar-saham-indonesia",
+   "score": 6,
    "categories": [
-    "emiten"
+    "kebijakan",
+    "pasar"
    ],
-   "tickers": [
-    "ASII"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T17:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Tembus Rp18.430/US$, IHSG Ditutup Melemah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131001/rupiah-tembus-rp18-430-us-ihsg-ditutup-melemah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
    ],
-   "flags": [
-    "watchlist"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T17:20+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rupiah Loyo, OJK Sebut Multifinance Gencar Cari Dana Dalam Negeri",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130991/rupiah-loyo-ojk-sebut-multifinance-gencar-cari-dana-dalam-negeri",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T17:07+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Suku Bunga Sudah Naik, Rupiah Tetap Melemah Bahkan Menuju Rp 18.500 Ini Penyebabnya",
+   "link": "https://investasi.kontan.co.id/news/suku-bunga-sudah-naik-rupiah-tetap-melemah-bahkan-menuju-rp-18500-ini-penyebabnya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T16:57+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Rupiah Tertekan Ekspektasi Bunga The Fed, Simak Proyeksi Jumat (18/12)",
+   "link": "https://investasi.kontan.co.id/news/rupiah-tertekan-ekspektasi-bunga-the-fed-simak-proyeksi-jumat-1812",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T15:57+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bos BEI: Ada Potensi Dana Asing US$5,5 M Kembali ke Pasar Modal RI",
+   "link": "https://www.cnbcindonesia.com/market/20261217154922-17-795141/bos-bei-ada-potensi-dana-asing-us-55-m-kembali-ke-pasar-modal-ri",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T15:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Kembangkan Indeks Saham Hijau, Dorong Investasi Berkelanjutan",
+   "link": "https://www.cnbcindonesia.com/market/20261217121332-19-795051/bei-kembangkan-indeks-saham-hijau-dorong-investasi-berkelanjutan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T15:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Rupiah Anjlok di Rp 18.400/USD, BI Rate Naik Belum Cukup?",
+   "link": "https://www.cnbcindonesia.com/market/20261217143257-19-795115/video-rupiah-anjlok-di-rp-18400-usd-bi-rate-naik-belum-cukup",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   }
- ]
+ ],
+ "watchlist_hits": []
 }
