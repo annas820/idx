@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-17T06:15+07:00",
+ "generated_for": "2026-12-17T12:35+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 470,
- "kept": 166,
+ "scanned": 517,
+ "kept": 198,
  "dropped_noise": 12,
  "items": [
   {
@@ -128,23 +128,6 @@
    ]
   },
   {
-   "published": "2026-12-15T20:37+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Royalti Nikel Bisa Naik Hingga 19%, Fitch Wanti-wanti Risiko bagi Emiten Tambang",
-   "link": "https://industri.kontan.co.id/news/royalti-nikel-bisa-naik-hingga-19-fitch-wanti-wanti-risiko-bagi-emiten-tambang",
-   "score": 11,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "kredit",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-16T08:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -175,6 +158,42 @@
     "kurs"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T11:05+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Baru Lepas Suspensi, Saham MORA Langsung ARB",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130954/baru-lepas-suspensi-saham-mora-langsung-arb",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "MORA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T07:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Pertanyakan Aktivitas Pemegang Saham dan Aksi Korporasi Bayan (BYAN)",
+   "link": "https://www.cnbcindonesia.com/market/20261217063858-17-794923/bei-pertanyakan-aktivitas-pemegang-saham-aksi-korporasi-bayan--byan-",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BYAN"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -404,82 +423,66 @@
    "also_in": []
   },
   {
-   "published": "2026-12-15T20:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-17T12:13+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Free Float Baru 7,8%, GIAA Gelar Right Issue",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130776/free-float-baru-7-8-giaa-gelar-right-issue",
-   "score": 7,
+   "title": "Sambut Libur Nataru, Bank Mandiri Siapkan Uang Tunai Rp26,8 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261217120953-17-795050/sambut-libur-nataru-bank-mandiri-siapkan-uang-tunai-rp268-triliun",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "GIAA"
+    "BMRI"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-15T19:37+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Perbanas Proyeksi BI Rate Berpotensi Naik hingga 6,5% pada 2027",
-   "link": "https://keuangan.kontan.co.id/news/perbanas-proyeksi-bi-rate-berpotensi-naik-hingga-65-pada-2027",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
     "bloomberg_technoz",
-    "cnbc_indonesia_news"
+    "kontan_keuangan"
    ]
   },
   {
-   "published": "2026-12-17T05:30+07:00",
+   "published": "2026-12-17T11:10+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Investor Asing Net Sell di Pasar Saham Kala BI Rate Naik ke 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130914/investor-asing-net-sell-di-pasar-saham-kala-bi-rate-naik-ke-6-25",
+   "title": "Ekonom: Respons Rupiah Terhadap BI Rate Masih Terbatas",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130953/ekonom-respons-rupiah-terhadap-bi-rate-masih-terbatas",
    "score": 6,
    "categories": [
     "kebijakan",
-    "pasar"
+    "kurs"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-17T05:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-17T10:59+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Penyebab IHSG Melemah Kala BI Rate Naik Jadi 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130915/penyebab-ihsg-melemah-kala-bi-rate-naik-jadi-6-25",
+   "title": "BI Prediksi The Fed Naikkan Suku Bunga pada Januari dan Maret 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261217090518-19-794965/bi-prediksi-the-fed-naikkan-suku-bunga-pada-januari-maret-2027",
    "score": 6,
    "categories": [
     "kebijakan",
-    "pasar"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-16T21:10+07:00",
-   "source": "cnbc_indonesia_news",
+   "published": "2026-12-17T10:32+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Kemlu Ungkap 46 WNI Gabung Militer Asing di Perang Rusia-Ukraina",
-   "link": "https://www.cnbcindonesia.com/news/20261216203508-4-794911/kemlu-ungkap-46-wni-gabung-militer-asing-di-perang-rusia-ukraina",
+   "title": "BEI Libatkan Nasdaq Deteksi Transaksi Janggal hingga Manipulasi Pasar",
+   "link": "https://www.cnbcindonesia.com/market/20261217102034-17-795000/bei-libatkan-nasdaq-deteksi-transaksi-janggal-hingga-manipulasi-pasar",
    "score": 6,
    "categories": [
-    "global",
-    "pasar"
+    "kebijakan",
+    "global"
    ],
    "tickers": [],
    "flags": [],
