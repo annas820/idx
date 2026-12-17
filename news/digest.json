@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-17T12:35+07:00",
+ "generated_for": "2026-12-17T19:44+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 517,
- "kept": 198,
- "dropped_noise": 12,
+ "scanned": 641,
+ "kept": 219,
+ "dropped_noise": 18,
  "items": [
   {
    "published": "2026-12-16T10:32+07:00",
@@ -128,6 +128,26 @@
    ]
   },
   {
+   "published": "2026-12-16T15:32+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130880/ihsg-saham-bank-besar-tertekan-usai-bi-rate-naik-jadi-6-25",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
    "published": "2026-12-16T08:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -143,6 +163,38 @@
    "flags": [
     "petunjuk"
    ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T14:17+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Revisi Sanksi Free Float 15%, 83 Emiten Dapat Kelonggaran",
+   "link": "https://www.cnbcindonesia.com/market/20261217141321-17-795106/bei-revisi-sanksi-free-float-15-83-emiten-dapat-kelonggaran",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T13:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BI Rate Naik-Yield SBN 8%, Perang Bunga Bank Diramal Makin Panas",
+   "link": "https://www.cnbcindonesia.com/market/20261217131123-17-795082/bi-rate-naik-yield-sbn-8-perang-bunga-bank-diramal-makin-panas",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -162,6 +214,62 @@
    "also_in": []
   },
   {
+   "published": "2026-12-17T16:51+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Banks Tertekan Usai BI Rate Naik",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-tertekan-usai-bi-rate-naik",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-17T16:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Top! Bank Mandiri Raih MSCI ESG Rating \"AAA\", Tertinggi di RI",
+   "link": "https://www.cnbcindonesia.com/market/20261217160552-17-795150/top-bank-mandiri-raih-msci-esg-rating-aaa-tertinggi-di-ri",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "kredit",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T15:37+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Rupiah Melemah dan BI Rate Naik, Bagaimana Prospek Hedging Bank?",
+   "link": "https://keuangan.kontan.co.id/news/rupiah-melemah-dan-bi-rate-naik-bagaimana-prospek-hedging-bank",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
    "published": "2026-12-17T11:05+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -178,6 +286,25 @@
    ],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-17T08:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Prospek Rupiah Hari Ini Usai BI Rate Naik ke 6,25%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130932/prospek-rupiah-hari-ini-usai-bi-rate-naik-ke-6-25",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
   },
   {
    "published": "2026-12-17T07:15+07:00",
@@ -221,25 +348,6 @@
    "tier": 3,
    "title": "IHSG Ditutup Melemah Saat BI Rate Naik 25 Bps Jadi 6,25%",
    "link": "https://www.bloombergtechnoz.com/detail-news/130906/ihsg-ditutup-melemah-saat-bi-rate-naik-25-bps-jadi-6-25",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-16T15:32+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130880/ihsg-saham-bank-besar-tertekan-usai-bi-rate-naik-jadi-6-25",
    "score": 8,
    "categories": [
     "kebijakan",
@@ -370,123 +478,23 @@
    ]
   },
   {
-   "published": "2026-12-16T06:15+07:00",
+   "published": "2026-12-17T17:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Inflasi IHP AS Naik di November, The Fed Siap Kerek Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130800/inflasi-ihp-as-naik-di-november-the-fed-siap-kerek-suku-bunga",
-   "score": 8,
+   "title": "UU APBN 2027: ⁠Menkeu Bisa Audit Restitusi Pajak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130989/uu-apbn-2027-menkeu-bisa-audit-restitusi-pajak",
+   "score": 7,
    "categories": [
     "kebijakan",
-    "global",
     "makro"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-16T12:20+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Ekonom Proyeksi BI Rate Bisa Naik ke 6-6,5% pada 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
+    "cnbc_indonesia_news"
    ]
-  },
-  {
-   "published": "2026-12-16T12:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Telusuri Dampak Boikot Sawit First Resources ke ANJT",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130846/bei-telusuri-dampak-boikot-sawit-first-resources-ke-anjt",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANJT"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T12:13+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Sambut Libur Nataru, Bank Mandiri Siapkan Uang Tunai Rp26,8 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261217120953-17-795050/sambut-libur-nataru-bank-mandiri-siapkan-uang-tunai-rp268-triliun",
-   "score": 6,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-17T11:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Ekonom: Respons Rupiah Terhadap BI Rate Masih Terbatas",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130953/ekonom-respons-rupiah-terhadap-bi-rate-masih-terbatas",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T10:59+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BI Prediksi The Fed Naikkan Suku Bunga pada Januari dan Maret 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261217090518-19-794965/bi-prediksi-the-fed-naikkan-suku-bunga-pada-januari-maret-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T10:32+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Libatkan Nasdaq Deteksi Transaksi Janggal hingga Manipulasi Pasar",
-   "link": "https://www.cnbcindonesia.com/market/20261217102034-17-795000/bei-libatkan-nasdaq-deteksi-transaksi-janggal-hingga-manipulasi-pasar",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
