@@ -1,112 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-17T19:44+07:00",
+ "generated_for": "2026-12-17T22:53+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 641,
- "kept": 219,
+ "scanned": 656,
+ "kept": 213,
  "dropped_noise": 18,
  "items": [
-  {
-   "published": "2026-12-16T10:32+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "OJK Beri Sanksi Pelanggaran Manipulasi Saham LUCY, RONY dan POLL",
-   "link": "https://investasi.kontan.co.id/news/ojk-beri-sanksi-pelanggaran-manipulasi-saham-lucy-rony-dan-poll",
-   "score": 15,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "LUCY",
-    "POLL",
-    "RONY"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-16T08:19+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Tetapkan Sanksi Kasus Manipulasi Saham LUCY, RONY dan POLL",
-   "link": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll",
-   "score": 15,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "LUCY",
-    "POLL",
-    "RONY"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_investasi"
-   ]
-  },
-  {
-   "published": "2026-12-16T09:38+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Waskita Karya (WSKT) Targetkan Suspensi Saham Dibuka pada Kuartal I-2027",
-   "link": "https://investasi.kontan.co.id/news/waskita-karya-wskt-targetkan-suspensi-saham-dibuka-pada-kuartal-i-2027",
-   "score": 12,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "WSKT"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-16T09:35+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Temukan Manipulasi Perdagangan Saham LUCY, RONY & POLL",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130828/ojk-temukan-manipulasi-perdagangan-saham-lucy-rony-poll",
-   "score": 12,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "LUCY",
-    "POLL",
-    "RONY"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_investasi"
-   ]
-  },
   {
    "published": "2026-12-16T18:41+07:00",
    "source": "cnbc_indonesia_market",
@@ -148,21 +48,19 @@
    ]
   },
   {
-   "published": "2026-12-16T08:20+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-17T17:57+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Prediksi IHSG: Tunggu Pengumuman BI Rate Kala Rupiah Lesu",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130812/prediksi-ihsg-tunggu-pengumuman-bi-rate-kala-rupiah-lesu",
-   "score": 10,
+   "title": "BI Rate Sentuh 6,25%, Begini Risikonya bagi Pasar SBN dan Saham pada 2027",
+   "link": "https://investasi.kontan.co.id/news/bi-rate-sentuh-625-begini-risikonya-bagi-pasar-sbn-dan-saham-pada-2027",
+   "score": 9,
    "categories": [
     "kebijakan",
     "pasar",
     "kurs"
    ],
    "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
+   "flags": [],
    "also_in": []
   },
   {
@@ -437,47 +335,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-16T09:35+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Temukan Manipulasi Perdagangan Saham LUCY hingga POLL",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130828/ojk-temukan-manipulasi-perdagangan-saham-lucy-hingga-poll",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "LUCY",
-    "POLL"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-16T07:52+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Penyebab Harga Emas Antam dan Buyback Naik Hari Ini",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130810/penyebab-harga-emas-antam-dan-buyback-naik-hari-ini",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
-  },
-  {
    "published": "2026-12-17T17:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -495,6 +352,113 @@
    "also_in": [
     "cnbc_indonesia_news"
    ]
+  },
+  {
+   "published": "2026-12-17T15:41+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "TOWR Hentikan Buyback Saham Lebih Cepat, Ini Alasan Manajemen",
+   "link": "https://investasi.kontan.co.id/news/towr-hentikan-buyback-saham-lebih-cepat-ini-alasan-manajemen",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "TOWR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T13:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Setelah Puasa 19 Tahun, DEWA Bagikan Dividen Rp1,5/Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130965/setelah-puasa-19-tahun-dewa-bagikan-dividen-rp1-5-saham",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "DEWA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T10:40+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "UU APBN 2027: Menkeu Bisa Audit Khusus Restitusi Pajak!",
+   "link": "https://www.cnbcindonesia.com/news/20261217101301-4-794994/uu-apbn-2027-menkeu-bisa-audit-khusus-restitusi-pajak",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-16T12:20+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Video: Ekonom Proyeksi BI Rate Bisa Naik ke 6-6,5% pada 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261216082539-8-794595/video-ekonom-proyeksi-bi-rate-bisa-naik-ke-6-65-pada-2027",
+   "score": 7,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-16T12:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Telusuri Dampak Boikot Sawit First Resources ke ANJT",
+   "link": "https://www.bloombergtechnoz.com/detail-news/130846/bei-telusuri-dampak-boikot-sawit-first-resources-ke-anjt",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANJT"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-17T22:03+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Dibuka Menguat Kamis (17/12), Saham Nvidia dan Semikonduktor Pimpin Reli",
+   "link": "https://investasi.kontan.co.id/news/wall-street-dibuka-menguat-kamis-1712-saham-nvidia-dan-semikonduktor-pimpin-reli",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": [
