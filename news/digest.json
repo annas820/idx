@@ -1,12 +1,101 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-18T09:01+07:00",
+ "generated_for": "2026-12-18T15:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 446,
- "kept": 151,
- "dropped_noise": 10,
+ "scanned": 620,
+ "kept": 230,
+ "dropped_noise": 15,
  "items": [
+  {
+   "published": "2026-12-18T11:22+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BBRI Tebar Dividen Interim Rp140 per Saham, Mulai 15 Januari 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131064/bbri-tebar-dividen-interim-rp140-per-saham-mulai-15-januari-2027",
+   "score": 11,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-18T12:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BRI (BBRI) Bagi Dividen Interim Rp140 Per Saham, Cek Jadwalnya",
+   "link": "https://www.cnbcindonesia.com/market/20261218105054-17-795317/bri--bbri--bagi-dividen-interim-rp140-per-saham-cek-jadwalnya",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-18T10:34+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BRI Bagikan Dividen Interim Rp 140 per Saham, Pembayaran Mulai 15 Januari 2027",
+   "link": "https://keuangan.kontan.co.id/news/bri-bagikan-dividen-interim-rp-140-per-saham-pembayaran-mulai-15-januari-2027",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-18T09:40+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Mandiri (BMRI) Bagikan Dividen Interim Rp 12 Triliun, Setara Rp 129 per Saham",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-bmri-bagikan-dividen-interim-rp-12-triliun-setara-rp-129-per-saham",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
   {
    "published": "2026-12-18T08:10+07:00",
    "source": "cnbc_indonesia_market",
@@ -20,6 +109,29 @@
     "pasar"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T06:40+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "​10 Emiten BNBR-EMAS-MBMA-ENAK-BINA Private Placement, Cermati Peluang & Risikonya",
+   "link": "https://investasi.kontan.co.id/news/10-emiten-bnbr-emas-mbma-enak-bina-private-placement-cermati-peluang-risikonya",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "BINA",
+    "BNBR",
+    "EMAS",
+    "ENAK",
+    "MBMA"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -70,6 +182,66 @@
    "tickers": [],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-18T13:21+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "IPO dan Obligasi Korporasi Berpotensi Tertahan, Emiten Andalkan Kas Internal dan Bank",
+   "link": "https://investasi.kontan.co.id/news/ipo-dan-obligasi-korporasi-berpotensi-tertahan-emiten-andalkan-kas-internal-dan-bank",
+   "score": 8,
+   "categories": [
+    "pasar",
+    "kurs",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T10:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Siap-Siap! Bank Mandiri Mau Bagi Dividen Interim Rp12 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261218100313-17-795302/siap-siap-bank-mandiri-mau-bagi-dividen-interim-rp12-triliun",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-18T09:27+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Bank Mandiri (BMRI) Tebar Dividen Interim Kedua Rp12 Triliun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131048/bank-mandiri-bmri-tebar-dividen-interim-kedua-rp12-triliun",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
   },
   {
    "published": "2026-12-18T07:15+07:00",
@@ -199,6 +371,43 @@
    "also_in": []
   },
   {
+   "published": "2026-12-18T14:34+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "19 Tahun Investasi Saham DEWA Cuma Kantongi Dividen Rp1,5",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131077/19-tahun-investasi-saham-dewa-cuma-kantongi-dividen-rp1-5",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "DEWA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T12:55+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Menkeu Punya Kuasa Audit Restitusi Pajak di APBN 2027, DJP Buka Suara",
+   "link": "https://www.cnbcindonesia.com/news/20261218115821-4-795366/menkeu-punya-kuasa-audit-restitusi-pajak-di-apbn-2027-djp-buka-suara",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
    "published": "2026-12-17T17:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -271,162 +480,6 @@
    "also_in": [
     "bloomberg_technoz"
    ]
-  },
-  {
-   "published": "2026-12-18T07:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Hammack The Fed: Perlu Beberapa Kenaikan Suku Bunga Lagi di 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131032/hammack-the-fed-perlu-beberapa-kenaikan-suku-bunga-lagi-di-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T07:01+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Ikuti Harga Emas Dunia, Emas Antam Hari Ini Naik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131030/ikuti-harga-emas-dunia-emas-antam-hari-ini-naik",
-   "score": 6,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
-  },
-  {
-   "published": "2026-12-18T06:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Rupiah Rp 18.400-BI Rate Naik, Pengusaha dan Warga RI Kena Dampak",
-   "link": "https://www.cnbcindonesia.com/news/20261217125921-4-795079/rupiah-rp-18400-bi-rate-naik-pengusaha-dan-warga-ri-kena-dampak",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T22:03+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Wall Street Dibuka Menguat Kamis (17/12), Saham Nvidia dan Semikonduktor Pimpin Reli",
-   "link": "https://investasi.kontan.co.id/news/wall-street-dibuka-menguat-kamis-1712-saham-nvidia-dan-semikonduktor-pimpin-reli",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T18:04+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "BEI Yakin Dana Asing US$ 5,5 Miliar Kembali ke Pasar Saham Indonesia",
-   "link": "https://investasi.kontan.co.id/news/bei-yakin-dana-asing-us-55-miliar-kembali-ke-pasar-saham-indonesia",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T17:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Tembus Rp18.430/US$, IHSG Ditutup Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131001/rupiah-tembus-rp18-430-us-ihsg-ditutup-melemah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T17:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rupiah Loyo, OJK Sebut Multifinance Gencar Cari Dana Dalam Negeri",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130991/rupiah-loyo-ojk-sebut-multifinance-gencar-cari-dana-dalam-negeri",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T17:07+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Suku Bunga Sudah Naik, Rupiah Tetap Melemah Bahkan Menuju Rp 18.500 Ini Penyebabnya",
-   "link": "https://investasi.kontan.co.id/news/suku-bunga-sudah-naik-rupiah-tetap-melemah-bahkan-menuju-rp-18500-ini-penyebabnya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T16:57+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Rupiah Tertekan Ekspektasi Bunga The Fed, Simak Proyeksi Jumat (18/12)",
-   "link": "https://investasi.kontan.co.id/news/rupiah-tertekan-ekspektasi-bunga-the-fed-simak-proyeksi-jumat-1812",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T15:57+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bos BEI: Ada Potensi Dana Asing US$5,5 M Kembali ke Pasar Modal RI",
-   "link": "https://www.cnbcindonesia.com/market/20261217154922-17-795141/bos-bei-ada-potensi-dana-asing-us-55-m-kembali-ke-pasar-modal-ri",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": []
