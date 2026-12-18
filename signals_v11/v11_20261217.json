@@ -1,0 +1,110 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261217",
+ "sessions": 47,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "ASII",
+   "signal_date": "20261217",
+   "close": 5575.0,
+   "atr": 168.66,
+   "limit": 5490.67,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MTEL",
+   "signal_date": "20261217",
+   "close": 224.0,
+   "atr": 13.55,
+   "limit": 217.22,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ESSA",
+   "signal_date": "20261217",
+   "close": 462.0,
+   "atr": 18.77,
+   "limit": 452.62,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "GULA",
+   "signal_date": "20261217",
+   "close": 845.0,
+   "atr": 24.18,
+   "limit": 832.91,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AMMN",
+   "signal_date": "20261217",
+   "close": 3680.0,
+   "atr": 166.21,
+   "limit": 3596.9,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.18,
+ "breadth_1d": 0.37,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.406,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.284,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.267,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.14,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "HMSP",
+   "ratio_5d": 0.132,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AADI",
+   "ratio_5d": 0.128,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "GULA",
+   "ratio_5d": 0.104,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
+}

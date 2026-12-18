@@ -1,0 +1,121 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261216",
+ "sessions": 46,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "ARCI",
+   "signal_date": "20261216",
+   "close": 815.0,
+   "atr": 47.45,
+   "limit": 791.27,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "INDF",
+   "signal_date": "20261216",
+   "close": 7175.0,
+   "atr": 191.41,
+   "limit": 7079.3,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BYAN",
+   "signal_date": "20261216",
+   "close": 8325.0,
+   "atr": 473.73,
+   "limit": 8088.14,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "UVCR",
+   "signal_date": "20261216",
+   "close": 119.0,
+   "atr": 12.6,
+   "limit": 112.7,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MEDC",
+   "signal_date": "20261216",
+   "close": 1120.0,
+   "atr": 54.15,
+   "limit": 1092.93,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.13,
+ "breadth_1d": 0.16,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.303,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDF",
+   "ratio_5d": 0.282,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.273,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.171,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.169,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "MEDC",
+   "ratio_5d": 0.146,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "HEAL",
+   "ratio_5d": 0.127,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "DOOH",
+   "ratio_5d": 0.104,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "HMSP",
+   "ratio_5d": 0.1,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal",
+ "susulan": true
+}

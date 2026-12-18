@@ -1,0 +1,303 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-18T16:24:24Z",
+  "cached": false,
+  "stale": false,
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 275,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Asing Net Sell Rp 315 M Saat IHSG Hijau, Cek Saham yang Banyak Dijual, Jumat (18/12)",
+        "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-315-m-saat-ihsg-hijau-cek-saham-yang-banyak-dijual-jumat-1812",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T23:20:49+07:00",
+        "summary": "IHSG melonjak setelah lima hari terkoreksi, tetapi investor asing masih melepas saham senilai Rp 315,22 miliar pada akhir pekan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "melonjak"
+        ],
+        "negative_terms": [
+          "terkoreksi",
+          "sell"
+        ]
+      },
+      {
+        "title": "IEU-CEPA Bakal Berlaku, Eksportir RI Masih Harus Hadapi Hambatan Non-Tarif di Eropa",
+        "url": "https://industri.kontan.co.id/news/ieu-cepa-bakal-berlaku-eksportir-ri-masih-harus-hadapi-hambatan-non-tarif-di-eropa",
+        "source": "kontan/industri",
+        "published": "2026-12-18T22:57:41+07:00",
+        "summary": "IEU-CEPA bakal berlaku mulai 1 Januari 2027, eksportir Indonesia masih harus menghadapi hambatan non-tarif di Eropa.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Melonjak 2,57% ke 5.191, Cek Saham yang Banyak Diborong Asing di Akhir Pekan",
+        "url": "https://investasi.kontan.co.id/news/ihsg-melonak-257-ke-5191-cek-saham-yang-banyak-diborong-asing-di-akhir-pekan",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T22:37:54+07:00",
+        "summary": "IHSG melonjak 2,57% pada akhir pekan setelah lima hari melemah. Penguatan big banks dan sektor energi menopang rebound indeks.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.3333333333333333,
+        "positive_terms": [
+          "melonjak",
+          "rebound"
+        ],
+        "negative_terms": [
+          "melemah"
+        ]
+      },
+      {
+        "title": "BRI dan Bank Mandiri Guyur Dividen Interim Hampir Rp40 Triliun",
+        "url": "https://keuangan.kontan.co.id/news/bri-dan-bank-mandiri-guyur-dividen-interim-hampir-rp40-triliun",
+        "source": "kontan/keuangan",
+        "published": "2026-12-18T22:20:21+07:00",
+        "summary": "BRI menyiapkan dividen interim Rp21,09 triliun, sedangkan Bank Mandiri mengalokasikan total Rp18,20 triliun sepanjang 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "dividen"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Wall Street Kehilangan Momentum, Peringatan Micron Tekan Saham Teknologi AS",
+        "url": "https://investasi.kontan.co.id/news/wall-street-kehilangan-momentum-peringatan-micron-tekan-saham-teknologi-as",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T22:08:23+07:00",
+        "summary": "Saham semikonduktor kembali tertekan setelah Micron memperingatkan hambatan permintaan chip, menghambat reli Nasdaq dan S&P 500.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Kasus Saham DSSA! Supra Sekuritas, Sales Hingga Direksi Disanksi OJK",
+        "url": "https://www.cnbcindonesia.com/market/20261218204710-17-795556/kasus-saham-dssa-supra-sekuritas-sales-hingga-direksi-disanksi-ojk",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-18T21:21:43+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mengenakan sanksi administratif dan tindakan tertentu terhadap PT Supra Sekuritas Indonesia beserta sejumlah pihak terkait.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "Default Rate Obligasi Naik ke 1,99%, BUMN Karya Dibayangi Risiko Gagal Bayar di 2027",
+        "url": "https://investasi.kontan.co.id/news/default-rate-obligasi-naik-ke-199-bumn-karya-dibayangi-risiko-gagal-bayar-di-2027",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T21:17:11+07:00",
+        "summary": "Pefindo mencatat default rate hingga akhir November 2026 mencapai sekitar 1,99%, lebih tinggi dibandingkan kisaran historis 1,5%&ndash;1,7%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "naik"
+        ],
+        "negative_terms": [
+          "gagal bayar",
+          "default"
+        ]
+      },
+      {
+        "title": "OJK Jatuhkan Sanksi Administratif ke Supra Sekuritas atas Transaksi Saham DSSA",
+        "url": "https://keuangan.kontan.co.id/news/ojk-jatuhkan-sanksi-administratif-ke-supra-sekuritas-atas-transaksi-saham-dssa",
+        "source": "kontan/keuangan",
+        "published": "2026-12-18T20:47:42+07:00",
+        "summary": "OJK mengenakan sanksi administratif dan tindakan tertentu ke PT Supra Sekuritas Indonesia dan beberapa pihak terkait atas transaksi saham DSSA.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "Perang Bintang Makin Nyata, Internet hingga GPS Bumi Terancam Lumpuh",
+        "url": "https://www.cnbcindonesia.com/research/20261217145337-128-795158/perang-bintang-makin-nyata-internet-hingga-gps-bumi-terancam-lumpuh",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-18T20:40:34+07:00",
+        "summary": "Persaingan kekuatan militer dunia tidak lagi terbatas pada darat, laut, udara, dan ruang siber.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Beban Bunga Utang RI Capai 15% Penerimaan, Jauh di Atas Negara Selevel",
+        "url": "https://investasi.kontan.co.id/news/beban-bunga-utang-ri-capai-15-penerimaan-jauh-di-atas-negara-selevel",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T20:31:44+07:00",
+        "summary": "Pefindo menyoroti beban bunga utang Indonesia mencapai 15% dari penerimaan negara, jauh di atas median negara berperingkat BBB sebesar 8%&ndash;9%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Tren Aset Digital 2027, Tokenisasi Aset Berpeluang Makin Beragam",
+        "url": "https://investasi.kontan.co.id/news/tren-aset-digital-2027-tokenisasi-aset-berpeluang-makin-beragam",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T20:29:08+07:00",
+        "summary": "Tokenisasi aset berpeluang berkembang pada 2027. Pelaku usaha mulai menjajaki pemanfaatan blockchain untuk membuka peluang bisnis baru.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "SRTG Bagikan Dividen Final 2025 Tambahan, Simak Rekomendasi dan Prospeknya",
+        "url": "https://investasi.kontan.co.id/news/srtg-bagikan-dividen-final-2025-tambahan-simak-rekomendasi-dan-prospeknya",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T20:26:22+07:00",
+        "summary": "SRTG membagikan dividen tambahan Rp 147,47 per saham. Simak analisis arus kas, portofolio, dan prospek saham SRTG pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "dividen"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Bekukan Supra Sekuritas Gegara Transaksi Saham DSSA",
+        "url": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-18T20:24:43+07:00",
+        "summary": "OJK menjatuhkan sanksi berat kepada PT Supra Sekuritas Indonesia dan tiga individu terkait pelanggaran transaksi saham DSSA,",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "Menangkap Peluang Pertumbuhan Bisnis Trade Finance pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/menangkap-peluang-pertumbuhan-bisnis-trade-finance-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-18T19:47:05+07:00",
+        "summary": "Bisnis pembiayaan perdagangan atau trade finance perbankan berpeluang tumbuh pada 2027 seiring meningkatnya kebutuhan modal kerja korporasi,",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh",
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "IHSG Rebound 2,57% di Akhir Pekan, Ini Sentimen dan Rekomendasi Saham Pekan Depan",
+        "url": "https://investasi.kontan.co.id/news/ihsg-rebound-257-di-akhir-pekan-ini-sentimen-dan-rekomendasi-saham-pekan-depan",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T19:45:41+07:00",
+        "summary": "IHSG melonjak 2,57% di akhir pekan, tetapi masih rawan koreksi. Simak level support, resistance, dan rekomendasi tiga saham pilihan analis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.3333333333333333,
+        "positive_terms": [
+          "melonjak",
+          "rebound"
+        ],
+        "negative_terms": [
+          "koreksi"
+        ]
+      },
+      {
+        "title": "OJK Tutup BPR Wira Ardana Sejahtera, Ini Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261218193811-17-795537/ojk-tutup-bpr-wira-ardana-sejahtera-ini-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-18T19:42:09+07:00",
+        "summary": "OJK mencabut izin usaha PT BPR Wira Ardana Sejahtera akibat rasio kesehatan yang buruk. Nasabah diimbau tenang",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ancaman Siber Meningkat, Begini Cara FLOQ Perkuat Sistem Keamanan Kripto",
+        "url": "https://investasi.kontan.co.id/news/ancaman-siber-meningkat-begini-cara-floq-perkuat-sistem-keamanan-kripto",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T19:31:59+07:00",
+        "summary": "Peretasan Binance menjadi pengingat risiko keamanan kripto. Simak cara FLOQ memperkuat sistem keamanan dan mengelola risiko investasi pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Platform FLOQ Catat 1,8 Juta Pengguna, Ekspansi ke Tokenisasi Saham Amerika",
+        "url": "https://investasi.kontan.co.id/news/platform-floq-catat-18-juta-pengguna-ekspansi-ke-tokenisasi-saham-amerika",
+        "source": "kontan/investasi",
+        "published": "2026-12-18T19:25:45+07:00",
+        "summary": "FLOQ mencatat pertumbuhan pengguna dan transaksi sepanjang 2026. Simak ekspansi produk tokenisasi, hingga perkembangan bisnis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan",
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "DPK Bank Syariah Tumbuh Kian Lambat, Pembiayaan Jadi Turut Lebih Selektif",
+        "url": "https://keuangan.kontan.co.id/news/dpk-bank-syariah-tumbuh-kian-lambat-pembiayaan-jadi-turut-lebih-selektif",
+        "source": "kontan/keuangan",
+        "published": "2026-12-18T19:21:19+07:00",
+        "summary": "DPK bank syariah tumbuh kian lambat yakni hanya 3,8% per Oktober 2026, pembiayaan menjadi turut lebih selektif.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Bahlil Buka Suara soal Kabar ExxonMobil Lepas Hak Partisipasi di Blok Cepu",
+        "url": "https://industri.kontan.co.id/news/bahlil-buka-suara-soal-kabar-exxonmobil-lepas-hak-partisipasi-di-blok-cepu",
+        "source": "kontan/industri",
+        "published": "2026-12-18T19:18:49+07:00",
+        "summary": "Bahlil mengaku belum menerima laporan resmi rencana divestasi ExxonMobil di Blok Cepu, termasuk kabar Pertamina berminat mengambil alih.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

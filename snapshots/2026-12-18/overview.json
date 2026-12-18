@@ -1,0 +1,187 @@
+{
+  "schema": "idx.market.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-18T16:24:21Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "quote endpoint unavailable (yahoo: could not obtain crumb (HTTP 429)); reduced fields from chart",
+    "46 of 955 tickers returned no quote and were skipped"
+  ],
+  "data": {
+    "as_of": "2026-12-18T16:14:59+07:00",
+    "market_state": null,
+    "index": {
+      "symbol": "^JKSE",
+      "name": "IDX COMPOSITE",
+      "price": 5191.499,
+      "change": 130.218,
+      "change_pct": 2.573,
+      "volume": 0,
+      "value": 0.0,
+      "market_cap": null
+    },
+    "universe": 955,
+    "quoted": 909,
+    "advancing": 405,
+    "declining": 255,
+    "unchanged": 249,
+    "turnover": 9473648772400.0,
+    "liquid_min_market_cap": 1000000000000.0,
+    "gainers": [],
+    "losers": [],
+    "most_active": [
+      {
+        "symbol": "BBCA",
+        "name": "PT Bank Central Asia Tbk",
+        "price": 5975.0,
+        "change": 375.0,
+        "change_pct": 6.696,
+        "volume": 187284500,
+        "value": 1119024887500.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BBRI",
+        "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+        "price": 3040.0,
+        "change": 180.0,
+        "change_pct": 6.294,
+        "volume": 329832400,
+        "value": 1002690496000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BMRI",
+        "name": "PT Bank Mandiri (Persero) Tbk",
+        "price": 3890.0,
+        "change": 130.0,
+        "change_pct": 3.457,
+        "volume": 223082700,
+        "value": 867791703000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BREN",
+        "name": "PT Barito Renewables Energy Tbk",
+        "price": 2460.0,
+        "change": -160.0,
+        "change_pct": -6.107,
+        "volume": 165070200,
+        "value": 406072692000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "TLKM",
+        "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+        "price": 2200.0,
+        "change": 90.0,
+        "change_pct": 4.265,
+        "volume": 181861800,
+        "value": 400095960000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "ASII",
+        "name": "PT Astra International Tbk",
+        "price": 5600.0,
+        "change": 25.0,
+        "change_pct": 0.448,
+        "volume": 53336700,
+        "value": 298685520000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "AMMN",
+        "name": "PT Amman Mineral Internasional Tbk",
+        "price": 3750.0,
+        "change": 70.0,
+        "change_pct": 1.902,
+        "volume": 75720500,
+        "value": 283951875000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "RAJA",
+        "name": "PT Rukun Raharja Tbk",
+        "price": 458.0,
+        "change": 62.0,
+        "change_pct": 15.657,
+        "volume": 576539400,
+        "value": 264055045200.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BRMS",
+        "name": "PT Bumi Resources Minerals Tbk",
+        "price": 232.0,
+        "change": -2.0,
+        "change_pct": -0.855,
+        "volume": 963505400,
+        "value": 223533252800.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "RATU",
+        "name": "PT Raharja Energi Cepu Tbk",
+        "price": 3150.0,
+        "change": 630.0,
+        "change_pct": 25.0,
+        "volume": 67906300,
+        "value": 213904845000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BBNI",
+        "name": "PT Bank Negara Indonesia (Persero) Tbk",
+        "price": 3320.0,
+        "change": 120.0,
+        "change_pct": 3.75,
+        "volume": 61298800,
+        "value": 203512016000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BRIS",
+        "name": "PT Bank Syariah Indonesia Tbk",
+        "price": 1075.0,
+        "change": 25.0,
+        "change_pct": 2.381,
+        "volume": 179215600,
+        "value": 192656770000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "VKTR",
+        "name": "PT VKTR Teknologi Mobilitas Tbk",
+        "price": 216.0,
+        "change": -16.0,
+        "change_pct": -6.897,
+        "volume": 857198500,
+        "value": 185154876000.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "BUMI",
+        "name": "PT Bumi Resources Tbk",
+        "price": 131.0,
+        "change": 4.0,
+        "change_pct": 3.15,
+        "volume": 1330244600,
+        "value": 174262042600.0,
+        "market_cap": null
+      },
+      {
+        "symbol": "UNTR",
+        "name": "PT United Tractors Tbk",
+        "price": 24275.0,
+        "change": -575.0,
+        "change_pct": -2.314,
+        "volume": 5624800,
+        "value": 136542020000.0,
+        "market_cap": null
+      }
+    ],
+    "heavyweights": []
+  }
+}
