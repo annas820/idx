@@ -1,12 +1,35 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-18T15:00+07:00",
+ "generated_for": "2026-12-18T21:40+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 620,
- "kept": 230,
- "dropped_noise": 15,
+ "scanned": 725,
+ "kept": 233,
+ "dropped_noise": 18,
  "items": [
+  {
+   "published": "2026-12-18T20:47+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Jatuhkan Sanksi Administratif ke Supra Sekuritas atas Transaksi Saham DSSA",
+   "link": "https://keuangan.kontan.co.id/news/ojk-jatuhkan-sanksi-administratif-ke-supra-sekuritas-atas-transaksi-saham-dssa",
+   "score": 13,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
   {
    "published": "2026-12-18T11:22+07:00",
    "source": "bloomberg_technoz",
@@ -29,6 +52,90 @@
     "cnbc_indonesia_market",
     "kontan_keuangan"
    ]
+  },
+  {
+   "published": "2026-12-18T20:24+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Bekukan Supra Sekuritas Gegara Transaksi Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-18T18:55+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Yield Dividen BMRI Diproyeksi 12%, Lebih Tinggi dari Saham Big Banks Lain",
+   "link": "https://keuangan.kontan.co.id/news/yield-dividen-bmri-diproyeksi-12-lebih-tinggi-dari-saham-big-banks-lain",
+   "score": 10,
+   "categories": [
+    "pasar",
+    "kurs",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T17:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Dividen Interim Rp140 per Saham, BRI Jadwalkan Pembayaran Januari",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131118/dividen-interim-rp140-per-saham-bri-jadwalkan-pembayaran-januari",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-18T16:47+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Emiten Grup Astra (ARKO) Rancang Rights Issue",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131108/emiten-grup-astra-arko-rancang-rights-issue",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "ARKO",
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
   },
   {
    "published": "2026-12-18T12:10+07:00",
@@ -184,6 +291,69 @@
    "also_in": []
   },
   {
+   "published": "2026-12-18T21:21+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Kasus Saham DSSA! Supra Sekuritas, Sales Hingga Direksi Disanksi OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261218204710-17-795556/kasus-saham-dssa-supra-sekuritas-sales-hingga-direksi-disanksi-ojk",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T17:19+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Mandiri dan BRI Tebar Dividen Interim Rp 33 Triliun, Cek Jadwalnya",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-tebar-dividen-interim-rp-33-triliun-cek-jadwalnya",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-18T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Bank Mandiri Siap Tebar Dividen Interim Rp12 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261218133428-19-795404/video-bank-mandiri-siap-tebar-dividen-interim-rp12-triliun",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "kontan_keuangan"
+   ]
+  },
+  {
    "published": "2026-12-18T13:21+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -332,155 +502,29 @@
    ],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-17T08:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Prospek Rupiah Hari Ini Usai BI Rate Naik ke 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130932/prospek-rupiah-hari-ini-usai-bi-rate-naik-ke-6-25",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-17T07:15+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Pertanyakan Aktivitas Pemegang Saham dan Aksi Korporasi Bayan (BYAN)",
-   "link": "https://www.cnbcindonesia.com/market/20261217063858-17-794923/bei-pertanyakan-aktivitas-pemegang-saham-aksi-korporasi-bayan--byan-",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BYAN"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T14:34+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "19 Tahun Investasi Saham DEWA Cuma Kantongi Dividen Rp1,5",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131077/19-tahun-investasi-saham-dewa-cuma-kantongi-dividen-rp1-5",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "DEWA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T12:55+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu Punya Kuasa Audit Restitusi Pajak di APBN 2027, DJP Buka Suara",
-   "link": "https://www.cnbcindonesia.com/news/20261218115821-4-795366/menkeu-punya-kuasa-audit-restitusi-pajak-di-apbn-2027-djp-buka-suara",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-17T17:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "UU APBN 2027: ⁠Menkeu Bisa Audit Restitusi Pajak",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130989/uu-apbn-2027-menkeu-bisa-audit-restitusi-pajak",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-12-17T15:41+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "TOWR Hentikan Buyback Saham Lebih Cepat, Ini Alasan Manajemen",
-   "link": "https://investasi.kontan.co.id/news/towr-hentikan-buyback-saham-lebih-cepat-ini-alasan-manajemen",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "TOWR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T13:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Setelah Puasa 19 Tahun, DEWA Bagikan Dividen Rp1,5/Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130965/setelah-puasa-19-tahun-dewa-bagikan-dividen-rp1-5-saham",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "DEWA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T10:40+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "UU APBN 2027: Menkeu Bisa Audit Khusus Restitusi Pajak!",
-   "link": "https://www.cnbcindonesia.com/news/20261217101301-4-794994/uu-apbn-2027-menkeu-bisa-audit-khusus-restitusi-pajak",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
   }
  ],
- "watchlist_hits": []
+ "watchlist_hits": [
+  {
+   "published": "2026-12-18T16:47+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Emiten Grup Astra (ARKO) Rancang Rights Issue",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131108/emiten-grup-astra-arko-rancang-rights-issue",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "ARKO",
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  }
+ ]
 }
