@@ -1,31 +1,27 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-18T05:35+07:00",
+ "generated_for": "2026-12-18T09:01+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 468,
- "kept": 147,
- "dropped_noise": 9,
+ "scanned": 446,
+ "kept": 151,
+ "dropped_noise": 10,
  "items": [
   {
-   "published": "2026-12-16T18:41+07:00",
+   "published": "2026-12-18T08:10+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Video: BI Rate Naik Jadi 6,25%, IHSG Melemah dan Rupiah Menguat",
-   "link": "https://www.cnbcindonesia.com/market/20261216171942-19-794865/video-bi-rate-naik-jadi-625-ihsg-melemah-rupiah-menguat",
-   "score": 11,
+   "title": "BEI Tunda Sanksi Free Float ke 83 Emiten, Wajib Penuhi Syarat Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261217221359-17-795217/bei-tunda-sanksi-free-float-ke-83-emiten-wajib-penuhi-syarat-ini",
+   "score": 9,
    "categories": [
     "kebijakan",
-    "pasar",
-    "kurs"
+    "global",
+    "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-17T17:57+07:00",
@@ -70,6 +66,22 @@
     "kebijakan",
     "global",
     "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T07:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "ECB Kembali Kerek Suku Bunga, Waspadai Inflasi Imbas Perang Iran",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131028/ecb-kembali-kerek-suku-bunga-waspadai-inflasi-imbas-perang-iran",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "makro"
    ],
    "tickers": [],
    "flags": [],
@@ -187,43 +199,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-16T20:22+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
-   "link": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "PADA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-16T18:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Ditutup Melemah Saat BI Rate Naik 25 Bps Jadi 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/130906/ihsg-ditutup-melemah-saat-bi-rate-naik-25-bps-jadi-6-25",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
    "published": "2026-12-17T17:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -296,6 +271,57 @@
    "also_in": [
     "bloomberg_technoz"
    ]
+  },
+  {
+   "published": "2026-12-18T07:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Hammack The Fed: Perlu Beberapa Kenaikan Suku Bunga Lagi di 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131032/hammack-the-fed-perlu-beberapa-kenaikan-suku-bunga-lagi-di-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T07:01+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Ikuti Harga Emas Dunia, Emas Antam Hari Ini Naik",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131030/ikuti-harga-emas-dunia-emas-antam-hari-ini-naik",
+   "score": 6,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-18T06:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Rupiah Rp 18.400-BI Rate Naik, Pengusaha dan Warga RI Kena Dampak",
+   "link": "https://www.cnbcindonesia.com/news/20261217125921-4-795079/rupiah-rp-18400-bi-rate-naik-pengusaha-dan-warga-ri-kena-dampak",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-17T22:03+07:00",
@@ -397,36 +423,6 @@
    "categories": [
     "kebijakan",
     "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T15:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Kembangkan Indeks Saham Hijau, Dorong Investasi Berkelanjutan",
-   "link": "https://www.cnbcindonesia.com/market/20261217121332-19-795051/bei-kembangkan-indeks-saham-hijau-dorong-investasi-berkelanjutan",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-17T15:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Rupiah Anjlok di Rp 18.400/USD, BI Rate Naik Belum Cukup?",
-   "link": "https://www.cnbcindonesia.com/market/20261217143257-19-795115/video-rupiah-anjlok-di-rp-18400-usd-bi-rate-naik-belum-cukup",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
    ],
    "tickers": [],
    "flags": [],
