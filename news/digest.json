@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-19T06:20+07:00",
+ "generated_for": "2026-12-19T11:45+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 509,
- "kept": 159,
+ "scanned": 445,
+ "kept": 146,
  "dropped_noise": 11,
  "items": [
   {
@@ -243,6 +243,24 @@
    "also_in": []
   },
   {
+   "published": "2026-12-19T08:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Telusuri Lonjakan Utang Emiten Grup Bakrie (BUMI)",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131132/bei-telusuri-lonjakan-utang-emiten-grup-bakrie-bumi",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BUMI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-18T21:21+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -382,6 +400,24 @@
    "also_in": []
   },
   {
+   "published": "2026-12-19T10:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Jadi Awal Kolaborasi Strategis, Suzuyo Akuisisi 34% Saham GTRA",
+   "link": "https://www.cnbcindonesia.com/market/20261219103749-17-795605/jadi-awal-kolaborasi-strategis-suzuyo-akuisisi-34-saham-gtra",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "GTRA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-18T16:30+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -476,36 +512,6 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
-  },
-  {
-   "published": "2026-12-18T18:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pefindo Sebut SBN Ritel Makin Menarik Tahun Depan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131120/pefindo-sebut-sbn-ritel-makin-menarik-tahun-depan",
-   "score": 6,
-   "categories": [
-    "kurs",
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T15:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: BEI Lihat Peluang Dana Asing Rp101 Triliun Kembali",
-   "link": "https://www.cnbcindonesia.com/market/20261218133402-19-795403/video-bei-lihat-peluang-dana-asing-rp101-triliun-kembali",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
