@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-19T11:45+07:00",
+ "generated_for": "2026-12-19T17:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 445,
- "kept": 146,
- "dropped_noise": 11,
+ "scanned": 483,
+ "kept": 151,
+ "dropped_noise": 10,
  "items": [
   {
    "published": "2026-12-18T20:47+07:00",
@@ -492,26 +492,22 @@
    ]
   },
   {
-   "published": "2026-12-18T22:20+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-19T14:30+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "BRI dan Bank Mandiri Guyur Dividen Interim Hampir Rp40 Triliun",
-   "link": "https://keuangan.kontan.co.id/news/bri-dan-bank-mandiri-guyur-dividen-interim-hampir-rp40-triliun",
+   "title": "Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik",
    "score": 6,
    "categories": [
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BBRI",
-    "BMRI"
+    "PACK"
    ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": [

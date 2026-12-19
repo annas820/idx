@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-19T11:45+07:00 WIB | jendela 36 jam | dipindai 445, lolos 146, dibuang sebagai noise 11.
+Berita terbaru: 2026-12-19T17:30+07:00 WIB | jendela 36 jam | dipindai 483, lolos 151, dibuang sebagai noise 10.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -31,4 +31,4 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-18 14:34 bloomberg_technoz: 19 Tahun Investasi Saham DEWA Cuma Kantongi Dividen Rp1,5 [DEWA] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131077/19-tahun-investasi-saham-dewa-cuma-kantongi-dividen-rp1-5>
 - **7** T3 12-18 12:55 cnbc_indonesia_news: Menkeu Punya Kuasa Audit Restitusi Pajak di APBN 2027, DJP Buka Suara (kebijakan/makro; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/news/20261218115821-4-795366/menkeu-punya-kuasa-audit-restitusi-pajak-di-apbn-2027-djp-buka-suara>
 - **7** T3 12-18 12:06 cnbc_indonesia_news: Tok! Bank Sentral Jepang Kerek Suku Bunga ke Level Tertinggi 31 Tahun (kebijakan; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_market) <https://www.cnbcindonesia.com/news/20261218120309-4-795367/tok-bank-sentral-jepang-kerek-suku-bunga-ke-level-tertinggi-31-tahun>
-- **6** T3 12-18 22:20 kontan_keuangan: BRI dan Bank Mandiri Guyur Dividen Interim Hampir Rp40 Triliun [BBRI,BMRI] (korporasi/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/bri-dan-bank-mandiri-guyur-dividen-interim-hampir-rp40-triliun>
+- **6** T3 12-19 14:30 bloomberg_technoz: Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik [PACK] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik>
