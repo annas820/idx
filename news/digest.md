@@ -1,10 +1,11 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-19T22:10+07:00 WIB | jendela 36 jam | dipindai 433, lolos 118, dibuang sebagai noise 9.
+Berita terbaru: 2026-12-19T22:10+07:00 WIB | jendela 36 jam | dipindai 483, lolos 141, dibuang sebagai noise 9.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
 - **9** T3 12-18 16:47 bloomberg_technoz: Emiten Grup Astra (ARKO) Rancang Rights Issue [ARKO,ASII] (pasar/korporasi/emiten; watchlist) <https://www.bloombergtechnoz.com/detail-news/131108/emiten-grup-astra-arko-rancang-rights-issue>
+- **8** T3 12-19 06:35 kontan_investasi: Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI [AADI] (korporasi/komoditas/emiten; watchlist) <https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi>
 
 ## Teratas
 - **13** T3 12-18 20:47 kontan_keuangan: OJK Jatuhkan Sanksi Administratif ke Supra Sekuritas atas Transaksi Saham DSSA [DSSA] (kebijakan/global/pasar/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/ojk-jatuhkan-sanksi-administratif-ke-supra-sekuritas-atas-transaksi-saham-dssa>
@@ -16,7 +17,9 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **9** T3 12-18 12:10 cnbc_indonesia_market: BRI (BBRI) Bagi Dividen Interim Rp140 Per Saham, Cek Jadwalnya [BBRI] (pasar/korporasi/emiten; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/market/20261218105054-17-795317/bri--bbri--bagi-dividen-interim-rp140-per-saham-cek-jadwalnya>
 - **9** T3 12-18 10:34 kontan_keuangan: BRI Bagikan Dividen Interim Rp 140 per Saham, Pembayaran Mulai 15 Januari 2027 [BBRI] (pasar/korporasi/emiten; terkonfirmasi, juga di bloomberg_technoz) <https://keuangan.kontan.co.id/news/bri-bagikan-dividen-interim-rp-140-per-saham-pembayaran-mulai-15-januari-2027>
 - **8** T3 12-19 08:00 bloomberg_technoz: BEI Telusuri Lonjakan Utang Emiten Grup Bakrie (BUMI) [BUMI] (kebijakan/pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/131132/bei-telusuri-lonjakan-utang-emiten-grup-bakrie-bumi>
+- **8** T3 12-19 06:35 kontan_investasi: Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI [AADI] (korporasi/komoditas/emiten; watchlist) <https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi>
 - **8** T3 12-18 21:21 cnbc_indonesia_market: Kasus Saham DSSA! Supra Sekuritas, Sales Hingga Direksi Disanksi OJK [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261218204710-17-795556/kasus-saham-dssa-supra-sekuritas-sales-hingga-direksi-disanksi-ojk>
+- **8** T3 12-18 21:17 kontan_investasi: Default Rate Obligasi Naik ke 1,99%, BUMN Karya Dibayangi Risiko Gagal Bayar di 2027 (kurs/kredit/korporasi) <https://investasi.kontan.co.id/news/default-rate-obligasi-naik-ke-199-bumn-karya-dibayangi-risiko-gagal-bayar-di-2027>
 - **8** T3 12-18 17:19 kontan_keuangan: Bank Mandiri dan BRI Tebar Dividen Interim Rp 33 Triliun, Cek Jadwalnya [BBRI,BMRI] (korporasi/emiten; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-tebar-dividen-interim-rp-33-triliun-cek-jadwalnya>
 - **8** T3 12-18 16:00 cnbc_indonesia_market: Video: Bank Mandiri Siap Tebar Dividen Interim Rp12 Triliun [BMRI] (korporasi/emiten; terkonfirmasi, juga di bloomberg_technoz/kontan_keuangan) <https://www.cnbcindonesia.com/market/20261218133428-19-795404/video-bank-mandiri-siap-tebar-dividen-interim-rp12-triliun>
 - **8** T3 12-18 13:21 kontan_investasi: IPO dan Obligasi Korporasi Berpotensi Tertahan, Emiten Andalkan Kas Internal dan Bank (pasar/kurs/korporasi) <https://investasi.kontan.co.id/news/ipo-dan-obligasi-korporasi-berpotensi-tertahan-emiten-andalkan-kas-internal-dan-bank>
@@ -27,8 +30,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-18 12:55 cnbc_indonesia_news: Menkeu Punya Kuasa Audit Restitusi Pajak di APBN 2027, DJP Buka Suara (kebijakan/makro; terkonfirmasi, juga di bloomberg_technoz) <https://www.cnbcindonesia.com/news/20261218115821-4-795366/menkeu-punya-kuasa-audit-restitusi-pajak-di-apbn-2027-djp-buka-suara>
 - **7** T3 12-18 12:06 cnbc_indonesia_news: Tok! Bank Sentral Jepang Kerek Suku Bunga ke Level Tertinggi 31 Tahun (kebijakan; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_market) <https://www.cnbcindonesia.com/news/20261218120309-4-795367/tok-bank-sentral-jepang-kerek-suku-bunga-ke-level-tertinggi-31-tahun>
 - **6** T3 12-19 14:30 bloomberg_technoz: Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik [PACK] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik>
+- **6** T3 12-19 07:30 kontan_investasi: Likuiditas Pasar Saham Seret, Begini Proyeksi IHSG Tahun 2027 (pasar/makro; petunjuk) <https://investasi.kontan.co.id/news/likuiditas-pasar-saham-seret-begini-proyeksi-ihsg-tahun-2027>
+- **6** T3 12-19 06:10 kontan_investasi: Ajaib Sekuritas Kena Sanksi BEI Terkait Pengendalian Transaksi Nasabah (kebijakan/global) <https://investasi.kontan.co.id/news/ajaib-sekuritas-kena-sanksi-bei-terkait-pengendalian-transaksi-nasabah>
 - **6** T3 12-18 22:20 kontan_keuangan: BRI dan Bank Mandiri Guyur Dividen Interim Hampir Rp40 Triliun [BBRI,BMRI] (korporasi/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/bri-dan-bank-mandiri-guyur-dividen-interim-hampir-rp40-triliun>
-- **6** T3 12-18 18:20 bloomberg_technoz: Pefindo Sebut SBN Ritel Makin Menarik Tahun Depan (kurs/kredit) <https://www.bloombergtechnoz.com/detail-news/131120/pefindo-sebut-sbn-ritel-makin-menarik-tahun-depan>
-- **6** T3 12-18 15:50 cnbc_indonesia_market: Video: BEI Lihat Peluang Dana Asing Rp101 Triliun Kembali (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261218133402-19-795403/video-bei-lihat-peluang-dana-asing-rp101-triliun-kembali>
-- **6** T3 12-18 15:04 cnbc_indonesia_market: Kena Sanksi Berat, BEI Hentikan Perdagangan Supra Sekuritas (kebijakan/global) <https://www.cnbcindonesia.com/market/20261218150159-17-795421/kena-sanksi-berat-bei-hentikan-perdagangan-supra-sekuritas>
-- **6** T3 12-18 14:50 cnbc_indonesia_market: OJK Kaji Tokenisasi Saham, Beli Saham Blue Chip Bisa Lebih Murah? (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261218125455-17-795390/ojk-kaji-tokenisasi-saham-beli-saham-blue-chip-bisa-lebih-murah>

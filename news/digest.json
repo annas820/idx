@@ -3,8 +3,8 @@
  "generated_for": "2026-12-19T22:10+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 433,
- "kept": 118,
+ "scanned": 483,
+ "kept": 141,
  "dropped_noise": 9,
  "items": [
   {
@@ -200,6 +200,26 @@
    "also_in": []
   },
   {
+   "published": "2026-12-19T06:35+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI",
+   "link": "https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
    "published": "2026-12-18T21:21+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -214,6 +234,22 @@
    "tickers": [
     "DSSA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-18T21:17+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Default Rate Obligasi Naik ke 1,99%, BUMN Karya Dibayangi Risiko Gagal Bayar di 2027",
+   "link": "https://investasi.kontan.co.id/news/default-rate-obligasi-naik-ke-199-bumn-karya-dibayangi-risiko-gagal-bayar-di-2027",
+   "score": 8,
+   "categories": [
+    "kurs",
+    "kredit",
+    "korporasi"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -411,6 +447,38 @@
    "also_in": []
   },
   {
+   "published": "2026-12-19T07:30+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Likuiditas Pasar Saham Seret, Begini Proyeksi IHSG Tahun 2027",
+   "link": "https://investasi.kontan.co.id/news/likuiditas-pasar-saham-seret-begini-proyeksi-ihsg-tahun-2027",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T06:10+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Ajaib Sekuritas Kena Sanksi BEI Terkait Pengendalian Transaksi Nasabah",
+   "link": "https://investasi.kontan.co.id/news/ajaib-sekuritas-kena-sanksi-bei-terkait-pengendalian-transaksi-nasabah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-18T22:20+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -431,66 +499,6 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
-  },
-  {
-   "published": "2026-12-18T18:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pefindo Sebut SBN Ritel Makin Menarik Tahun Depan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131120/pefindo-sebut-sbn-ritel-makin-menarik-tahun-depan",
-   "score": 6,
-   "categories": [
-    "kurs",
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T15:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: BEI Lihat Peluang Dana Asing Rp101 Triliun Kembali",
-   "link": "https://www.cnbcindonesia.com/market/20261218133402-19-795403/video-bei-lihat-peluang-dana-asing-rp101-triliun-kembali",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T15:04+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Kena Sanksi Berat, BEI Hentikan Perdagangan Supra Sekuritas",
-   "link": "https://www.cnbcindonesia.com/market/20261218150159-17-795421/kena-sanksi-berat-bei-hentikan-perdagangan-supra-sekuritas",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T14:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Kaji Tokenisasi Saham, Beli Saham Blue Chip Bisa Lebih Murah?",
-   "link": "https://www.cnbcindonesia.com/market/20261218125455-17-795390/ojk-kaji-tokenisasi-saham-beli-saham-blue-chip-bisa-lebih-murah",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": [
@@ -509,6 +517,26 @@
    "tickers": [
     "ARKO",
     "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T06:35+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI",
+   "link": "https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi",
+   "score": 8,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "AADI"
    ],
    "flags": [
     "watchlist"
