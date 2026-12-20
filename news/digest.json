@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-20T14:52+07:00",
+ "generated_for": "2026-12-20T20:20+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 229,
- "kept": 55,
- "dropped_noise": 4,
+ "scanned": 227,
+ "kept": 44,
+ "dropped_noise": 5,
  "items": [
   {
    "published": "2026-12-20T13:39+07:00",
@@ -22,44 +22,6 @@
    "tickers": [],
    "flags": [
     "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T08:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Telusuri Lonjakan Utang Emiten Grup Bakrie (BUMI)",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131132/bei-telusuri-lonjakan-utang-emiten-grup-bakrie-bumi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BUMI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T06:35+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI",
-   "link": "https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "AADI"
-   ],
-   "flags": [
-    "watchlist"
    ],
    "also_in": []
   },
@@ -130,32 +92,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T07:30+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-20T15:31+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Likuiditas Pasar Saham Seret, Begini Proyeksi IHSG Tahun 2027",
-   "link": "https://investasi.kontan.co.id/news/likuiditas-pasar-saham-seret-begini-proyeksi-ihsg-tahun-2027",
-   "score": 6,
+   "title": "Bank Digital Menjaga Likuiditas Tanpa Perang Bunga",
+   "link": "https://keuangan.kontan.co.id/news/bank-digital-menjaga-likuiditas-tanpa-perang-bunga",
+   "score": 5,
    "categories": [
-    "pasar",
+    "global",
     "makro"
-   ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T06:10+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Ajaib Sekuritas Kena Sanksi BEI Terkait Pengendalian Transaksi Nasabah",
-   "link": "https://investasi.kontan.co.id/news/ajaib-sekuritas-kena-sanksi-bei-terkait-pengendalian-transaksi-nasabah",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
    ],
    "tickers": [],
    "flags": [],
@@ -307,23 +252,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T04:43+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "10 Saham LQ45 PER Terendah dan Tertinggi (18 Desember 2026), BBCA Melesat 6,70%",
-   "link": "https://investasi.kontan.co.id/news/10-saham-lq45-per-terendah-dan-tertinggi-18-desember-2026-bbca-melesat-670",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-20T07:51+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -394,64 +322,89 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T07:00+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Buma Internasional (DOID) Perpanjang Kontrak Tambang di Australia AUD 107 Juta",
-   "link": "https://industri.kontan.co.id/news/buma-internasional-doid-perpanjang-kontrak-tambang-di-australia-aud-107-juta",
-   "score": 4,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "DOID"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
-  },
-  {
-   "published": "2026-12-19T06:30+07:00",
+   "published": "2026-12-20T18:01+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Bank Mandiri dan BRI Bagikan Dividen Interim 2026, Simak Jadwal Pembayarannya",
-   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-bagikan-dividen-interim-2026-simak-jadwal-pembayarannya",
-   "score": 4,
+   "title": "OJK Perpanjang Masa Penyehatan Bank, Risiko Moral Hazard Membayangi",
+   "link": "https://keuangan.kontan.co.id/news/ojk-perpanjang-masa-penyehatan-bank-risiko-moral-hazard-membayangi",
+   "score": 3,
    "categories": [
-    "korporasi",
-    "emiten"
+    "kebijakan"
    ],
-   "tickers": [
-    "BBRI",
-    "BMRI"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T17:21+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Klaim Asuransi Umum Naik 24,2%, AAUI Minta OJK Perhatikan Beban Regulasi",
+   "link": "https://keuangan.kontan.co.id/news/klaim-asuransi-umum-naik-242-aaui-minta-ojk-perhatikan-beban-regulasi",
+   "score": 3,
+   "categories": [
+    "kebijakan"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T16:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T14:25+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Masyarakat Bisa Ikut Bisnis SPKLU, PLN Bebaskan Penetapan Tarif Charging",
+   "link": "https://industri.kontan.co.id/news/masyarakat-bisa-ikut-bisnis-spklu-pln-bebaskan-penetapan-tarif-charging",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T14:04+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Peta Jalan Asuransi Disesuaikan, AAUI Minta OJK Perhatikan Kesiapan Industri",
+   "link": "https://keuangan.kontan.co.id/news/peta-jalan-asuransi-disesuaikan-aaui-minta-ojk-perhatikan-kesiapan-industri",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T14:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Biaya Asuransi Tanker Minyak Melambung, Capai 7% dari Nilai Kapal",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131186/biaya-asuransi-tanker-minyak-melambung-capai-7-dari-nilai-kapal",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   }
  ],
- "watchlist_hits": [
-  {
-   "published": "2026-12-19T06:35+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI",
-   "link": "https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "AADI"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  }
- ]
+ "watchlist_hits": []
 }

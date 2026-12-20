@@ -1,21 +1,15 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-20T14:52+07:00 WIB | jendela 36 jam | dipindai 229, lolos 55, dibuang sebagai noise 4.
+Berita terbaru: 2026-12-20T20:20+07:00 WIB | jendela 36 jam | dipindai 227, lolos 44, dibuang sebagai noise 5.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
-
-## Menyentuh watchlist
-- **8** T3 12-19 06:35 kontan_investasi: Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI [AADI] (korporasi/komoditas/emiten; watchlist) <https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi>
 
 ## Teratas
 - **9** T3 12-20 13:39 kontan_investasi: Royalti Nikel Naik hingga 19%, Ini Rekomendasi Saham Pilihan Analis (kebijakan/pasar/komoditas; petunjuk) <https://investasi.kontan.co.id/news/royalti-nikel-naik-hingga-19-ini-rekomendasi-saham-pilihan-analis>
-- **8** T3 12-19 08:00 bloomberg_technoz: BEI Telusuri Lonjakan Utang Emiten Grup Bakrie (BUMI) [BUMI] (kebijakan/pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/131132/bei-telusuri-lonjakan-utang-emiten-grup-bakrie-bumi>
-- **8** T3 12-19 06:35 kontan_investasi: Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI [AADI] (korporasi/komoditas/emiten; watchlist) <https://investasi.kontan.co.id/news/harga-batubara-bisa-tembus-us-92-per-ton-pada-kuartal-i-2027-cgs-jagokan-aadi>
 - **7** T3 12-19 10:40 cnbc_indonesia_market: Jadi Awal Kolaborasi Strategis, Suzuyo Akuisisi 34% Saham GTRA [GTRA] (pasar/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261219103749-17-795605/jadi-awal-kolaborasi-strategis-suzuyo-akuisisi-34-saham-gtra>
 - **6** T3 12-20 11:30 bloomberg_technoz: Konsultasi MSCI 2026 Usai, Rebalancing Saham HSC Berlaku Senin (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/131180/konsultasi-msci-2026-usai-rebalancing-saham-hsc-berlaku-senin>
 - **6** T3 12-20 06:07 kontan_investasi: BI Rate Naik Jadi 6,25%, Neraca Jadi Penentu Kinerja Emiten Sektor Properti (kebijakan/pasar) <https://investasi.kontan.co.id/news/bi-rate-naik-jadi-625-neraca-jadi-penentu-kinerja-emiten-sektor-properti>
 - **6** T3 12-19 14:30 bloomberg_technoz: Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik [PACK] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik>
-- **6** T3 12-19 07:30 kontan_investasi: Likuiditas Pasar Saham Seret, Begini Proyeksi IHSG Tahun 2027 (pasar/makro; petunjuk) <https://investasi.kontan.co.id/news/likuiditas-pasar-saham-seret-begini-proyeksi-ihsg-tahun-2027>
-- **6** T3 12-19 06:10 kontan_investasi: Ajaib Sekuritas Kena Sanksi BEI Terkait Pengendalian Transaksi Nasabah (kebijakan/global) <https://investasi.kontan.co.id/news/ajaib-sekuritas-kena-sanksi-bei-terkait-pengendalian-transaksi-nasabah>
+- **5** T3 12-20 15:31 kontan_keuangan: Bank Digital Menjaga Likuiditas Tanpa Perang Bunga (global/makro) <https://keuangan.kontan.co.id/news/bank-digital-menjaga-likuiditas-tanpa-perang-bunga>
 - **5** T3 12-20 10:36 kontan_keuangan: Bank Kecil Hadapi Tantangan Lebih Berat Penuhi Free Float 15%, Delisting Jadi Opsi? (pasar/korporasi) <https://keuangan.kontan.co.id/news/bank-kecil-hadapi-tantangan-lebih-berat-penuhi-free-float-15-delisting-jadi-opsi>
 - **5** T3 12-20 07:36 kontan_investasi: Menakar Prospek PWON dan SMRA Setelah BI Rate Naik Lagi Jadi 6,25% [PWON,SMRA] (kebijakan/emiten) <https://investasi.kontan.co.id/news/menakar-prospek-pwon-dan-smra-setelah-bi-rate-naik-lagi-jadi-625>
 - **5** T3 12-19 15:38 kontan_investasi: PYFA Sepakati Pengalihan Saham AVCH ke Meranti, Kepemilikan Tersisa 8,97% [PYFA] (pasar/emiten) <https://investasi.kontan.co.id/news/pyfa-sepakati-pengalihan-saham-avch-ke-meranti-kepemilikan-tersisa-897>
@@ -25,10 +19,13 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-19 09:45 cnbc_indonesia_market: Jelang Libur Nataru, Deretan Emiten Ini Mau Bagi-Bagi Dividen (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261219061447-17-795576/jelang-libur-nataru-deretan-emiten-ini-mau-bagi-bagi-dividen>
 - **5** T3 12-19 09:30 cnbc_indonesia_news: RI Bersiap Perpanjang Tarif Tinggi Bea Masuk Cegah Produk Impor Karpet (global/komoditas) <https://www.cnbcindonesia.com/news/20261219045300-4-795571/ri-bersiap-perpanjang-tarif-tinggi-bea-masuk-cegah-produk-impor-karpet>
 - **5** T3 12-19 08:45 kontan_keuangan: Saham Big Banks Kompak Menguat, Simak Prospek BBCA, BBRI, BBNI, dan BMRI [BBCA,BBNI,BBRI,BMRI] (pasar/emiten) <https://keuangan.kontan.co.id/news/saham-big-banks-kompak-menguat-simak-prospek-bbca-bbri-bbni-dan-bmri>
-- **5** T3 12-19 04:43 kontan_investasi: 10 Saham LQ45 PER Terendah dan Tertinggi (18 Desember 2026), BBCA Melesat 6,70% [BBCA] (pasar/emiten) <https://investasi.kontan.co.id/news/10-saham-lq45-per-terendah-dan-tertinggi-18-desember-2026-bbca-melesat-670>
 - **4** T3 12-20 07:51 kontan_investasi: Update Harga Emas Antam Minggu (20/12): Per Gram Rp 2.458.000, Ini Daftar Lengkapnya [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/update-harga-emas-antam-minggu-2012-per-gram-rp-2458000-ini-daftar-lengkapnya>
 - **4** T3 12-19 19:05 cnbc_indonesia_news: Bale by BTN Hadirkan Fitur Tabungan Emas hingga Reksa Dana (komoditas; terkonfirmasi, juga di kontan_keuangan) <https://www.cnbcindonesia.com/news/20261219183933-4-795661/bale-by-btn-hadirkan-fitur-tabungan-emas-hingga-reksa-dana>
 - **4** T3 12-19 15:00 bloomberg_technoz: Gelombang Dividen Interim Akhir Desember 2026, Ada TOWR & ARCI [ARCI,TOWR] (korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131148/gelombang-dividen-interim-akhir-desember-2026-ada-towr-arci>
 - **4** T3 12-19 12:24 kontan_investasi: Harga Emas Antam Turun Rp 15.000 pada 19 Desember 2026, Cek Daftarnya! [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/harga-emas-antam-turun-rp-15000-pada-19-desember-2026-cek-daftarnya>
-- **4** T3 12-19 07:00 kontan_industri: Buma Internasional (DOID) Perpanjang Kontrak Tambang di Australia AUD 107 Juta [DOID] (emiten; terkonfirmasi, juga di kontan_investasi) <https://industri.kontan.co.id/news/buma-internasional-doid-perpanjang-kontrak-tambang-di-australia-aud-107-juta>
-- **4** T3 12-19 06:30 kontan_keuangan: Bank Mandiri dan BRI Bagikan Dividen Interim 2026, Simak Jadwal Pembayarannya [BBRI,BMRI] (korporasi/emiten) <https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-bagikan-dividen-interim-2026-simak-jadwal-pembayarannya>
+- **3** T3 12-20 18:01 kontan_keuangan: OJK Perpanjang Masa Penyehatan Bank, Risiko Moral Hazard Membayangi (kebijakan) <https://keuangan.kontan.co.id/news/ojk-perpanjang-masa-penyehatan-bank-risiko-moral-hazard-membayangi>
+- **3** T3 12-20 17:21 kontan_keuangan: Klaim Asuransi Umum Naik 24,2%, AAUI Minta OJK Perhatikan Beban Regulasi (kebijakan) <https://keuangan.kontan.co.id/news/klaim-asuransi-umum-naik-242-aaui-minta-ojk-perhatikan-beban-regulasi>
+- **3** T3 12-20 16:30 cnbc_indonesia_market: Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027 (kebijakan) <https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027>
+- **3** T3 12-20 14:25 kontan_industri: Masyarakat Bisa Ikut Bisnis SPKLU, PLN Bebaskan Penetapan Tarif Charging (global) <https://industri.kontan.co.id/news/masyarakat-bisa-ikut-bisnis-spklu-pln-bebaskan-penetapan-tarif-charging>
+- **3** T3 12-20 14:04 kontan_keuangan: Peta Jalan Asuransi Disesuaikan, AAUI Minta OJK Perhatikan Kesiapan Industri (kebijakan) <https://keuangan.kontan.co.id/news/peta-jalan-asuransi-disesuaikan-aaui-minta-ojk-perhatikan-kesiapan-industri>
+- **3** T3 12-20 14:00 bloomberg_technoz: Biaya Asuransi Tanker Minyak Melambung, Capai 7% dari Nilai Kapal (global) <https://www.bloombergtechnoz.com/detail-news/131186/biaya-asuransi-tanker-minyak-melambung-capai-7-dari-nilai-kapal>
