@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-20T20:20+07:00",
+ "generated_for": "2026-12-21T00:49+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 227,
- "kept": 44,
+ "scanned": 197,
+ "kept": 34,
  "dropped_noise": 5,
  "items": [
   {
@@ -23,24 +23,6 @@
    "flags": [
     "petunjuk"
    ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T10:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Jadi Awal Kolaborasi Strategis, Suzuyo Akuisisi 34% Saham GTRA",
-   "link": "https://www.cnbcindonesia.com/market/20261219103749-17-795605/jadi-awal-kolaborasi-strategis-suzuyo-akuisisi-34-saham-gtra",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "GTRA"
-   ],
-   "flags": [],
    "also_in": []
   },
   {
@@ -172,86 +154,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T12:44+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Bahlil Beri Sinyal Kabar Baik Divestasi Saham Freeport",
-   "link": "https://industri.kontan.co.id/news/bahlil-beri-sinyal-kabar-baik-divestasi-saham-freeport",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T10:27+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "ETF Emas BEI Tumbuh, Ini Tantangan dan Strategi Investasi Menjelang 2027",
-   "link": "https://investasi.kontan.co.id/news/etf-emas-bei-tumbuh-ini-tantangan-dan-strategi-investasi-menjelang-2027",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T09:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Jelang Libur Nataru, Deretan Emiten Ini Mau Bagi-Bagi Dividen",
-   "link": "https://www.cnbcindonesia.com/market/20261219061447-17-795576/jelang-libur-nataru-deretan-emiten-ini-mau-bagi-bagi-dividen",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T09:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "RI Bersiap Perpanjang Tarif Tinggi Bea Masuk Cegah Produk Impor Karpet",
-   "link": "https://www.cnbcindonesia.com/news/20261219045300-4-795571/ri-bersiap-perpanjang-tarif-tinggi-bea-masuk-cegah-produk-impor-karpet",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T08:45+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Banks Kompak Menguat, Simak Prospek BBCA, BBRI, BBNI, dan BMRI",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-kompak-menguat-simak-prospek-bbca-bbri-bbni-dan-bmri",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBNI",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-20T07:51+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -300,23 +202,6 @@
    "tickers": [
     "ARCI",
     "TOWR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T12:24+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Harga Emas Antam Turun Rp 15.000 pada 19 Desember 2026, Cek Daftarnya!",
-   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-turun-rp-15000-pada-19-desember-2026-cek-daftarnya",
-   "score": 4,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
    ],
    "flags": [],
    "also_in": []
@@ -400,6 +285,104 @@
    "score": 3,
    "categories": [
     "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T13:34+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "IEU-CEPA Berlaku 1 Januari, Ekonom Ingatkan Hambatan Non-Tarif Tetap Menghantui",
+   "link": "https://industri.kontan.co.id/news/ieu-cepa-berlaku-1-januari-ekonom-ingatkan-hambatan-non-tarif-tetap-menghantui",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T13:26+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Pertamina Kirim 1,7 Juta Barel Minyak Mentah dari Aset Luar Negeri",
+   "link": "https://industri.kontan.co.id/news/pertamina-kirim-17-juta-barel-minyak-mentah-dari-aset-luar-negeri",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T12:53+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "BI Rate Naik, Pasar Properti Diprediksi Masih Lesu pada 2027",
+   "link": "https://industri.kontan.co.id/news/bi-rate-naik-pasar-properti-diprediksi-masih-lesu-pada-2027",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T12:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Tarif di 28 Ruas Tol Didiskon Selama Nataru, Potongan hingga 50%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131183/tarif-di-28-ruas-tol-didiskon-selama-nataru-potongan-hingga-50",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T11:42+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Free Float Bank Mestika Dharma Tercatat 9,07%",
+   "link": "https://keuangan.kontan.co.id/news/free-float-bank-mestika-dharma-tercatat-907",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T11:19+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Aturan Free Float 15% Berpotensi Pacu Konsolidasi Bank Kecil",
+   "link": "https://keuangan.kontan.co.id/news/aturan-free-float-15-berpotensi-pacu-konsolidasi-bank-kecil",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T10:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "20 Emiten dengan Gap Free Float Terlebar Saat Tenggat Mepet",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131178/20-emiten-dengan-gap-free-float-terlebar-saat-tenggat-mepet",
+   "score": 3,
+   "categories": [
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
