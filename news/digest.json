@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-19T22:10+07:00",
+ "generated_for": "2026-12-20T08:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 483,
- "kept": 141,
- "dropped_noise": 9,
+ "scanned": 190,
+ "kept": 48,
+ "dropped_noise": 2,
  "items": [
   {
    "published": "2026-12-18T20:47+07:00",
@@ -28,157 +28,6 @@
    ],
    "also_in": [
     "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-18T11:22+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BBRI Tebar Dividen Interim Rp140 per Saham, Mulai 15 Januari 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131064/bbri-tebar-dividen-interim-rp140-per-saham-mulai-15-januari-2027",
-   "score": 11,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-18T20:24+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Bekukan Supra Sekuritas Gegara Transaksi Saham DSSA",
-   "link": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa",
-   "score": 10,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-18T18:55+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Yield Dividen BMRI Diproyeksi 12%, Lebih Tinggi dari Saham Big Banks Lain",
-   "link": "https://keuangan.kontan.co.id/news/yield-dividen-bmri-diproyeksi-12-lebih-tinggi-dari-saham-big-banks-lain",
-   "score": 10,
-   "categories": [
-    "pasar",
-    "kurs",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T17:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Dividen Interim Rp140 per Saham, BRI Jadwalkan Pembayaran Januari",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131118/dividen-interim-rp140-per-saham-bri-jadwalkan-pembayaran-januari",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-18T16:47+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Emiten Grup Astra (ARKO) Rancang Rights Issue",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131108/emiten-grup-astra-arko-rancang-rights-issue",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "ARKO",
-    "ASII"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T12:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BRI (BBRI) Bagi Dividen Interim Rp140 Per Saham, Cek Jadwalnya",
-   "link": "https://www.cnbcindonesia.com/market/20261218105054-17-795317/bri--bbri--bagi-dividen-interim-rp140-per-saham-cek-jadwalnya",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-18T10:34+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BRI Bagikan Dividen Interim Rp 140 per Saham, Pembayaran Mulai 15 Januari 2027",
-   "link": "https://keuangan.kontan.co.id/news/bri-bagikan-dividen-interim-rp-140-per-saham-pembayaran-mulai-15-januari-2027",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
    ]
   },
   {
@@ -254,89 +103,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-18T17:19+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Mandiri dan BRI Tebar Dividen Interim Rp 33 Triliun, Cek Jadwalnya",
-   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-tebar-dividen-interim-rp-33-triliun-cek-jadwalnya",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-18T16:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Bank Mandiri Siap Tebar Dividen Interim Rp12 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261218133428-19-795404/video-bank-mandiri-siap-tebar-dividen-interim-rp12-triliun",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-18T13:21+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "IPO dan Obligasi Korporasi Berpotensi Tertahan, Emiten Andalkan Kas Internal dan Bank",
-   "link": "https://investasi.kontan.co.id/news/ipo-dan-obligasi-korporasi-berpotensi-tertahan-emiten-andalkan-kas-internal-dan-bank",
-   "score": 8,
-   "categories": [
-    "pasar",
-    "kurs",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T10:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Siap-Siap! Bank Mandiri Mau Bagi Dividen Interim Rp12 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261218100313-17-795302/siap-siap-bank-mandiri-mau-bagi-dividen-interim-rp12-triliun",
-   "score": 8,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_keuangan"
-   ]
-  },
-  {
    "published": "2026-12-19T10:40+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -353,80 +119,6 @@
    ],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-18T16:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: BRI Tetapkan Dividen Interim Rp140 per Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261218133429-19-795405/video-bri-tetapkan-dividen-interim-rp140-per-saham",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T14:34+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "19 Tahun Investasi Saham DEWA Cuma Kantongi Dividen Rp1,5",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131077/19-tahun-investasi-saham-dewa-cuma-kantongi-dividen-rp1-5",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "DEWA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-18T12:55+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu Punya Kuasa Audit Restitusi Pajak di APBN 2027, DJP Buka Suara",
-   "link": "https://www.cnbcindonesia.com/news/20261218115821-4-795366/menkeu-punya-kuasa-audit-restitusi-pajak-di-apbn-2027-djp-buka-suara",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-18T12:06+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Tok! Bank Sentral Jepang Kerek Suku Bunga ke Level Tertinggi 31 Tahun",
-   "link": "https://www.cnbcindonesia.com/news/20261218120309-4-795367/tok-bank-sentral-jepang-kerek-suku-bunga-ke-level-tertinggi-31-tahun",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "cnbc_indonesia_market"
-   ]
   },
   {
    "published": "2026-12-19T14:30+07:00",
@@ -499,30 +191,264 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
-  }
- ],
- "watchlist_hits": [
+  },
   {
-   "published": "2026-12-18T16:47+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-18T22:08+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Emiten Grup Astra (ARKO) Rancang Rights Issue",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131108/emiten-grup-astra-arko-rancang-rights-issue",
-   "score": 9,
+   "title": "Wall Street Kehilangan Momentum, Peringatan Micron Tekan Saham Teknologi AS",
+   "link": "https://investasi.kontan.co.id/news/wall-street-kehilangan-momentum-peringatan-micron-tekan-saham-teknologi-as",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T15:38+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "PYFA Sepakati Pengalihan Saham AVCH ke Meranti, Kepemilikan Tersisa 8,97%",
+   "link": "https://investasi.kontan.co.id/news/pyfa-sepakati-pengalihan-saham-avch-ke-meranti-kepemilikan-tersisa-897",
+   "score": 5,
    "categories": [
     "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "PYFA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T14:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa RI Sepi Transaksi-IPO di 2026, Begini Gambaran Pasar Modal 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261219131028-17-795620/bursa-ri-sepi-transaksi-ipo-di-2026-begini-gambaran-pasar-modal-2027",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T12:44+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Bahlil Beri Sinyal Kabar Baik Divestasi Saham Freeport",
+   "link": "https://industri.kontan.co.id/news/bahlil-beri-sinyal-kabar-baik-divestasi-saham-freeport",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T10:27+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "ETF Emas BEI Tumbuh, Ini Tantangan dan Strategi Investasi Menjelang 2027",
+   "link": "https://investasi.kontan.co.id/news/etf-emas-bei-tumbuh-ini-tantangan-dan-strategi-investasi-menjelang-2027",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T09:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Jelang Libur Nataru, Deretan Emiten Ini Mau Bagi-Bagi Dividen",
+   "link": "https://www.cnbcindonesia.com/market/20261219061447-17-795576/jelang-libur-nataru-deretan-emiten-ini-mau-bagi-bagi-dividen",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T09:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "RI Bersiap Perpanjang Tarif Tinggi Bea Masuk Cegah Produk Impor Karpet",
+   "link": "https://www.cnbcindonesia.com/news/20261219045300-4-795571/ri-bersiap-perpanjang-tarif-tinggi-bea-masuk-cegah-produk-impor-karpet",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T08:45+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Banks Kompak Menguat, Simak Prospek BBCA, BBRI, BBNI, dan BMRI",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-kompak-menguat-simak-prospek-bbca-bbri-bbni-dan-bmri",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBNI",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T04:43+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "10 Saham LQ45 PER Terendah dan Tertinggi (18 Desember 2026), BBCA Melesat 6,70%",
+   "link": "https://investasi.kontan.co.id/news/10-saham-lq45-per-terendah-dan-tertinggi-18-desember-2026-bbca-melesat-670",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T19:05+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Bale by BTN Hadirkan Fitur Tabungan Emas hingga Reksa Dana",
+   "link": "https://www.cnbcindonesia.com/news/20261219183933-4-795661/bale-by-btn-hadirkan-fitur-tabungan-emas-hingga-reksa-dana",
+   "score": 4,
+   "categories": [
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-19T15:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Gelombang Dividen Interim Akhir Desember 2026, Ada TOWR & ARCI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131148/gelombang-dividen-interim-akhir-desember-2026-ada-towr-arci",
+   "score": 4,
+   "categories": [
     "korporasi",
     "emiten"
    ],
    "tickers": [
-    "ARKO",
-    "ASII"
+    "ARCI",
+    "TOWR"
    ],
-   "flags": [
-    "watchlist"
-   ],
+   "flags": [],
    "also_in": []
   },
+  {
+   "published": "2026-12-19T12:24+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Emas Antam Turun Rp 15.000 pada 19 Desember 2026, Cek Daftarnya!",
+   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-turun-rp-15000-pada-19-desember-2026-cek-daftarnya",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T07:00+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Buma Internasional (DOID) Perpanjang Kontrak Tambang di Australia AUD 107 Juta",
+   "link": "https://industri.kontan.co.id/news/buma-internasional-doid-perpanjang-kontrak-tambang-di-australia-aud-107-juta",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "DOID"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-19T06:30+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Mandiri dan BRI Bagikan Dividen Interim 2026, Simak Jadwal Pembayarannya",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-dan-bri-bagikan-dividen-interim-2026-simak-jadwal-pembayarannya",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T06:24+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "DOID Perpanjang Kontrak Tambang di Australia Senilai AUD 107 Juta hingga 2028",
+   "link": "https://investasi.kontan.co.id/news/doid-perpanjang-kontrak-tambang-di-australia-senilai-aud-107-juta-hingga-2028",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "DOID"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_industri"
+   ]
+  }
+ ],
+ "watchlist_hits": [
   {
    "published": "2026-12-19T06:35+07:00",
    "source": "kontan_investasi",
