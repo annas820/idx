@@ -1,21 +1,19 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-21T00:49+07:00 WIB | jendela 36 jam | dipindai 197, lolos 34, dibuang sebagai noise 5.
+Berita terbaru: 2026-12-21T06:15+07:00 WIB | jendela 36 jam | dipindai 153, lolos 28, dibuang sebagai noise 5.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
 - **9** T3 12-20 13:39 kontan_investasi: Royalti Nikel Naik hingga 19%, Ini Rekomendasi Saham Pilihan Analis (kebijakan/pasar/komoditas; petunjuk) <https://investasi.kontan.co.id/news/royalti-nikel-naik-hingga-19-ini-rekomendasi-saham-pilihan-analis>
 - **6** T3 12-20 11:30 bloomberg_technoz: Konsultasi MSCI 2026 Usai, Rebalancing Saham HSC Berlaku Senin (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/131180/konsultasi-msci-2026-usai-rebalancing-saham-hsc-berlaku-senin>
 - **6** T3 12-20 06:07 kontan_investasi: BI Rate Naik Jadi 6,25%, Neraca Jadi Penentu Kinerja Emiten Sektor Properti (kebijakan/pasar) <https://investasi.kontan.co.id/news/bi-rate-naik-jadi-625-neraca-jadi-penentu-kinerja-emiten-sektor-properti>
-- **6** T3 12-19 14:30 bloomberg_technoz: Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik [PACK] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik>
+- **5** T3 12-21 05:33 cnbc_indonesia_news: Perang Arab Menggila! Houthi Serang Falisitas Gas Jeddah, Saudi Ngamuk (global/komoditas) <https://www.cnbcindonesia.com/news/20261221052948-4-795799/perang-arab-menggila-houthi-serang-falisitas-gas-jeddah-saudi-ngamuk>
 - **5** T3 12-20 15:31 kontan_keuangan: Bank Digital Menjaga Likuiditas Tanpa Perang Bunga (global/makro) <https://keuangan.kontan.co.id/news/bank-digital-menjaga-likuiditas-tanpa-perang-bunga>
 - **5** T3 12-20 10:36 kontan_keuangan: Bank Kecil Hadapi Tantangan Lebih Berat Penuhi Free Float 15%, Delisting Jadi Opsi? (pasar/korporasi) <https://keuangan.kontan.co.id/news/bank-kecil-hadapi-tantangan-lebih-berat-penuhi-free-float-15-delisting-jadi-opsi>
 - **5** T3 12-20 07:36 kontan_investasi: Menakar Prospek PWON dan SMRA Setelah BI Rate Naik Lagi Jadi 6,25% [PWON,SMRA] (kebijakan/emiten) <https://investasi.kontan.co.id/news/menakar-prospek-pwon-dan-smra-setelah-bi-rate-naik-lagi-jadi-625>
-- **5** T3 12-19 15:38 kontan_investasi: PYFA Sepakati Pengalihan Saham AVCH ke Meranti, Kepemilikan Tersisa 8,97% [PYFA] (pasar/emiten) <https://investasi.kontan.co.id/news/pyfa-sepakati-pengalihan-saham-avch-ke-meranti-kepemilikan-tersisa-897>
-- **5** T3 12-19 14:20 cnbc_indonesia_market: Bursa RI Sepi Transaksi-IPO di 2026, Begini Gambaran Pasar Modal 2027 (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261219131028-17-795620/bursa-ri-sepi-transaksi-ipo-di-2026-begini-gambaran-pasar-modal-2027>
 - **4** T3 12-20 07:51 kontan_investasi: Update Harga Emas Antam Minggu (20/12): Per Gram Rp 2.458.000, Ini Daftar Lengkapnya [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/update-harga-emas-antam-minggu-2012-per-gram-rp-2458000-ini-daftar-lengkapnya>
 - **4** T3 12-19 19:05 cnbc_indonesia_news: Bale by BTN Hadirkan Fitur Tabungan Emas hingga Reksa Dana (komoditas; terkonfirmasi, juga di kontan_keuangan) <https://www.cnbcindonesia.com/news/20261219183933-4-795661/bale-by-btn-hadirkan-fitur-tabungan-emas-hingga-reksa-dana>
-- **4** T3 12-19 15:00 bloomberg_technoz: Gelombang Dividen Interim Akhir Desember 2026, Ada TOWR & ARCI [ARCI,TOWR] (korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131148/gelombang-dividen-interim-akhir-desember-2026-ada-towr-arci>
+- **3** T3 12-21 05:00 cnbc_indonesia_news: Potret Ibu Kota Arab Memanas, Negara di Ambang Perang Saudara Besar (global) <https://www.cnbcindonesia.com/news/20261220205601-7-795780/potret-ibu-kota-arab-memanas-negara-di-ambang-perang-saudara-besar>
 - **3** T3 12-20 18:01 kontan_keuangan: OJK Perpanjang Masa Penyehatan Bank, Risiko Moral Hazard Membayangi (kebijakan) <https://keuangan.kontan.co.id/news/ojk-perpanjang-masa-penyehatan-bank-risiko-moral-hazard-membayangi>
 - **3** T3 12-20 17:21 kontan_keuangan: Klaim Asuransi Umum Naik 24,2%, AAUI Minta OJK Perhatikan Beban Regulasi (kebijakan) <https://keuangan.kontan.co.id/news/klaim-asuransi-umum-naik-242-aaui-minta-ojk-perhatikan-beban-regulasi>
 - **3** T3 12-20 16:30 cnbc_indonesia_market: Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027 (kebijakan) <https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027>
@@ -29,3 +27,5 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **3** T3 12-20 11:42 kontan_keuangan: Free Float Bank Mestika Dharma Tercatat 9,07% (pasar) <https://keuangan.kontan.co.id/news/free-float-bank-mestika-dharma-tercatat-907>
 - **3** T3 12-20 11:19 kontan_keuangan: Aturan Free Float 15% Berpotensi Pacu Konsolidasi Bank Kecil (pasar) <https://keuangan.kontan.co.id/news/aturan-free-float-15-berpotensi-pacu-konsolidasi-bank-kecil>
 - **3** T3 12-20 10:00 bloomberg_technoz: 20 Emiten dengan Gap Free Float Terlebar Saat Tenggat Mepet (pasar) <https://www.bloombergtechnoz.com/detail-news/131178/20-emiten-dengan-gap-free-float-terlebar-saat-tenggat-mepet>
+- **3** T3 12-20 09:00 cnbc_indonesia_market: Jurus Fenomenal Anak Presiden Selamatkan Rupiah, Begini Hasilnya (kurs) <https://www.cnbcindonesia.com/market/20261220082515-17-795701/jurus-fenomenal-anak-presiden-selamatkan-rupiah-begini-hasilnya>
+- **3** T3 12-19 22:10 cnbc_indonesia_news: Potret Negara Kaya Minyak Dihantam Krisis Energi: Sekolah-Kantor Tutup (global) <https://www.cnbcindonesia.com/news/20261219204738-7-795672/potret-negara-kaya-minyak-dihantam-krisis-energi-sekolah-kantor-tutup>

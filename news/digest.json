@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-21T00:49+07:00",
+ "generated_for": "2026-12-21T06:15+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 197,
- "kept": 34,
+ "scanned": 153,
+ "kept": 28,
  "dropped_noise": 5,
  "items": [
   {
@@ -56,20 +56,17 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T14:30+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-21T05:33+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Lampu Hijau Grup Haji Isam (PACK) Akuisisi Tambang Nikel Bumanik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131147/lampu-hijau-grup-haji-isam-pack-akuisisi-tambang-nikel-bumanik",
-   "score": 6,
+   "title": "Perang Arab Menggila! Houthi Serang Falisitas Gas Jeddah, Saudi Ngamuk",
+   "link": "https://www.cnbcindonesia.com/news/20261221052948-4-795799/perang-arab-menggila-houthi-serang-falisitas-gas-jeddah-saudi-ngamuk",
+   "score": 5,
    "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
+    "global",
+    "komoditas"
    ],
-   "tickers": [
-    "PACK"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -122,38 +119,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-19T15:38+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "PYFA Sepakati Pengalihan Saham AVCH ke Meranti, Kepemilikan Tersisa 8,97%",
-   "link": "https://investasi.kontan.co.id/news/pyfa-sepakati-pengalihan-saham-avch-ke-meranti-kepemilikan-tersisa-897",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "PYFA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T14:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa RI Sepi Transaksi-IPO di 2026, Begini Gambaran Pasar Modal 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261219131028-17-795620/bursa-ri-sepi-transaksi-ipo-di-2026-begini-gambaran-pasar-modal-2027",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-20T07:51+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -189,20 +154,16 @@
    ]
   },
   {
-   "published": "2026-12-19T15:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-21T05:00+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Gelombang Dividen Interim Akhir Desember 2026, Ada TOWR & ARCI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131148/gelombang-dividen-interim-akhir-desember-2026-ada-towr-arci",
-   "score": 4,
+   "title": "Potret Ibu Kota Arab Memanas, Negara di Ambang Perang Saudara Besar",
+   "link": "https://www.cnbcindonesia.com/news/20261220205601-7-795780/potret-ibu-kota-arab-memanas-negara-di-ambang-perang-saudara-besar",
+   "score": 3,
    "categories": [
-    "korporasi",
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "ARCI",
-    "TOWR"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -383,6 +344,34 @@
    "score": 3,
    "categories": [
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-20T09:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Jurus Fenomenal Anak Presiden Selamatkan Rupiah, Begini Hasilnya",
+   "link": "https://www.cnbcindonesia.com/market/20261220082515-17-795701/jurus-fenomenal-anak-presiden-selamatkan-rupiah-begini-hasilnya",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-19T22:10+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Potret Negara Kaya Minyak Dihantam Krisis Energi: Sekolah-Kantor Tutup",
+   "link": "https://www.cnbcindonesia.com/news/20261219204738-7-795672/potret-negara-kaya-minyak-dihantam-krisis-energi-sekolah-kantor-tutup",
+   "score": 3,
+   "categories": [
+    "global"
    ],
    "tickers": [],
    "flags": [],
