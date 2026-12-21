@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-21T06:15+07:00",
+ "generated_for": "2026-12-21T12:06+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 153,
- "kept": 28,
- "dropped_noise": 5,
+ "scanned": 238,
+ "kept": 71,
+ "dropped_noise": 7,
  "items": [
+  {
+   "published": "2026-12-21T11:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "14 Saham RI Ini Ditendang Dari FTSE Russell dan SdanP Dow Jones Indices",
+   "link": "https://www.cnbcindonesia.com/market/20261221093815-17-795868/14-saham-ri-ini-ditendang-dari-ftse-russell-dan-sp-dow-jones-indices",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-20T13:39+07:00",
    "source": "kontan_investasi",
@@ -23,6 +39,112 @@
    "flags": [
     "petunjuk"
    ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T07:00+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Perkuat Pertahanan Rupiah dan Antisipasi Inflasi 2027, BI Naikkan Suku Bunga ke 6,25%",
+   "link": "https://keuangan.kontan.co.id/news/perkuat-pertahanan-rupiah-dan-antisipasi-inflasi-2027-bi-naikkan-suku-bunga-ke-625",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "kurs",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T10:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BNI Tetap Bidik Kredit Produktif Meski BI Rate Naik ke 6,25%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131233/bni-tetap-bidik-kredit-produktif-meski-bi-rate-naik-ke-6-25",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-21T09:40+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BI-Rate Naik, BNI Bidik Pertumbuhan Kredit di Sejumlah Sektor Produktif",
+   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-bni-bidik-pertumbuhan-kredit-di-sejumlah-sektor-produktif",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-21T11:20+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Laba VKTR Tipis, Defisit Masih Tinggi dan Likuiditas Menurun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131241/laba-vktr-tipis-defisit-masih-tinggi-dan-likuiditas-menurun",
+   "score": 6,
+   "categories": [
+    "makro",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "VKTR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T06:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Ajaib Sekuritas Buka Suara Soal Layanan Nasabah Usai Kena Sanksi BEI",
+   "link": "https://www.cnbcindonesia.com/market/20261221055042-17-795802/ajaib-sekuritas-buka-suara-soal-layanan-nasabah-usai-kena-sanksi-bei",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T06:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "FTSE Russell dan SdanP DJI Depak Saham HSC RI, Berlaku Mulai Hari Ini!",
+   "link": "https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -56,11 +178,157 @@
    "also_in": []
   },
   {
+   "published": "2026-12-21T12:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Cabut Izin BPR Wira Ardana di Sukoharjo",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131244/ojk-cabut-izin-bpr-wira-ardana-di-sukoharjo",
+   "score": 5,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-21T11:27+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BNI Jaga Pertumbuhan Kredit Produktif di Tengah Kenaikan Suku Bunga",
+   "link": "https://www.cnbcindonesia.com/market/20261221111835-17-795934/bni-jaga-pertumbuhan-kredit-produktif-di-tengah-kenaikan-suku-bunga",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T11:18+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BI Rate Naik Jadi 6,25%, BRI Finance Andalkan Sinergi BRI Group",
+   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-jadi-625-bri-finance-andalkan-sinergi-bri-group",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T10:56+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi dan BUMDes Jadi Pembeli",
+   "link": "https://www.cnbcindonesia.com/market/20261221105252-17-795921/smgr-jual-saham-anak-usaha-rp35-m-koperasi-bumdes-jadi-pembeli",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "SMGR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T10:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Asuransi Rama (RAIN) Mau IPO, Tawarkan Rp187-Rp234 per Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261221100759-17-795894/asuransi-rama--rain--mau-ipo-tawarkan-rp187-rp234-per-saham",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T09:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Kado Dividen Interim Emiten Bank Akhir Tahun, Cek Tanggal Cairnya!",
+   "link": "https://www.cnbcindonesia.com/market/20261221081541-17-795840/kado-dividen-interim-emiten-bank-akhir-tahun-cek-tanggal-cairnya",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T08:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Garuda Indonesia (GIAA) Buka Suara soal Pemenuhan Free Float 15%",
+   "link": "https://www.cnbcindonesia.com/market/20261221074111-17-795830/garuda-indonesia--giaa--buka-suara-soal-pemenuhan-free-float-15",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "GIAA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T06:31+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Bursa Asia Berpotensi Melemah, Imbas Aturan Ekspor Chip AI AS",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131208/bursa-asia-berpotensi-melemah-imbas-aturan-ekspor-chip-ai-as",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-21T05:33+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
    "title": "Perang Arab Menggila! Houthi Serang Falisitas Gas Jeddah, Saudi Ngamuk",
    "link": "https://www.cnbcindonesia.com/news/20261221052948-4-795799/perang-arab-menggila-houthi-serang-falisitas-gas-jeddah-saudi-ngamuk",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T05:33+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Perang Arab Menggila! Houthi Serang Fasilitas Gas Jeddah, Saudi Ngamuk",
+   "link": "https://www.cnbcindonesia.com/news/20261221052948-4-795799/perang-arab-menggila-houthi-serang-fasilitas-gas-jeddah-saudi-ngamuk",
    "score": 5,
    "categories": [
     "global",
@@ -119,11 +387,27 @@
    "also_in": []
   },
   {
-   "published": "2026-12-20T07:51+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-21T07:46+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Update Harga Emas Antam Minggu (20/12): Per Gram Rp 2.458.000, Ini Daftar Lengkapnya",
-   "link": "https://investasi.kontan.co.id/news/update-harga-emas-antam-minggu-2012-per-gram-rp-2458000-ini-daftar-lengkapnya",
+   "title": "Rangkuman Rekomendasi Saham Hari Ini, Senin 21 Desember 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131218/rangkuman-rekomendasi-saham-hari-ini-senin-21-desember-2026",
+   "score": 4,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T06:58+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Stagnan di Awal Pekan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131213/harga-emas-antam-stagnan-di-awal-pekan",
    "score": 4,
    "categories": [
     "komoditas",
@@ -132,248 +416,6 @@
    "tickers": [
     "ANTM"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T19:05+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bale by BTN Hadirkan Fitur Tabungan Emas hingga Reksa Dana",
-   "link": "https://www.cnbcindonesia.com/news/20261219183933-4-795661/bale-by-btn-hadirkan-fitur-tabungan-emas-hingga-reksa-dana",
-   "score": 4,
-   "categories": [
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-21T05:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Potret Ibu Kota Arab Memanas, Negara di Ambang Perang Saudara Besar",
-   "link": "https://www.cnbcindonesia.com/news/20261220205601-7-795780/potret-ibu-kota-arab-memanas-negara-di-ambang-perang-saudara-besar",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T18:01+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Perpanjang Masa Penyehatan Bank, Risiko Moral Hazard Membayangi",
-   "link": "https://keuangan.kontan.co.id/news/ojk-perpanjang-masa-penyehatan-bank-risiko-moral-hazard-membayangi",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T17:21+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Klaim Asuransi Umum Naik 24,2%, AAUI Minta OJK Perhatikan Beban Regulasi",
-   "link": "https://keuangan.kontan.co.id/news/klaim-asuransi-umum-naik-242-aaui-minta-ojk-perhatikan-beban-regulasi",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T16:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Jadwal Operasional Bank Indonesia Jelang Natal 2026 dan Tahun Baru 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261220142141-17-795750/jadwal-operasional-bank-indonesia-jelang-natal-2026-tahun-baru-2027",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T14:25+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Masyarakat Bisa Ikut Bisnis SPKLU, PLN Bebaskan Penetapan Tarif Charging",
-   "link": "https://industri.kontan.co.id/news/masyarakat-bisa-ikut-bisnis-spklu-pln-bebaskan-penetapan-tarif-charging",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T14:04+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Peta Jalan Asuransi Disesuaikan, AAUI Minta OJK Perhatikan Kesiapan Industri",
-   "link": "https://keuangan.kontan.co.id/news/peta-jalan-asuransi-disesuaikan-aaui-minta-ojk-perhatikan-kesiapan-industri",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T14:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Biaya Asuransi Tanker Minyak Melambung, Capai 7% dari Nilai Kapal",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131186/biaya-asuransi-tanker-minyak-melambung-capai-7-dari-nilai-kapal",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T13:34+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "IEU-CEPA Berlaku 1 Januari, Ekonom Ingatkan Hambatan Non-Tarif Tetap Menghantui",
-   "link": "https://industri.kontan.co.id/news/ieu-cepa-berlaku-1-januari-ekonom-ingatkan-hambatan-non-tarif-tetap-menghantui",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T13:26+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Pertamina Kirim 1,7 Juta Barel Minyak Mentah dari Aset Luar Negeri",
-   "link": "https://industri.kontan.co.id/news/pertamina-kirim-17-juta-barel-minyak-mentah-dari-aset-luar-negeri",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T12:53+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "BI Rate Naik, Pasar Properti Diprediksi Masih Lesu pada 2027",
-   "link": "https://industri.kontan.co.id/news/bi-rate-naik-pasar-properti-diprediksi-masih-lesu-pada-2027",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tarif di 28 Ruas Tol Didiskon Selama Nataru, Potongan hingga 50%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131183/tarif-di-28-ruas-tol-didiskon-selama-nataru-potongan-hingga-50",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T11:42+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Free Float Bank Mestika Dharma Tercatat 9,07%",
-   "link": "https://keuangan.kontan.co.id/news/free-float-bank-mestika-dharma-tercatat-907",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T11:19+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Aturan Free Float 15% Berpotensi Pacu Konsolidasi Bank Kecil",
-   "link": "https://keuangan.kontan.co.id/news/aturan-free-float-15-berpotensi-pacu-konsolidasi-bank-kecil",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T10:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "20 Emiten dengan Gap Free Float Terlebar Saat Tenggat Mepet",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131178/20-emiten-dengan-gap-free-float-terlebar-saat-tenggat-mepet",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T09:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Jurus Fenomenal Anak Presiden Selamatkan Rupiah, Begini Hasilnya",
-   "link": "https://www.cnbcindonesia.com/market/20261220082515-17-795701/jurus-fenomenal-anak-presiden-selamatkan-rupiah-begini-hasilnya",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-19T22:10+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Potret Negara Kaya Minyak Dihantam Krisis Energi: Sekolah-Kantor Tutup",
-   "link": "https://www.cnbcindonesia.com/news/20261219204738-7-795672/potret-negara-kaya-minyak-dihantam-krisis-energi-sekolah-kantor-tutup",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   }
