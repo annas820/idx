@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-21T21:50+07:00",
+ "generated_for": "2026-12-22T05:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 411,
- "kept": 107,
- "dropped_noise": 23,
+ "scanned": 349,
+ "kept": 94,
+ "dropped_noise": 21,
  "items": [
   {
    "published": "2026-12-21T13:50+07:00",
@@ -37,24 +37,6 @@
    ],
    "tickers": [],
    "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-20T13:39+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Royalti Nikel Naik hingga 19%, Ini Rekomendasi Saham Pilihan Analis",
-   "link": "https://investasi.kontan.co.id/news/royalti-nikel-naik-hingga-19-ini-rekomendasi-saham-pilihan-analis",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
    "also_in": []
   },
   {
@@ -257,21 +239,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-20T11:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Konsultasi MSCI 2026 Usai, Rebalancing Saham HSC Berlaku Senin",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131180/konsultasi-msci-2026-usai-rebalancing-saham-hsc-berlaku-senin",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-21T20:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -409,6 +376,40 @@
    ],
    "tickers": [
     "BBNI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T11:18+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BI Rate Naik Jadi 6,25%, BRI Finance Andalkan Sinergi BRI Group",
+   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-jadi-625-bri-finance-andalkan-sinergi-bri-group",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-21T10:56+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi dan BUMDes Jadi Pembeli",
+   "link": "https://www.cnbcindonesia.com/market/20261221105252-17-795921/smgr-jual-saham-anak-usaha-rp35-m-koperasi-bumdes-jadi-pembeli",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "SMGR"
    ],
    "flags": [],
    "also_in": []

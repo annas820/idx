@@ -1,12 +1,11 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-21T21:50+07:00 WIB | jendela 36 jam | dipindai 411, lolos 107, dibuang sebagai noise 23.
+Berita terbaru: 2026-12-22T05:00+07:00 WIB | jendela 36 jam | dipindai 349, lolos 94, dibuang sebagai noise 21.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
 - **9** T3 12-21 13:50 cnbc_indonesia_market: Ini Alasan FTSE Russel dan SdanP Dow Jones Indices Depak 14 Saham RI (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261221120352-17-795948/ini-alasan-ftse-russel-dan-sp-dow-jones-indices-depak-14-saham-ri>
 - **9** T3 12-21 11:00 cnbc_indonesia_market: 14 Saham RI Ini Ditendang Dari FTSE Russell dan SdanP Dow Jones Indices (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261221093815-17-795868/14-saham-ri-ini-ditendang-dari-ftse-russell-dan-sp-dow-jones-indices>
-- **9** T3 12-20 13:39 kontan_investasi: Royalti Nikel Naik hingga 19%, Ini Rekomendasi Saham Pilihan Analis (kebijakan/pasar/komoditas; petunjuk) <https://investasi.kontan.co.id/news/royalti-nikel-naik-hingga-19-ini-rekomendasi-saham-pilihan-analis>
 - **8** T3 12-21 19:00 bloomberg_technoz: BCA Beber Strategi Hadapi Suku Bunga Tinggi dan Pelemahan Rupiah [BBCA] (kebijakan/kurs/emiten) <https://www.bloombergtechnoz.com/detail-news/131282/bca-beber-strategi-hadapi-suku-bunga-tinggi-dan-pelemahan-rupiah>
 - **8** T3 12-21 07:00 kontan_keuangan: Perkuat Pertahanan Rupiah dan Antisipasi Inflasi 2027, BI Naikkan Suku Bunga ke 6,25% (kebijakan/kurs/makro) <https://keuangan.kontan.co.id/news/perkuat-pertahanan-rupiah-dan-antisipasi-inflasi-2027-bi-naikkan-suku-bunga-ke-625>
 - **7** T3 12-21 10:10 bloomberg_technoz: BNI Tetap Bidik Kredit Produktif Meski BI Rate Naik ke 6,25% [BBNI] (kebijakan/emiten; terkonfirmasi, juga di kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/131233/bni-tetap-bidik-kredit-produktif-meski-bi-rate-naik-ke-6-25>
@@ -19,7 +18,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-21 11:20 bloomberg_technoz: Laba VKTR Tipis, Defisit Masih Tinggi dan Likuiditas Menurun [VKTR] (makro/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131241/laba-vktr-tipis-defisit-masih-tinggi-dan-likuiditas-menurun>
 - **6** T3 12-21 06:50 cnbc_indonesia_market: Ajaib Sekuritas Buka Suara Soal Layanan Nasabah Usai Kena Sanksi BEI (kebijakan/global) <https://www.cnbcindonesia.com/market/20261221055042-17-795802/ajaib-sekuritas-buka-suara-soal-layanan-nasabah-usai-kena-sanksi-bei>
 - **6** T3 12-21 06:20 cnbc_indonesia_market: FTSE Russell dan SdanP DJI Depak Saham HSC RI, Berlaku Mulai Hari Ini! (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini>
-- **6** T3 12-20 11:30 bloomberg_technoz: Konsultasi MSCI 2026 Usai, Rebalancing Saham HSC Berlaku Senin (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/131180/konsultasi-msci-2026-usai-rebalancing-saham-hsc-berlaku-senin>
 - **5** T3 12-21 20:30 bloomberg_technoz: Indonesia Butuh Kilang Baru, tetapi Impor Minyak Siap-siap Naik (global/komoditas) <https://www.bloombergtechnoz.com/detail-news/131290/indonesia-butuh-kilang-baru-tetapi-impor-minyak-siap-siap-naik>
 - **5** T3 12-21 16:50 bloomberg_technoz: Aturan Baru Ekspor Batu Bara Dkk Resmi Terbit, NPI Wajib VPTE (kebijakan/komoditas) <https://www.bloombergtechnoz.com/detail-news/131273/aturan-baru-ekspor-batu-bara-dkk-resmi-terbit-npi-wajib-vpte>
 - **5** T3 12-21 16:05 cnbc_indonesia_news: NATO Siaga Perang, Putin Siapkan Deretan Senjata Nuklir Mengerikan [NATO] (global/emiten) <https://www.cnbcindonesia.com/news/20261221142732-4-796007/nato-siaga-perang-putin-siapkan-deretan-senjata-nuklir-mengerikan>
@@ -29,3 +27,5 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-21 13:16 cnbc_indonesia_market: Video: Harga Minyak, Batu Bara dan Emas Kompak Naik, Ada Sentimen Apa? (global/komoditas) <https://www.cnbcindonesia.com/market/20261221125649-19-795970/video-harga-minyak-batu-bara-emas-kompak-naik-ada-sentimen-apa>
 - **5** T3 12-21 12:00 bloomberg_technoz: OJK Cabut Izin BPR Wira Ardana di Sukoharjo (kebijakan; terkonfirmasi, juga di kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/131244/ojk-cabut-izin-bpr-wira-ardana-di-sukoharjo>
 - **5** T3 12-21 11:27 cnbc_indonesia_market: BNI Jaga Pertumbuhan Kredit Produktif di Tengah Kenaikan Suku Bunga [BBNI] (kebijakan/emiten) <https://www.cnbcindonesia.com/market/20261221111835-17-795934/bni-jaga-pertumbuhan-kredit-produktif-di-tengah-kenaikan-suku-bunga>
+- **5** T3 12-21 11:18 kontan_keuangan: BI Rate Naik Jadi 6,25%, BRI Finance Andalkan Sinergi BRI Group [BBRI] (kebijakan/emiten) <https://keuangan.kontan.co.id/news/bi-rate-naik-jadi-625-bri-finance-andalkan-sinergi-bri-group>
+- **5** T3 12-21 10:56 cnbc_indonesia_market: SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi dan BUMDes Jadi Pembeli [SMGR] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261221105252-17-795921/smgr-jual-saham-anak-usaha-rp35-m-koperasi-bumdes-jadi-pembeli>
