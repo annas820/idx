@@ -1,6 +1,6 @@
 {
  "schema": "clo.ledger.v1",
- "as_of": "20261217",
+ "as_of": "20261218",
  "capital_start": 1000000,
  "cash": 983507,
  "equity": 983507,

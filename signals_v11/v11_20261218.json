@@ -1,0 +1,115 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261218",
+ "sessions": 48,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "IATA",
+   "signal_date": "20261218",
+   "close": 86.0,
+   "atr": 4.7,
+   "limit": 83.65,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "AALI",
+   "signal_date": "20261218",
+   "close": 9425.0,
+   "atr": 244.64,
+   "limit": 9302.68,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PANI",
+   "signal_date": "20261218",
+   "close": 2260.0,
+   "atr": 180.54,
+   "limit": 2169.73,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "DOOH",
+   "signal_date": "20261218",
+   "close": 162.0,
+   "atr": 16.61,
+   "limit": 153.7,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "DSSA",
+   "signal_date": "20261218",
+   "close": 470.0,
+   "atr": 39.63,
+   "limit": 450.18,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.28,
+ "breadth_1d": 0.57,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.367,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.347,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.344,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.284,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BYAN",
+   "ratio_5d": 0.238,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AADI",
+   "ratio_5d": 0.183,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "AMMN",
+   "ratio_5d": 0.112,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "GULA",
+   "ratio_5d": 0.109,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
+}

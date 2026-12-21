@@ -1,4 +1,4 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261217
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261218
 - Modal awal Rp1.000.000; nilai sekarang **Rp983.507** (-1.65%); kas Rp983.507
 - Posisi terbuka 0, order menunggu 0, transaksi selesai 6 (menang 2)
 - Penurunan terdalam sejak mulai: 1.86%
@@ -37,3 +37,4 @@
 - 20261214: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261215: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261217: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261218: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
