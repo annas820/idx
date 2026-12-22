@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-22T10:46+07:00",
+ "generated_for": "2026-12-22T18:17+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 440,
- "kept": 123,
- "dropped_noise": 35,
+ "scanned": 655,
+ "kept": 163,
+ "dropped_noise": 56,
  "items": [
+  {
+   "published": "2026-12-22T12:54+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Risiko Lonjakan Harga Minyak, IHSG Anjlok dan Rupiah Melemah",
+   "link": "https://www.cnbcindonesia.com/market/20261222124717-19-796329/video-risiko-lonjakan-harga-minyak-ihsg-anjlok-rupiah-melemah",
+   "score": 9,
+   "categories": [
+    "global",
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-22T10:31+07:00",
    "source": "cnbc_indonesia_market",
@@ -50,6 +66,22 @@
     "kebijakan",
     "global",
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T14:03+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Delisting",
+   "link": "https://www.cnbcindonesia.com/market/20261222135913-17-796367/bei-perketat-aturan-free-float-6-emiten-ini-pilih-delisting",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -126,6 +158,24 @@
    "also_in": []
   },
   {
+   "published": "2026-12-22T09:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Tommy Soeharto HITS Delisting dari Bursa, Ini Alasannya",
+   "link": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto-hits-delisting-dari-bursa-ini-alasannya",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "HITS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-21T10:10+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -168,11 +218,86 @@
    ]
   },
   {
+   "published": "2026-12-22T15:57+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Saham & SBN Banyak Dilepas, Rupiah Lemas",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131416/saham-sbn-banyak-dilepas-rupiah-lemas",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T14:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Menkeu Suahasil Bertemu Gubernur BI, Bahas Penerbitan SBN 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131394/menkeu-suahasil-bertemu-gubernur-bi-bahas-penerbitan-sbn-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T12:29+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "The Fed & Pertalite Hantui Rupiah Tahun Depan, Bisa Rp19.000/US$?",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131332/the-fed-pertalite-hantui-rupiah-tahun-depan-bisa-rp19-000-us",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T12:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Kena Sanksi OJK Bisa Ajukan Keberatan, Begini Caranya",
+   "link": "https://www.cnbcindonesia.com/market/20261222114157-17-796290/kena-sanksi-ojk-bisa-ajukan-keberatan-begini-caranya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-22T09:18+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
    "title": "Era Baru Bursa Mineral RI, OJK Terbitkan 4 Aturan Baru",
    "link": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T09:18+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Rilis 4 Aturan Jelang Bursa Mineral Beroperasi pada 4 Januari 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/ojk-rilis-4-aturan-jelang-bursa-mineral-beroperasi-pada-4-januari-2027",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -285,131 +410,6 @@
    "categories": [
     "kurs",
     "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T13:02+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Menanti Window Dressing Akhir Tahun, IHSG dan Rupiah Melemah",
-   "link": "https://www.cnbcindonesia.com/market/20261221125650-19-795971/video-menanti-window-dressing-akhir-tahun-ihsg-rupiah-melemah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T11:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Laba VKTR Tipis, Defisit Masih Tinggi dan Likuiditas Menurun",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131241/laba-vktr-tipis-defisit-masih-tinggi-dan-likuiditas-menurun",
-   "score": 6,
-   "categories": [
-    "makro",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "VKTR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T06:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Ajaib Sekuritas Buka Suara Soal Layanan Nasabah Usai Kena Sanksi BEI",
-   "link": "https://www.cnbcindonesia.com/market/20261221055042-17-795802/ajaib-sekuritas-buka-suara-soal-layanan-nasabah-usai-kena-sanksi-bei",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T06:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "FTSE Russell dan SdanP DJI Depak Saham HSC RI, Berlaku Mulai Hari Ini!",
-   "link": "https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T09:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Emiten Tommy Soeharto (HITS) Cabut Dari Bursa RI, Alasannya Terungkap",
-   "link": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "HITS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T06:45+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Mau IPO, Macbramindo (WANG) Tawarkan Harga Rp350-Rp380 per Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261222061111-17-796173/mau-ipo-macbramindo--wang--tawarkan-harga-rp350-rp380-per-saham",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T20:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Indonesia Butuh Kilang Baru, tetapi Impor Minyak Siap-siap Naik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131290/indonesia-butuh-kilang-baru-tetapi-impor-minyak-siap-siap-naik",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T16:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Aturan Baru Ekspor Batu Bara Dkk Resmi Terbit, NPI Wajib VPTE",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131273/aturan-baru-ekspor-batu-bara-dkk-resmi-terbit-npi-wajib-vpte",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
    ],
    "tickers": [],
    "flags": [],
