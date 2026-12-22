@@ -1,10 +1,10 @@
-# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261218
+# Buku simulasi Rp1 juta (LATIHAN, uang bayangan) — data sampai 20261221
 - Modal awal Rp1.000.000; nilai sekarang **Rp983.507** (-1.65%); kas Rp983.507
-- Posisi terbuka 0, order menunggu 0, transaksi selesai 6 (menang 2)
+- Posisi terbuka 0, order menunggu 3, transaksi selesai 6 (menang 2)
 - Penurunan terdalam sejak mulai: 1.86%
 - Aturan: `ledger/RULES.md` (ditulis sebelum pick pertama). Di bawah 20 hari sinyal tanpa klaim apa pun; ini bukan bukti strategi.
 - Biaya: 0,7% pulang-pergi (asumsi spec, biaya IPOT sebenarnya belum diverifikasi). Tick harga dan pengisian sebagian diabaikan.
-- PERHATIAN: pick dibuat setelah sesi pertama dibuka (nilai dengan catatan): PWON@20261127, AMRT@20261127, PGEO@20261127, KLBF@20261127, PWON@20261203, MAPA@20261203
+- PERHATIAN: pick dibuat setelah sesi pertama dibuka (nilai dengan catatan): PWON@20261127, AMRT@20261127, PGEO@20261127, KLBF@20261127, PWON@20261203, MAPA@20261203, PWON@20261221, ACES@20261221, INDY@20261221
 
 ## Order dan transaksi
 | Hari sinyal | Saham | Lot | Limit | Status | Masuk | Keluar | Bersih |
@@ -19,6 +19,9 @@
 | 20261127 | KLBF | 1 | 807.01 | tahan_habis | 805.0 | 800.0 | -1.32% |
 | 20261203 | PWON | 4 | 318.56 | kena_stop | 318.56 | 296.78 | -7.54% |
 | 20261203 | MAPA | 2 | 601.99 | tidak_terisi |  |  |  |
+| 20261221 | PWON | 4 | 306.9 | belum_ada_data |  |  |  |
+| 20261221 | ACES | 3 | 375.31 | belum_ada_data |  |  |  |
+| 20261221 | INDY | 1 | 1372.18 | belum_ada_data |  |  |  |
 
 ## Pick yang dilewati
 - 20261113: ok; ASII (1 lot melebihi batas 15% modal), INKP (1 lot melebihi batas 15% modal), SMGR (1 lot melebihi batas 15% modal), BBCA (1 lot melebihi batas 15% modal), PGEO (slot penuh), PGAS (slot penuh), SGER (slot penuh), SSIA (slot penuh), CDIA (slot penuh), KLBF (slot penuh), LSIP (slot penuh)
@@ -38,3 +41,4 @@
 - 20261215: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261217: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
 - 20261218: breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal; 
+- 20261221: ok; ICBP (1 lot melebihi batas 15% modal), INKP (1 lot melebihi batas 15% modal), AADI (1 lot melebihi batas 15% modal), BBCA (1 lot melebihi batas 15% modal)

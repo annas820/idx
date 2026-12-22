@@ -1,0 +1,233 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261221",
+ "sessions": 49,
+ "signals": [
+  {
+   "symbol": "BBCA",
+   "signal_date": "20261221",
+   "close": 5975.0,
+   "atr": 184.24,
+   "limit": 5882.88,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.147,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AADI",
+   "signal_date": "20261221",
+   "close": 9150.0,
+   "atr": 326.98,
+   "limit": 8986.51,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.169,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "signal_date": "20261221",
+   "close": 6850.0,
+   "atr": 195.91,
+   "limit": 6752.04,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.345,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "signal_date": "20261221",
+   "close": 5575.0,
+   "atr": 207.74,
+   "limit": 5471.13,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.266,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDY",
+   "signal_date": "20261221",
+   "close": 1415.0,
+   "atr": 85.64,
+   "limit": 1372.18,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.228,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "ACES",
+   "signal_date": "20261221",
+   "close": 380.0,
+   "atr": 9.38,
+   "limit": 375.31,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.326,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261221",
+   "close": 312.0,
+   "atr": 10.2,
+   "limit": 306.9,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.458,
+   "positive_sessions": 5
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "AMMN",
+   "signal_date": "20261221",
+   "close": 3680.0,
+   "atr": 156.47,
+   "limit": 3601.76,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "SRTG",
+   "signal_date": "20261221",
+   "close": 1785.0,
+   "atr": 55.62,
+   "limit": 1757.19,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ARCI",
+   "signal_date": "20261221",
+   "close": 820.0,
+   "atr": 43.64,
+   "limit": 798.18,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "TBIG",
+   "signal_date": "20261221",
+   "close": 1290.0,
+   "atr": 77.42,
+   "limit": 1251.29,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "INKP",
+   "signal_date": "20261221",
+   "close": 5575.0,
+   "atr": 207.74,
+   "limit": 5471.13,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "NCKL",
+   "signal_date": "20261221",
+   "close": 665.0,
+   "atr": 22.67,
+   "limit": 653.67,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ANTM",
+   "signal_date": "20261221",
+   "close": 2550.0,
+   "atr": 82.66,
+   "limit": 2508.67,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.46,
+ "breadth_1d": 0.47,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.458,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.345,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.326,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.266,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.228,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AADI",
+   "ratio_5d": 0.169,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.147,
+   "positive_sessions": 4
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-22T17:37:29Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Gadai ValueMax Buka Peluang Diversifikasi Pembiayaan di 2027, Tak Hanya Gadai Emas",
+        "url": "https://keuangan.kontan.co.id/news/gadai-valuemax-buka-peluang-diversifikasi-pembiayaan-di-2027-tak-hanya-gadai-emas",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T22:15:34+07:00",
+        "summary": "Gadai ValueMax membidik pertumbuhan bisnis pada 2027 dengan tetap mengandalkan gadai emas dan membuka peluang diversifikasi jaminan nonemas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Wacana Penutupan Pindar Dinilai Berisiko",
+        "url": "https://keuangan.kontan.co.id/news/wacana-penutupan-pindar-dinilai-berisiko",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T22:11:28+07:00",
+        "summary": "Wacana penutupan industri pindar legal dinilai berisiko mempersempit akses pembiayaan masyarakat dan UMKM.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Zurich Catat Premi Asuransi Perjalanan Tembus Rp 180 Miliar hingga Akhir 2026",
+        "url": "https://keuangan.kontan.co.id/news/zurich-catat-premi-asuransi-perjalanan-tembus-rp-180-miliar-hingga-akhir-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T21:28:35+07:00",
+        "summary": "Zurich mencatat GWP asuransi perjalanan lebih dari Rp 180 miliar atau tumbuh 5% sepanjang 2026, dengan klaim terbesar berasal dari biaya medis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Yield SBN Tembus 8%, Asosiasi DPLK Proyeksi ROI Dana Pensiun 2% pada 2026",
+        "url": "https://keuangan.kontan.co.id/news/yield-sbn-tembus-8-asosiasi-dplk-proyeksi-roi-dana-pensiun-2-pada-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T20:45:47+07:00",
+        "summary": "Asosiasi DPLK memperkirakan ROI industri dana pensiun mencapai 2% hingga akhir 2026, di tengah kenaikan yield SBN dan volatilitas pasar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Libur Akhir Tahun ke Luar Negeri? Cek Panduan Ini Sebelum Pulang ke RI",
+        "url": "https://www.cnbcindonesia.com/research/20261222164046-131-796431/libur-akhir-tahun-ke-luar-negeri-cek-panduan-ini-sebelum-pulang-ke-ri",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-22T20:30:33+07:00",
+        "summary": "Sebelum kembali ke Indonesia, ada sejumlah ketentuan Bea Cukai terkait nilai, jumlah, hingga jenis barang bawaan",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Ina Perdana Kantongi Dana Rp 750 Miliar Lewat Private Placement",
+        "url": "https://keuangan.kontan.co.id/news/bank-ina-perdana-kantongi-dana-rp-750-miliar-lewat-private-placement",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T20:30:31+07:00",
+        "summary": "Bank Ina Perdana (BINA) meraup dana sebesar Rp 750 miliar melalui private placement.&#8203; Ini tujuan penggunaan dananya.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AAJI Ungkap Tantangan Industri Asuransi Jiwa Sepanjang 2026, Ini Rinciannya",
+        "url": "https://keuangan.kontan.co.id/news/aaji-ungkap-tantangan-industri-asuransi-jiwa-sepanjang-2026-ini-rinciannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T20:25:28+07:00",
+        "summary": "AAJI mengungkap tujuh tantangan industri asuransi jiwa pada 2026, mulai dari tekanan investasi hingga kenaikan klaim kesehatan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "FIF Siapkan Dana untuk Lunasi Obligasi Rp 890,56 Miliar pada April 2027",
+        "url": "https://keuangan.kontan.co.id/news/fif-siapkan-dana-untuk-lunasi-obligasi-rp-89056-miliar-pada-april-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T20:25:12+07:00",
+        "summary": "FIF siapkan dana internal lunasi obligasi Rp 890,56 miliar yang jatuh tempo pada April 2027, ditopang piutang pembiayaan Rp 4,9 triliun per bulan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "jatuh"
+        ]
+      },
+      {
+        "title": "DSI Bersama Pemerintah Terapkan Platform NADI dan Tarif, Ini Rinciannya",
+        "url": "https://keuangan.kontan.co.id/news/dsi-bersama-pemerintah-terapkan-platform-nadi-dan-tarif-ini-rinciannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T20:10:34+07:00",
+        "summary": "PT Danantara Sumberdaya Indonesia (Persero) (DSI) bersama pemerintah dan asosiasi industri siap menerapkan platform eksportir NADI",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dunia Mulai Berebut Gula: Produksi Anjlok, Stok Terendah 15 Tahun",
+        "url": "https://www.cnbcindonesia.com/research/20261222144153-128-796379/dunia-mulai-berebut-gula-produksi-anjlok-stok-terendah-15-tahun",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-22T20:10:22+07:00",
+        "summary": "Harga gula di Indonesia dan dunia tetap tinggi menjelang akhir 2026. Produksi menurun akibat cuaca ekstrem",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "anjlok",
+          "terendah"
+        ]
+      },
+      {
+        "title": "Utang Covid-19 Jatuh Tempo, Menkeu Siapkan Debt Switching di Juli 2027",
+        "url": "https://www.cnbcindonesia.com/market/20261222191652-17-796500/utang-covid-19-jatuh-tempo-menkeu-siapkan-debt-switching-di-juli-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-22T19:45:29+07:00",
+        "summary": "Pemerintah siapkan skema debt switching untuk pengelolaan SBN yang jatuh tempo 2027. Rencana ini bertujuan memperpanjang periode utang.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "jatuh"
+        ]
+      },
+      {
+        "title": "Saham Konglo Berdarah-darah di 2026: Siapa Paling Sengsara?",
+        "url": "https://www.cnbcindonesia.com/research/20261221104712-128-795924/saham-konglo-berdarah-darah-di-2026-siapa-paling-sengsara",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-22T19:20:11+07:00",
+        "summary": "Mayoritas saham konglomerasi di BEI mengalami koreksi tajam sepanjang 2026, dengan 23 dari 24 saham di zona merah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "koreksi"
+        ]
+      },
+      {
+        "title": "OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:19:05+07:00",
+        "summary": "OJK resmi memberikan izin usaha di bidang asuransi jiwa dengan prinsip syariah kepada PT Asuransi Jiwa Astra Syariah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Penerbitan Obligasi Perbankan Turun di 2026, Pefindo Beberkan Penyebabnya",
+        "url": "https://keuangan.kontan.co.id/news/penerbitan-obligasi-perbankan-turun-di-2026-pefindo-beberkan-penyebabnya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:14:19+07:00",
+        "summary": "Penurunan penerbitan obligasi perbankan tidak terlepas dari kenaikan suku bunga yang mendorong biaya pendanaan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -0.3333333333333333,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": [
+          "turun",
+          "penurunan"
+        ]
+      },
+      {
+        "title": "Danamon Menjaga Kredit Restrukturisasi di Level 1%",
+        "url": "https://keuangan.kontan.co.id/news/danamon-menjaga-kredit-restrukturisasi-di-level-1",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:05:09+07:00",
+        "summary": "Bank Danamon Indonesia Tbk masih mampu menjaga kualitas portofolio kreditnya sepanjang tahun ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Likuiditas Ketat, Bank Berpotensi Lebih Agresif Terbitkan Obligasi pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/likuiditas-ketat-bank-berpotensi-lebih-agresif-terbitkan-obligasi-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:04:53+07:00",
+        "summary": "Penerbitan obligasi perbankan diproyeksi lebih solid pada 2027, didorong kebutuhan pendanaan ekspansi kredit bank Himbara dan likuiditas ketat.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi",
+          "solid"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Harga Emas Terkoreksi, Bisnis Bullion Perbankan Tetap Melaju",
+        "url": "https://keuangan.kontan.co.id/news/harga-emas-terkoreksi-bisnis-bullion-perbankan-tetap-melaju",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:03:56+07:00",
+        "summary": "Harga emas spot sudah turun sekitar 8,22% secara bulanan sepanjang November 2026 dan merosot 16,82% secara year-to-date (YtD)",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun",
+          "merosot",
+          "terkoreksi"
+        ]
+      },
+      {
+        "title": "Kredit Investasi BCA Tumbuh 16%, Tembus Rp 392,6 Triliun per September 2026",
+        "url": "https://keuangan.kontan.co.id/news/kredit-investasi-bca-tumbuh-16-tembus-rp-3926-triliun-per-september-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:00:17+07:00",
+        "summary": "Kredit investasi BCA tumbuh 16% menjadi Rp 392,6 triliun per September 2026, ditopang penyaluran ke empat sektor usaha.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Beri Izin Usaha LKM Aman Jaya Mandiri di Kabupaten Blora",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-lkm-aman-jaya-mandiri-di-kabupaten-blora",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T19:00:13+07:00",
+        "summary": "OJK berikan izin usaha kepada LKM Aman Jaya Mandiri di Blora, Jawa Tengah, dengan wilayah operasional Kecamatan Randublatung.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Penerbitan Obligasi Perbankan Susut, Biaya Dana Tinggi Bayangi Pendanaan pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/penerbitan-obligasi-perbankan-susut-biaya-dana-tinggi-bayangi-pendanaan-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-22T18:57:25+07:00",
+        "summary": "Penerbitan obligasi perbankan turun menjadi Rp 18 triliun pada 2026 akibat kenaikan suku bunga. Bagaimana prospek pendanaan bank pada 2027",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": [
+          "turun"
+        ]
+      }
+    ]
+  }
+}
