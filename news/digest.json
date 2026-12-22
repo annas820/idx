@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-22T05:00+07:00",
+ "generated_for": "2026-12-22T10:46+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 349,
- "kept": 94,
- "dropped_noise": 21,
+ "scanned": 440,
+ "kept": 123,
+ "dropped_noise": 35,
  "items": [
+  {
+   "published": "2026-12-22T10:31+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Kena Sanksi OJK Bisa Ajukan Keberatan, Ini Syarat dan Batas Waktu",
+   "link": "https://www.cnbcindonesia.com/market/20261222102802-17-796254/emiten-kena-sanksi-ojk-bisa-ajukan-keberatan-ini-syarat-batas-waktu",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-21T13:50+07:00",
    "source": "cnbc_indonesia_market",
@@ -74,6 +90,42 @@
    "also_in": []
   },
   {
+   "published": "2026-12-22T10:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131335/rights-issue-kongsi-haji-isam-pack-di-harga-rp150-per-saham",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "PACK"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T10:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+   "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "PACK"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-21T10:10+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -114,6 +166,69 @@
    "also_in": [
     "bloomberg_technoz"
    ]
+  },
+  {
+   "published": "2026-12-22T09:18+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Era Baru Bursa Mineral RI, OJK Terbitkan 4 Aturan Baru",
+   "link": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T08:58+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Turun Rp20.000, Buyback Lebih Tajam",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131313/harga-emas-antam-hari-ini-turun-rp20-000-buyback-lebih-tajam",
+   "score": 6,
+   "categories": [
+    "korporasi",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T06:20+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Dicoret dari Indeks FTSE Russell, Begini Nasib 14 Saham RI",
+   "link": "https://www.cnbcindonesia.com/market/20261221225830-17-796166/dicoret-dari-indeks-ftse-russell-begini-nasib-14-saham-ri",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T06:06+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Reli Saham Anthropic Terhenti Usai Masuk Nasdaq 100",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131293/reli-saham-anthropic-terhenti-usai-masuk-nasdaq-100",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-21T18:48+07:00",
@@ -239,6 +354,38 @@
    "also_in": []
   },
   {
+   "published": "2026-12-22T09:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Tommy Soeharto (HITS) Cabut Dari Bursa RI, Alasannya Terungkap",
+   "link": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "HITS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-22T06:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Mau IPO, Macbramindo (WANG) Tawarkan Harga Rp350-Rp380 per Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261222061111-17-796173/mau-ipo-macbramindo--wang--tawarkan-harga-rp350-rp380-per-saham",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-21T20:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -265,152 +412,6 @@
     "komoditas"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T16:05+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "NATO Siaga Perang, Putin Siapkan Deretan Senjata Nuklir Mengerikan",
-   "link": "https://www.cnbcindonesia.com/news/20261221142732-4-796007/nato-siaga-perang-putin-siapkan-deretan-senjata-nuklir-mengerikan",
-   "score": 5,
-   "categories": [
-    "global",
-    "emiten"
-   ],
-   "tickers": [
-    "NATO"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T15:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "RKAB Batu Bara 2027 Dibatasi, APBI Minta Porsi DMO Ditinjau Ulang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131262/rkab-batu-bara-2027-dibatasi-apbi-minta-porsi-dmo-ditinjau-ulang",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T14:52+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Tok! Mendag Terbitkan Aturan Baru Ekspor Batu Bara, Sawit-Paduan Besi",
-   "link": "https://www.cnbcindonesia.com/news/20261221144726-4-796014/tok-mendag-terbitkan-aturan-baru-ekspor-batu-bara-sawit-paduan-besi",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T13:48+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bidik Peluang di Peta Jalan OJK 2027, Asuransi Asei Fokus Garap Bisnis Ekspor",
-   "link": "https://keuangan.kontan.co.id/news/bidik-peluang-di-peta-jalan-ojk-2027-asuransi-asei-fokus-garap-bisnis-ekspor",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T13:16+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Harga Minyak, Batu Bara dan Emas Kompak Naik, Ada Sentimen Apa?",
-   "link": "https://www.cnbcindonesia.com/market/20261221125649-19-795970/video-harga-minyak-batu-bara-emas-kompak-naik-ada-sentimen-apa",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T12:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Cabut Izin BPR Wira Ardana di Sukoharjo",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131244/ojk-cabut-izin-bpr-wira-ardana-di-sukoharjo",
-   "score": 5,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-21T11:27+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BNI Jaga Pertumbuhan Kredit Produktif di Tengah Kenaikan Suku Bunga",
-   "link": "https://www.cnbcindonesia.com/market/20261221111835-17-795934/bni-jaga-pertumbuhan-kredit-produktif-di-tengah-kenaikan-suku-bunga",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T11:18+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BI Rate Naik Jadi 6,25%, BRI Finance Andalkan Sinergi BRI Group",
-   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-jadi-625-bri-finance-andalkan-sinergi-bri-group",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-21T10:56+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "SMGR Jual Saham Anak Usaha Rp3,5 M, Koperasi dan BUMDes Jadi Pembeli",
-   "link": "https://www.cnbcindonesia.com/market/20261221105252-17-795921/smgr-jual-saham-anak-usaha-rp35-m-koperasi-bumdes-jadi-pembeli",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "SMGR"
-   ],
    "flags": [],
    "also_in": []
   }
