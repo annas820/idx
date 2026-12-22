@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-22T18:17+07:00",
+ "generated_for": "2026-12-22T22:15+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 655,
- "kept": 163,
+ "scanned": 664,
+ "kept": 153,
  "dropped_noise": 56,
  "items": [
+  {
+   "published": "2026-12-22T18:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik",
+   "link": "https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-22T12:54+07:00",
    "source": "cnbc_indonesia_market",
@@ -106,19 +122,22 @@
    "also_in": []
   },
   {
-   "published": "2026-12-21T07:00+07:00",
+   "published": "2026-12-22T19:19+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Perkuat Pertahanan Rupiah dan Antisipasi Inflasi 2027, BI Naikkan Suku Bunga ke 6,25%",
-   "link": "https://keuangan.kontan.co.id/news/perkuat-pertahanan-rupiah-dan-antisipasi-inflasi-2027-bi-naikkan-suku-bunga-ke-625",
-   "score": 8,
+   "title": "OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah",
+   "score": 7,
    "categories": [
     "kebijakan",
-    "kurs",
-    "makro"
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [],
+   "tickers": [
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
    "also_in": []
   },
   {
@@ -176,46 +195,19 @@
    "also_in": []
   },
   {
-   "published": "2026-12-21T10:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BNI Tetap Bidik Kredit Produktif Meski BI Rate Naik ke 6,25%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131233/bni-tetap-bidik-kredit-produktif-meski-bi-rate-naik-ke-6-25",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-21T09:40+07:00",
+   "published": "2026-12-22T19:14+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "BI-Rate Naik, BNI Bidik Pertumbuhan Kredit di Sejumlah Sektor Produktif",
-   "link": "https://keuangan.kontan.co.id/news/bi-rate-naik-bni-bidik-pertumbuhan-kredit-di-sejumlah-sektor-produktif",
-   "score": 7,
+   "title": "Penerbitan Obligasi Perbankan Turun di 2026, Pefindo Beberkan Penyebabnya",
+   "link": "https://keuangan.kontan.co.id/news/penerbitan-obligasi-perbankan-turun-di-2026-pefindo-beberkan-penyebabnya",
+   "score": 6,
    "categories": [
-    "kebijakan",
-    "emiten"
+    "kurs",
+    "kredit"
    ],
-   "tickers": [
-    "BBNI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-22T15:57+07:00",
@@ -416,5 +408,25 @@
    "also_in": []
   }
  ],
- "watchlist_hits": []
+ "watchlist_hits": [
+  {
+   "published": "2026-12-22T19:19+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  }
+ ]
 }

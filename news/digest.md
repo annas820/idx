@@ -1,21 +1,24 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-22T18:17+07:00 WIB | jendela 36 jam | dipindai 655, lolos 163, dibuang sebagai noise 56.
+Berita terbaru: 2026-12-22T22:15+07:00 WIB | jendela 36 jam | dipindai 664, lolos 153, dibuang sebagai noise 56.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
+## Menyentuh watchlist
+- **7** T3 12-22 19:19 kontan_keuangan: OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah [ASII] (kebijakan/emiten; watchlist) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah>
+
 ## Teratas
+- **9** T3 12-22 18:30 cnbc_indonesia_news: OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik (kebijakan/global/pasar) <https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik>
 - **9** T3 12-22 12:54 cnbc_indonesia_market: Video: Risiko Lonjakan Harga Minyak, IHSG Anjlok dan Rupiah Melemah (global/pasar/kurs) <https://www.cnbcindonesia.com/market/20261222124717-19-796329/video-risiko-lonjakan-harga-minyak-ihsg-anjlok-rupiah-melemah>
 - **9** T3 12-22 10:31 cnbc_indonesia_market: Emiten Kena Sanksi OJK Bisa Ajukan Keberatan, Ini Syarat dan Batas Waktu (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261222102802-17-796254/emiten-kena-sanksi-ojk-bisa-ajukan-keberatan-ini-syarat-batas-waktu>
 - **9** T3 12-21 13:50 cnbc_indonesia_market: Ini Alasan FTSE Russel dan SdanP Dow Jones Indices Depak 14 Saham RI (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261221120352-17-795948/ini-alasan-ftse-russel-dan-sp-dow-jones-indices-depak-14-saham-ri>
 - **9** T3 12-21 11:00 cnbc_indonesia_market: 14 Saham RI Ini Ditendang Dari FTSE Russell dan SdanP Dow Jones Indices (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261221093815-17-795868/14-saham-ri-ini-ditendang-dari-ftse-russell-dan-sp-dow-jones-indices>
 - **8** T3 12-22 14:03 cnbc_indonesia_market: BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Delisting (kebijakan/pasar/korporasi) <https://www.cnbcindonesia.com/market/20261222135913-17-796367/bei-perketat-aturan-free-float-6-emiten-ini-pilih-delisting>
 - **8** T3 12-21 19:00 bloomberg_technoz: BCA Beber Strategi Hadapi Suku Bunga Tinggi dan Pelemahan Rupiah [BBCA] (kebijakan/kurs/emiten) <https://www.bloombergtechnoz.com/detail-news/131282/bca-beber-strategi-hadapi-suku-bunga-tinggi-dan-pelemahan-rupiah>
-- **8** T3 12-21 07:00 kontan_keuangan: Perkuat Pertahanan Rupiah dan Antisipasi Inflasi 2027, BI Naikkan Suku Bunga ke 6,25% (kebijakan/kurs/makro) <https://keuangan.kontan.co.id/news/perkuat-pertahanan-rupiah-dan-antisipasi-inflasi-2027-bi-naikkan-suku-bunga-ke-625>
+- **7** T3 12-22 19:19 kontan_keuangan: OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah [ASII] (kebijakan/emiten; watchlist) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah>
 - **7** T3 12-22 10:10 bloomberg_technoz: Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham [PACK] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131335/rights-issue-kongsi-haji-isam-pack-di-harga-rp150-per-saham>
 - **7** T3 12-22 10:05 cnbc_indonesia_market: Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang [PACK] (pasar/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang>
 - **7** T3 12-22 09:35 cnbc_indonesia_market: Emiten Tommy Soeharto HITS Delisting dari Bursa, Ini Alasannya [HITS] (pasar/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto-hits-delisting-dari-bursa-ini-alasannya>
-- **7** T3 12-21 10:10 bloomberg_technoz: BNI Tetap Bidik Kredit Produktif Meski BI Rate Naik ke 6,25% [BBNI] (kebijakan/emiten; terkonfirmasi, juga di kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/131233/bni-tetap-bidik-kredit-produktif-meski-bi-rate-naik-ke-6-25>
-- **7** T3 12-21 09:40 kontan_keuangan: BI-Rate Naik, BNI Bidik Pertumbuhan Kredit di Sejumlah Sektor Produktif [BBNI] (kebijakan/emiten; terkonfirmasi, juga di bloomberg_technoz) <https://keuangan.kontan.co.id/news/bi-rate-naik-bni-bidik-pertumbuhan-kredit-di-sejumlah-sektor-produktif>
+- **6** T3 12-22 19:14 kontan_keuangan: Penerbitan Obligasi Perbankan Turun di 2026, Pefindo Beberkan Penyebabnya (kurs/kredit) <https://keuangan.kontan.co.id/news/penerbitan-obligasi-perbankan-turun-di-2026-pefindo-beberkan-penyebabnya>
 - **6** T3 12-22 15:57 bloomberg_technoz: Saham & SBN Banyak Dilepas, Rupiah Lemas (pasar/kurs) <https://www.bloombergtechnoz.com/detail-news/131416/saham-sbn-banyak-dilepas-rupiah-lemas>
 - **6** T3 12-22 14:30 bloomberg_technoz: Menkeu Suahasil Bertemu Gubernur BI, Bahas Penerbitan SBN 2027 (kebijakan/kurs) <https://www.bloombergtechnoz.com/detail-news/131394/menkeu-suahasil-bertemu-gubernur-bi-bahas-penerbitan-sbn-2027>
 - **6** T3 12-22 12:29 bloomberg_technoz: The Fed & Pertalite Hantui Rupiah Tahun Depan, Bisa Rp19.000/US$? (global/kurs) <https://www.bloombergtechnoz.com/detail-news/131332/the-fed-pertalite-hantui-rupiah-tahun-depan-bisa-rp19-000-us>
