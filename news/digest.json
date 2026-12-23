@@ -1,12 +1,31 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-23T07:16+07:00",
+ "generated_for": "2026-12-23T13:58+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 466,
- "kept": 110,
- "dropped_noise": 38,
+ "scanned": 599,
+ "kept": 163,
+ "dropped_noise": 41,
  "items": [
+  {
+   "published": "2026-12-23T11:04+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Ungkap Dugaan Manipulasi Saham NSSS, Samuel Sekuritas Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261223105947-17-796681/bei-ungkap-dugaan-manipulasi-saham-nsss-samuel-sekuritas-kena-sanksi",
+   "score": 11,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "NSSS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-22T18:30+07:00",
    "source": "cnbc_indonesia_news",
@@ -56,6 +75,82 @@
    "also_in": []
   },
   {
+   "published": "2026-12-23T10:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Dugaan Manipulasi Saham CASA Terbongkar, Pacific Sekuritas Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261223104549-17-796671/dugaan-manipulasi-saham-casa-terbongkar-pacific-sekuritas-kena-sanksi",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "CASA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T10:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Cium Dugaan Manipulasi Saham FUJI, KB Valbury Sekuritas Disanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261223103230-17-796667/bei-cium-dugaan-manipulasi-saham-fuji-kb-valbury-sekuritas-disanksi",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "FUJI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:43+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Gegara Manipulasi Saham FUJI, CASA, dan NSSS, 3 Sekuritas Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261223083651-17-796591/gegara-manipulasi-saham-fuji-casa-nsss-3-sekuritas-kena-sanksi",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "CASA",
+    "FUJI",
+    "NSSS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Endus Dugaan Manipulasi Transaksi Saham NSSS, CASA dan FUJI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131474/bei-endus-dugaan-manipulasi-transaksi-saham-nsss-casa-dan-fuji",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "CASA",
+    "FUJI",
+    "NSSS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-22T14:03+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -68,6 +163,25 @@
     "korporasi"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T11:11+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
+   "link": "https://keuangan.kontan.co.id/news/bni-akuisisi-67-saham-bri-danareksa-sekuritas-total-nilai-rp-7705-miliar",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI",
+    "BBRI"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -141,6 +255,66 @@
    "tickers": [
     "HITS"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T13:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Saham HSC Bikin Anomali, IHSG Naik 22% saat MSCI Indonesia Turun 4%",
+   "link": "https://www.cnbcindonesia.com/market/20261223123958-17-796729/saham-hsc-bikin-anomali-ihsg-naik-22-saat-msci-indonesia-turun-4",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T12:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Sambut Nataru, IHSG Menguat Tapi Rupiah Masih di Rp 18.400/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261223122624-19-796725/video-sambut-nataru-ihsg-menguat-tapi-rupiah-masih-di-rp-18400-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:26+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Lagi Galak-galaknya, 5 Sekuritas Kena Sanksi dan Denda Miliaran",
+   "link": "https://www.cnbcindonesia.com/market/20261223082038-17-796586/bursa-lagi-galak-galaknya-5-sekuritas-kena-sanksi-denda-miliaran",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:21+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Ada Asa Untuk Menguat di Tengah Tekanan Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131471/ihsg-ada-asa-untuk-menguat-di-tengah-tekanan-rupiah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -244,162 +418,6 @@
    "categories": [
     "kebijakan",
     "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T09:18+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Rilis 4 Aturan Jelang Bursa Mineral Beroperasi pada 4 Januari 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/ojk-rilis-4-aturan-jelang-bursa-mineral-beroperasi-pada-4-januari-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T08:58+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Turun Rp20.000, Buyback Lebih Tajam",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131313/harga-emas-antam-hari-ini-turun-rp20-000-buyback-lebih-tajam",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T06:20+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Dicoret dari Indeks FTSE Russell, Begini Nasib 14 Saham RI",
-   "link": "https://www.cnbcindonesia.com/market/20261221225830-17-796166/dicoret-dari-indeks-ftse-russell-begini-nasib-14-saham-ri",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T06:06+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Reli Saham Anthropic Terhenti Usai Masuk Nasdaq 100",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131293/reli-saham-anthropic-terhenti-usai-masuk-nasdaq-100",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T06:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Aturan Baru Impor: Ini 6 Poin Penting Proses Pemeriksaan di Bea Cukai",
-   "link": "https://www.cnbcindonesia.com/news/20261223051816-4-796550/aturan-baru-impor-ini-6-poin-penting-proses-pemeriksaan-di-bea-cukai",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T19:40+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Trump Naikkan Tarif Batu Bara Sebesar 100%",
-   "link": "https://www.cnbcindonesia.com/news/20261222185206-8-796491/video-trump-naikkan-tarif-batu-bara-sebesar-100",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T19:40+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Bursa Saham Malaysia Anjlok di Tengah Gejolak Politik",
-   "link": "https://www.cnbcindonesia.com/news/20261222184854-8-796490/video-bursa-saham-malaysia-anjlok-di-tengah-gejolak-politik",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-22T19:04+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Likuiditas Ketat, Bank Berpotensi Lebih Agresif Terbitkan Obligasi pada 2027",
-   "link": "https://keuangan.kontan.co.id/news/likuiditas-ketat-bank-berpotensi-lebih-agresif-terbitkan-obligasi-pada-2027",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T17:45+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Tarif Impor Udang Beku RI ke Uni Eropa Jadi Nol Persen Mulai 1 Januari",
-   "link": "https://www.cnbcindonesia.com/news/20261222160523-4-796414/tarif-impor-udang-beku-ri-ke-uni-eropa-jadi-nol-persen-mulai-1-januari",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T14:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "6 Emiten Delisting Dari Bursa RI, Ini Profil Lengkap dan Harga Sahamnya",
-   "link": "https://www.cnbcindonesia.com/market/20261222101818-17-796292/6-emiten-delisting-dari-bursa-ri-ini-profil-lengkap-harga-sahamnya",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
    ],
    "tickers": [],
    "flags": [],
