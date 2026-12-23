@@ -1,0 +1,125 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261223",
+ "sessions": 51,
+ "signals": [],
+ "controls": [
+  {
+   "symbol": "SRTG",
+   "signal_date": "20261223",
+   "close": 1770.0,
+   "atr": 50.38,
+   "limit": 1744.81,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PACK",
+   "signal_date": "20261223",
+   "close": 238.0,
+   "atr": 25.15,
+   "limit": 225.43,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MBMA",
+   "signal_date": "20261223",
+   "close": 384.0,
+   "atr": 19.52,
+   "limit": 374.24,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ARCI",
+   "signal_date": "20261223",
+   "close": 820.0,
+   "atr": 41.43,
+   "limit": 799.28,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "PANI",
+   "signal_date": "20261223",
+   "close": 2450.0,
+   "atr": 176.14,
+   "limit": 2361.93,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.59,
+ "breadth_1d": 0.34,
+ "regime_ok": false,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.619,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.418,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.342,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.214,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.19,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "KLBF",
+   "ratio_5d": 0.164,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "GOTO",
+   "ratio_5d": 0.16,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AADI",
+   "ratio_5d": 0.148,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AMRT",
+   "ratio_5d": 0.132,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "TLKM",
+   "ratio_5d": 0.124,
+   "positive_sessions": 5
+  }
+ ],
+ "status": "breadth di bawah 40% (5 sesi atau 1 hari): tidak ada sinyal"
+}

@@ -1,0 +1,265 @@
+{
+ "version": "CLO-FT-1.1-DRAFT",
+ "signal_date": "20261222",
+ "sessions": 50,
+ "signals": [
+  {
+   "symbol": "BBCA",
+   "signal_date": "20261222",
+   "close": 5975.0,
+   "atr": 178.22,
+   "limit": 5885.89,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.18,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "AADI",
+   "signal_date": "20261222",
+   "close": 9025.0,
+   "atr": 317.91,
+   "limit": 8866.04,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.141,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "ICBP",
+   "signal_date": "20261222",
+   "close": 6925.0,
+   "atr": 194.42,
+   "limit": 6827.79,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.341,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "WIFI",
+   "signal_date": "20261222",
+   "close": 745.0,
+   "atr": 56.86,
+   "limit": 716.57,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.143,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "INKP",
+   "signal_date": "20261222",
+   "close": 5575.0,
+   "atr": 201.83,
+   "limit": 5474.08,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.445,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INDY",
+   "signal_date": "20261222",
+   "close": 1450.0,
+   "atr": 83.81,
+   "limit": 1408.09,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.126,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "ACES",
+   "signal_date": "20261222",
+   "close": 378.0,
+   "atr": 9.28,
+   "limit": 373.36,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.249,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "PWON",
+   "signal_date": "20261222",
+   "close": 314.0,
+   "atr": 10.18,
+   "limit": 308.91,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007,
+   "ratio_5d": 0.518,
+   "positive_sessions": 5
+  }
+ ],
+ "controls": [
+  {
+   "symbol": "KLBF",
+   "signal_date": "20261222",
+   "close": 775.0,
+   "atr": 27.78,
+   "limit": 761.11,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BUMI",
+   "signal_date": "20261222",
+   "close": 129.0,
+   "atr": 7.33,
+   "limit": 125.34,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "ASPR",
+   "signal_date": "20261222",
+   "close": 260.0,
+   "atr": 16.92,
+   "limit": 251.54,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MBMA",
+   "signal_date": "20261222",
+   "close": 384.0,
+   "atr": 20.25,
+   "limit": 373.87,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "CDIA",
+   "signal_date": "20261222",
+   "close": 344.0,
+   "atr": 22.11,
+   "limit": 332.94,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "JPFA",
+   "signal_date": "20261222",
+   "close": 1290.0,
+   "atr": 42.94,
+   "limit": 1268.53,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "MINA",
+   "signal_date": "20261222",
+   "close": 155.0,
+   "atr": 11.18,
+   "limit": 149.41,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  },
+  {
+   "symbol": "BREN",
+   "signal_date": "20261222",
+   "close": 2920.0,
+   "atr": 202.19,
+   "limit": 2818.91,
+   "valid_sessions": 3,
+   "stop_atr": 2.0,
+   "target_atr": 4.0,
+   "hold": 10,
+   "cost": 0.007
+  }
+ ],
+ "breadth": 0.66,
+ "breadth_1d": 0.42,
+ "regime_ok": true,
+ "universe": 100,
+ "would_be_flagged": [
+  {
+   "symbol": "PWON",
+   "ratio_5d": 0.518,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "INKP",
+   "ratio_5d": 0.445,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ICBP",
+   "ratio_5d": 0.341,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "ACES",
+   "ratio_5d": 0.249,
+   "positive_sessions": 5
+  },
+  {
+   "symbol": "BBCA",
+   "ratio_5d": 0.18,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "WIFI",
+   "ratio_5d": 0.143,
+   "positive_sessions": 3
+  },
+  {
+   "symbol": "AADI",
+   "ratio_5d": 0.141,
+   "positive_sessions": 4
+  },
+  {
+   "symbol": "INDY",
+   "ratio_5d": 0.126,
+   "positive_sessions": 3
+  }
+ ],
+ "status": "ok",
+ "susulan": true
+}

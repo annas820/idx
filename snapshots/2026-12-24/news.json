@@ -1,0 +1,285 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-23T17:28:12Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "CNAF Catat Pertumbuhan Pembiayaan Investasi 28% hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/cnaf-catat-pertumbuhan-pembiayaan-investasi-28-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T22:35:35+07:00",
+        "summary": "Piutang pembiayaan investasi CNAF mencapai Rp 1,08 triliun hingga November 2026, ditopang pembiayaan produktif dan ekspansi bisnis.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "pertumbuhan",
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "BEI Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
+        "url": "https://www.cnbcindonesia.com/market/20261223223255-17-796957/bei-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-23T22:34:56+07:00",
+        "summary": "BEI perpanjang ketentuan batas auto rejection bawah (ARB) hingga 30 Juni 2027 untuk menjaga perdagangan efek yang teratur.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank BSN Perkuat Pembiayaan Rumah Subsidi Syariah",
+        "url": "https://keuangan.kontan.co.id/news/bank-bsn-perkuat-pembiayaan-rumah-subsidi-syariah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T22:21:44+07:00",
+        "summary": "BSN terus memperluas penyaluran KPR subsidi syariah untuk membuka akses kepemilikan rumah terjangkau",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pembiayaan Investasi Adira Finance Tumbuh, Tembus Rp 6 Triliun per November 2026",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-investasi-adira-finance-tumbuh-tembus-rp-6-triliun-per-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T22:10:40+07:00",
+        "summary": "Adira Finance mencatat pembiayaan investasi sekitar Rp 6 triliun per November 2026. Simak prospek bisnisnya hingga 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK: Pengembangan Database Aktivitas Keuangan Berkelanjutan PVML Masih Pendalaman",
+        "url": "https://keuangan.kontan.co.id/news/ojk-pengembangan-database-aktivitas-keuangan-berkelanjutan-pvml-masih-pendalaman",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T21:13:25+07:00",
+        "summary": "Menurut OJK, saat ini pengembangan database aktivitas keuangan berkelanjutan dalam tahap pendalaman, sejalan dengan roadmap.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Targetkan Izin Pembentukan Asuransi Jiwa Syariah Indonesia Bisa Terbit Akhir 2026",
+        "url": "https://keuangan.kontan.co.id/news/ojk-targetkan-izin-pembentukan-asuransi-jiwa-syariah-indonesia-bisa-terbit-akhir-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T20:57:30+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) menargetkan izin usaha Asuransi Jiwa Syariah Indonesia terbit sebelum akhir 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Jaga Dana Nasabah Jumbo, BTN Perkuat Ekosistem Transaksi",
+        "url": "https://keuangan.kontan.co.id/news/jaga-dana-nasabah-jumbo-btn-perkuat-ekosistem-transaksi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T20:41:19+07:00",
+        "summary": "BTN terus memperkuat strategi penghimpunan dana nasabah jumbo dengan mengandalkan hubungan jangka panjang dan pengembangan ekosistem transaksi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BRI Salurkan Kredit Program Perumahan Rp 14,18 Triliun hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/bri-salurkan-kredit-program-perumahan-rp-1418-triliun-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T20:30:19+07:00",
+        "summary": "Bank Rakyat Indonesia (BRI) telah menyalurkan Kredit Program Perumahan (KPP) sebesar Rp 14,18 triliun hingga akhir November 2026. &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AAJI: Inflasi Medis Masih Jadi Tantangan bagi Lini Asuransi Kesehatan pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/aaji-inflasi-medis-masih-jadi-tantangan-bagi-lini-asuransi-kesehatan-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:53:35+07:00",
+        "summary": "AAJI tak memungkiri bahwa inflasi medis perlu menjadi perhatian industri asuransi pada tahun depan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK",
+        "url": "https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-23T19:51:24+07:00",
+        "summary": "KSEI siapkan Rp5-6 miliar untuk pengembalian dana investor korban manipulasi saham. Distribusi dana masih menunggu OJK.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BSI Berhasil Salurkan KPR Subsidi 69.232 Unit Senilai Rp 9,1 Triliun Sejak 2012",
+        "url": "https://keuangan.kontan.co.id/news/bsi-berhasil-salurkan-kpr-subsidi-69232-unit-senilai-rp-91-triliun-sejak-2012",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:38:52+07:00",
+        "summary": "BSI telah menyalurkan pembiayaan 69.232 rumah subsidi senilai Rp 9,1 triliun sejak 2012. Simak realisasi KPR FLPP sepanjang 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BRI Salurkan KPR Subsidi Rp 20,7 Triliun kepada 151.000 Debitur hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/bri-salurkan-kpr-subsidi-rp-207-triliun-kepada-151000-debitur-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:25:01+07:00",
+        "summary": "BRI telah menyalurkan Kredit Pemilikan Rumah Sejahtera (KPRS) kepada lebih dari 151.000 debitur hingga akhir November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Persaingan Perebutan Dana Jumbo Perbankan Diprediksi Makin Ketat pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/persaingan-perebutan-dana-jumbo-perbankan-diprediksi-makin-ketat-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:18:53+07:00",
+        "summary": "Simpanan dengan nominal di atas Rp 5 miliar tumbuh 10,1% secara tahunan atau year on year (YoY) menjadi Rp 6.279 triliun pada November 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Pekerja Informal Berpotensi Jadi Peserta Dana Pensiun, Ini Sejumlah Tantangannya",
+        "url": "https://keuangan.kontan.co.id/news/pekerja-informal-berpotensi-jadi-peserta-dana-pensiun-ini-sejumlah-tantangannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:13:35+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mendorong industri dana pensiun untuk memperluas kepesertaan, termasuk menyasar pekerja informal.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ekspor Kemoceng - Kain Pel RI Meroket 570.000%, Diburu Warga AS-China",
+        "url": "https://www.cnbcindonesia.com/research/20261223122707-128-796726/ekspor-kemoceng--kain-pel-ri-meroket-570000-diburu-warga-as-china",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-23T19:10:31+07:00",
+        "summary": "Ekspor produk perlengkapan kebersihan Indonesia melonjak 572.055% pada Januari-Oktober 2026, dengan Jepang dan AS sebagai pasar utama.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak",
+          "meroket"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Maybank Indonesia Perkuat Layanan Wealth Management untuk Gaet Dana Nasabah Jumbo",
+        "url": "https://keuangan.kontan.co.id/news/maybank-indonesia-perkuat-layanan-wealth-management-untuk-gaet-dana-nasabah-jumbo",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:07:42+07:00",
+        "summary": "Bank Maybank Indonesia Tbk terus memperkuat layanan wealth management untuk meningkatkan loyalitas nasabah jumbo &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "PPGI Proyeksikan Pembiayaan Industri Pergadaian Berpotensi Tumbuh pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/ppgi-proyeksikan-pembiayaan-industri-pergadaian-berpotensi-tumbuh-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:05:31+07:00",
+        "summary": "Perkumpulan Perusahaan Gadai Indonesia (PPGI) memproyeksikan penyaluran pembiayaan industri pergadaian berpotensi tumbuh pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Perkuat Ekuitas, Maybank Indonesia Tambah Modal Asuransi Etiqa Rp 209,86 Miliar",
+        "url": "https://keuangan.kontan.co.id/news/perkuat-ekuitas-maybank-indonesia-tambah-modal-asuransi-etiqa-rp-20986-miliar",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T19:02:27+07:00",
+        "summary": "Tambahan modal melalui skema uang muka setoran modal ini ditujukan untuk memperkuat ekuitas Asuransi Etiqa agar memenuhi ketentuan OJK.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Perkuat Pertahanan Siber, Anggaran IT 2027 Disesuaikan Kebutuhan",
+        "url": "https://keuangan.kontan.co.id/news/bank-perkuat-pertahanan-siber-anggaran-it-2027-disesuaikan-kebutuhan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T18:56:14+07:00",
+        "summary": "Ancaman serangan siber yang semakin dinamis mendorong perbankan memperkuat ketahanan sistem teknologi informasi (IT).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Transaksi Kartu Kredit Tumbuh Dua Digit, Kredit Konsumsi Justru Lesu",
+        "url": "https://keuangan.kontan.co.id/news/transaksi-kartu-kredit-tumbuh-dua-digit-kredit-konsumsi-justru-lesu",
+        "source": "kontan/keuangan",
+        "published": "2026-12-23T18:53:19+07:00",
+        "summary": "Volume transaksi kartu kredit naik 16,67% dan nilainya tumbuh 10,65% hingga November 2026, di tengah pertumbuhan kredit konsumsi yang hanya 4,44%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.5,
+        "positive_terms": [
+          "naik",
+          "tumbuh",
+          "pertumbuhan"
+        ],
+        "negative_terms": [
+          "lesu"
+        ]
+      }
+    ]
+  }
+}
