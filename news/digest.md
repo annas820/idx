@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-23T21:40+07:00 WIB | jendela 36 jam | dipindai 727, lolos 184, dibuang sebagai noise 37.
+Berita terbaru: 2026-12-23T23:38+07:00 WIB | jendela 36 jam | dipindai 665, lolos 178, dibuang sebagai noise 19.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -13,7 +13,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **10** T3 12-23 17:57 bloomberg_technoz: OJK Denda 3 Broker & 8 Pihak Rp10 M Terkait Manipulasi Saham DSSA [DSSA] (kebijakan/pasar/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://www.bloombergtechnoz.com/detail-news/131546/ojk-denda-3-broker-8-pihak-rp10-m-terkait-manipulasi-saham-dssa>
 - **9** T3 12-22 18:30 cnbc_indonesia_news: OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik (kebijakan/global/pasar) <https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik>
 - **9** T3 12-22 12:54 cnbc_indonesia_market: Video: Risiko Lonjakan Harga Minyak, IHSG Anjlok dan Rupiah Melemah (global/pasar/kurs) <https://www.cnbcindonesia.com/market/20261222124717-19-796329/video-risiko-lonjakan-harga-minyak-ihsg-anjlok-rupiah-melemah>
-- **9** T3 12-22 10:31 cnbc_indonesia_market: Emiten Kena Sanksi OJK Bisa Ajukan Keberatan, Ini Syarat dan Batas Waktu (kebijakan/global/pasar) <https://www.cnbcindonesia.com/market/20261222102802-17-796254/emiten-kena-sanksi-ojk-bisa-ajukan-keberatan-ini-syarat-batas-waktu>
 - **8** T3 12-23 18:16 bloomberg_technoz: KSEI Belum Salurkan Dana Investor Rugi Imbas Manipulasi Saham (kebijakan/pasar/korporasi) <https://www.bloombergtechnoz.com/detail-news/131550/ksei-belum-salurkan-dana-investor-rugi-imbas-manipulasi-saham>
 - **8** T3 12-23 18:16 cnbc_indonesia_market: Kasus Saham DSSA, OJK Denda dan Bekukan Izin Bos Waterfront Sekuritas [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261223181400-17-796903/kasus-saham-dssa-ojk-denda-dan-bekukan-izin-bos-waterfront-sekuritas>
 - **8** T3 12-23 18:00 bloomberg_technoz: BEI Selidiki Volatilitas Saham Nagita Slavina (VISI) [VISI] (kebijakan/pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/131543/bei-selidiki-volatilitas-saham-nagita-slavina-visi>
@@ -26,9 +25,10 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-23 16:40 bloomberg_technoz: Menkeu Buka Opsi Pakaian Bekas Impor Ilegal Jadi Bahan Bakar PLTU (kebijakan/komoditas; terkonfirmasi, juga di cnbc_indonesia_news) <https://www.bloombergtechnoz.com/detail-news/131530/menkeu-buka-opsi-pakaian-bekas-impor-ilegal-jadi-bahan-bakar-pltu>
 - **7** T3 12-23 11:11 kontan_keuangan: BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar [BBNI,BBRI] (pasar/korporasi/emiten) <https://keuangan.kontan.co.id/news/bni-akuisisi-67-saham-bri-danareksa-sekuritas-total-nilai-rp-7705-miliar>
 - **7** T3 12-22 19:19 kontan_keuangan: OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah [ASII] (kebijakan/emiten; watchlist) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah>
-- **7** T3 12-22 10:10 bloomberg_technoz: Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham [PACK] (pasar/korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131335/rights-issue-kongsi-haji-isam-pack-di-harga-rp150-per-saham>
-- **7** T3 12-22 10:05 cnbc_indonesia_market: Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang [PACK] (pasar/korporasi/emiten) <https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang>
+- **6** T3 12-23 22:34 cnbc_indonesia_market: BEI Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261223223255-17-796957/bei-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya>
 - **6** T3 12-23 19:51 cnbc_indonesia_market: Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk>
 - **6** T3 12-23 18:15 bloomberg_technoz: Penguatan IHSG Terpangkas, Tersisa 0,05% Tersengat Harga Minyak (global/pasar) <https://www.bloombergtechnoz.com/detail-news/131548/penguatan-ihsg-terpangkas-tersisa-0-05-tersengat-harga-minyak>
 - **6** T3 12-23 17:30 cnbc_indonesia_market: Menkeu Ungkap Strategi Debt Switching SBN dan Dana Rp200 T di Bank (kebijakan/kurs) <https://www.cnbcindonesia.com/market/20261223143916-19-796794/menkeu-ungkap-strategi-debt-switching-sbn-dan-dana-rp200-t-di-bank>
 - **6** T3 12-23 17:20 bloomberg_technoz: KSEI Gandeng Nasdaq Perbarui Sistem, Bertahap Sampai 2029 (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/131540/ksei-gandeng-nasdaq-perbarui-sistem-bertahap-sampai-2029>
+- **6** T3 12-23 14:45 cnbc_indonesia_market: BRI Siapkan Uang Tunai Rp27,55 Triliun untuk Libur Nataru [BBRI] (emiten; terkonfirmasi, juga di bloomberg_technoz/kontan_keuangan) <https://www.cnbcindonesia.com/market/20261223134200-17-796761/bri-siapkan-uang-tunai-rp2755-triliun-untuk-libur-nataru>
+- **6** T3 12-23 14:15 cnbc_indonesia_market: Bobot Saham RI di Indeks MSCI Tinggal 0,43%, Ini Biang Keroknya (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261223133403-17-796756/bobot-saham-ri-di-indeks-msci-tinggal-043-ini-biang-keroknya>
