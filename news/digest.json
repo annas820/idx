@@ -1,19 +1,42 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-23T13:58+07:00",
+ "generated_for": "2026-12-23T21:40+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 599,
- "kept": 163,
- "dropped_noise": 41,
+ "scanned": 727,
+ "kept": 184,
+ "dropped_noise": 37,
  "items": [
+  {
+   "published": "2026-12-23T16:56+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Manipulasi Saham DSSA, OJK Denda 3 Sekuritas Rp10 M dan Sanksi 8 Orang",
+   "link": "https://www.cnbcindonesia.com/market/20261223165138-17-796880/manipulasi-saham-dssa-ojk-denda-3-sekuritas-rp10-m-dan-sanksi-8-orang",
+   "score": 13,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
   {
    "published": "2026-12-23T11:04+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
    "title": "BEI Ungkap Dugaan Manipulasi Saham NSSS, Samuel Sekuritas Kena Sanksi",
    "link": "https://www.cnbcindonesia.com/market/20261223105947-17-796681/bei-ungkap-dugaan-manipulasi-saham-nsss-samuel-sekuritas-kena-sanksi",
-   "score": 11,
+   "score": 13,
    "categories": [
     "kebijakan",
     "global",
@@ -23,8 +46,54 @@
    "tickers": [
     "NSSS"
    ],
-   "flags": [],
-   "also_in": []
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-23T14:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Profil Samuel Cs Kena Sanksi BEI Usai Manipulasi Harga Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131514/profil-samuel-cs-kena-sanksi-bei-usai-manipulasi-harga-saham",
+   "score": 11,
+   "categories": [
+    "kebijakan",
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-23T17:57+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Denda 3 Broker & 8 Pihak Rp10 M Terkait Manipulasi Saham DSSA",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131546/ojk-denda-3-broker-8-pihak-rp10-m-terkait-manipulasi-saham-dssa",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
   },
   {
    "published": "2026-12-22T18:30+07:00",
@@ -71,6 +140,76 @@
     "pasar"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T18:16+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "KSEI Belum Salurkan Dana Investor Rugi Imbas Manipulasi Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131550/ksei-belum-salurkan-dana-investor-rugi-imbas-manipulasi-saham",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T18:16+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Kasus Saham DSSA, OJK Denda dan Bekukan Izin Bos Waterfront Sekuritas",
+   "link": "https://www.cnbcindonesia.com/market/20261223181400-17-796903/kasus-saham-dssa-ojk-denda-dan-bekukan-izin-bos-waterfront-sekuritas",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T18:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Selidiki Volatilitas Saham Nagita Slavina (VISI)",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131543/bei-selidiki-volatilitas-saham-nagita-slavina-visi",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "VISI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T17:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Ungkap Dugaan Manipulasi Saham FUJI, KB Valbury Sekuritas Disanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261223144643-19-796814/bei-ungkap-dugaan-manipulasi-saham-fuji-kb-valbury-sekuritas-disanksi",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "FUJI"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -167,6 +306,25 @@
    "also_in": []
   },
   {
+   "published": "2026-12-23T16:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Menkeu Buka Opsi Pakaian Bekas Impor Ilegal Jadi Bahan Bakar PLTU",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131530/menkeu-buka-opsi-pakaian-bekas-impor-ilegal-jadi-bahan-bakar-pltu",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
    "published": "2026-12-23T11:11+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -241,29 +399,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-22T09:35+07:00",
+   "published": "2026-12-23T19:51+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Emiten Tommy Soeharto HITS Delisting dari Bursa, Ini Alasannya",
-   "link": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto-hits-delisting-dari-bursa-ini-alasannya",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "HITS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T13:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Saham HSC Bikin Anomali, IHSG Naik 22% saat MSCI Indonesia Turun 4%",
-   "link": "https://www.cnbcindonesia.com/market/20261223123958-17-796729/saham-hsc-bikin-anomali-ihsg-naik-22-saat-msci-indonesia-turun-4",
+   "title": "Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -274,26 +414,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T12:55+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-23T18:15+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Video: Sambut Nataru, IHSG Menguat Tapi Rupiah Masih di Rp 18.400/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261223122624-19-796725/video-sambut-nataru-ihsg-menguat-tapi-rupiah-masih-di-rp-18400-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T08:26+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Lagi Galak-galaknya, 5 Sekuritas Kena Sanksi dan Denda Miliaran",
-   "link": "https://www.cnbcindonesia.com/market/20261223082038-17-796586/bursa-lagi-galak-galaknya-5-sekuritas-kena-sanksi-denda-miliaran",
+   "title": "Penguatan IHSG Terpangkas, Tersisa 0,05% Tersengat Harga Minyak",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131548/penguatan-ihsg-terpangkas-tersisa-0-05-tersengat-harga-minyak",
    "score": 6,
    "categories": [
     "global",
@@ -304,14 +429,14 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T08:21+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-23T17:30+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "IHSG Ada Asa Untuk Menguat di Tengah Tekanan Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131471/ihsg-ada-asa-untuk-menguat-di-tengah-tekanan-rupiah",
+   "title": "Menkeu Ungkap Strategi Debt Switching SBN dan Dana Rp200 T di Bank",
+   "link": "https://www.cnbcindonesia.com/market/20261223143916-19-796794/menkeu-ungkap-strategi-debt-switching-sbn-dan-dana-rp200-t-di-bank",
    "score": 6,
    "categories": [
-    "pasar",
+    "kebijakan",
     "kurs"
    ],
    "tickers": [],
@@ -319,105 +444,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T06:20+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-23T17:20+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "BEI Sanksi dan Denda 3 Sekuritas, Ini Kasusnya",
-   "link": "https://www.cnbcindonesia.com/market/20261223060714-17-796553/bei-sanksi-dan-denda-3-sekuritas-ini-kasusnya",
+   "title": "KSEI Gandeng Nasdaq Perbarui Sistem, Bertahap Sampai 2029",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131540/ksei-gandeng-nasdaq-perbarui-sistem-bertahap-sampai-2029",
    "score": 6,
    "categories": [
     "kebijakan",
     "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T19:14+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Penerbitan Obligasi Perbankan Turun di 2026, Pefindo Beberkan Penyebabnya",
-   "link": "https://keuangan.kontan.co.id/news/penerbitan-obligasi-perbankan-turun-di-2026-pefindo-beberkan-penyebabnya",
-   "score": 6,
-   "categories": [
-    "kurs",
-    "kredit"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T15:57+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Saham & SBN Banyak Dilepas, Rupiah Lemas",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131416/saham-sbn-banyak-dilepas-rupiah-lemas",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T14:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menkeu Suahasil Bertemu Gubernur BI, Bahas Penerbitan SBN 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131394/menkeu-suahasil-bertemu-gubernur-bi-bahas-penerbitan-sbn-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T12:29+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "The Fed & Pertalite Hantui Rupiah Tahun Depan, Bisa Rp19.000/US$?",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131332/the-fed-pertalite-hantui-rupiah-tahun-depan-bisa-rp19-000-us",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T12:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Kena Sanksi OJK Bisa Ajukan Keberatan, Begini Caranya",
-   "link": "https://www.cnbcindonesia.com/market/20261222114157-17-796290/kena-sanksi-ojk-bisa-ajukan-keberatan-begini-caranya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T09:18+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Era Baru Bursa Mineral RI, OJK Terbitkan 4 Aturan Baru",
-   "link": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
    ],
    "tickers": [],
    "flags": [],
