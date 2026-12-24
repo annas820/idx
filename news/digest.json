@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-23T23:38+07:00",
+ "generated_for": "2026-12-24T08:16+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 665,
- "kept": 178,
- "dropped_noise": 19,
+ "scanned": 435,
+ "kept": 132,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-23T16:56+07:00",
@@ -94,38 +94,6 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
-  },
-  {
-   "published": "2026-12-22T18:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik",
-   "link": "https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T12:54+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Risiko Lonjakan Harga Minyak, IHSG Anjlok dan Rupiah Melemah",
-   "link": "https://www.cnbcindonesia.com/market/20261222124717-19-796329/video-risiko-lonjakan-harga-minyak-ihsg-anjlok-rupiah-melemah",
-   "score": 9,
-   "categories": [
-    "global",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   },
   {
    "published": "2026-12-23T18:16+07:00",
@@ -274,22 +242,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-22T14:03+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Perketat Aturan Free Float, 6 Emiten Ini Pilih Delisting",
-   "link": "https://www.cnbcindonesia.com/market/20261222135913-17-796367/bei-perketat-aturan-free-float-6-emiten-ini-pilih-delisting",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-23T16:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -325,25 +277,6 @@
     "BBRI"
    ],
    "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-22T19:19+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "ASII"
-   ],
-   "flags": [
-    "watchlist"
-   ],
    "also_in": []
   },
   {
@@ -456,27 +389,67 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  }
- ],
- "watchlist_hits": [
+  },
   {
-   "published": "2026-12-22T19:19+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-23T13:55+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Jiwa Syariah ke Asuransi Jiwa Astra Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-jiwa-syariah-ke-asuransi-jiwa-astra-syariah",
-   "score": 7,
+   "title": "Saham HSC Bikin Anomali, IHSG Naik 22% saat MSCI Indonesia Turun 4%",
+   "link": "https://www.cnbcindonesia.com/market/20261223123958-17-796729/saham-hsc-bikin-anomali-ihsg-naik-22-saat-msci-indonesia-turun-4",
+   "score": 6,
    "categories": [
     "kebijakan",
-    "emiten"
+    "pasar"
    ],
-   "tickers": [
-    "ASII"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T12:55+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Sambut Nataru, IHSG Menguat Tapi Rupiah Masih di Rp 18.400/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261223122624-19-796725/video-sambut-nataru-ihsg-menguat-tapi-rupiah-masih-di-rp-18400-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
    ],
-   "flags": [
-    "watchlist"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:26+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Lagi Galak-galaknya, 5 Sekuritas Kena Sanksi dan Denda Miliaran",
+   "link": "https://www.cnbcindonesia.com/market/20261223082038-17-796586/bursa-lagi-galak-galaknya-5-sekuritas-kena-sanksi-denda-miliaran",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T08:21+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "IHSG Ada Asa Untuk Menguat di Tengah Tekanan Rupiah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131471/ihsg-ada-asa-untuk-menguat-di-tengah-tekanan-rupiah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   }
- ]
+ ],
+ "watchlist_hits": []
 }
