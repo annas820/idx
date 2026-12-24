@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-24T15:40+07:00",
+ "generated_for": "2026-12-24T22:10+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 530,
- "kept": 166,
- "dropped_noise": 9,
+ "scanned": 513,
+ "kept": 133,
+ "dropped_noise": 10,
  "items": [
   {
    "published": "2026-12-23T16:56+07:00",
@@ -94,6 +94,22 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
+  },
+  {
+   "published": "2026-12-24T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
+   "link": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-23T20:15+07:00",
@@ -215,46 +231,6 @@
    ],
    "tickers": [
     "FUJI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T08:43+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Gegara Manipulasi Saham FUJI, CASA, dan NSSS, 3 Sekuritas Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261223083651-17-796591/gegara-manipulasi-saham-fuji-casa-nsss-3-sekuritas-kena-sanksi",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "CASA",
-    "FUJI",
-    "NSSS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T08:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Endus Dugaan Manipulasi Transaksi Saham NSSS, CASA dan FUJI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131474/bei-endus-dugaan-manipulasi-transaksi-saham-nsss-casa-dan-fuji",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "CASA",
-    "FUJI",
-    "NSSS"
    ],
    "flags": [],
    "also_in": []
@@ -459,6 +435,21 @@
     "bloomberg_technoz",
     "kontan_keuangan"
    ]
+  },
+  {
+   "published": "2026-12-23T14:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bobot Saham RI di Indeks MSCI Tinggal 0,43%, Ini Biang Keroknya",
+   "link": "https://www.cnbcindonesia.com/market/20261223133403-17-796756/bobot-saham-ri-di-indeks-msci-tinggal-043-ini-biang-keroknya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": []
