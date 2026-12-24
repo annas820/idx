@@ -1,0 +1,294 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-24T17:22:37Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "10 Hal yang Bikin Orang Miskin Susah Kaya Menurut Warren Buffett",
+        "url": "https://www.cnbcindonesia.com/market/20261224181707-17-797066/10-hal-yang-bikin-orang-miskin-susah-kaya-menurut-warren-buffett",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T21:10:00+07:00",
+        "summary": "Warren Buffett, investor legendaris, meninggalkan 10 nasihat finansial untuk menghindari keborosan. Temukan cara cerdas mengelola uang ala Buffett.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bitcoin Terancam Masuk Tahun Kedua Kejatuhan, Siklus 4 Tahunnya Patah?",
+        "url": "https://www.cnbcindonesia.com/market/20261224190543-17-797078/bitcoin-terancam-masuk-tahun-kedua-kejatuhan-siklus-4-tahunnya-patah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T20:50:00+07:00",
+        "summary": "Bitcoin menghadapi tantangan besar di 2027, termasuk penurunan minat investor institusi dan ancaman komputasi kuantum.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "penurunan"
+        ]
+      },
+      {
+        "title": "Kisah Natal: Mengapa Bayi Yesus Diberi Emas, Mur dan Kemenyan?",
+        "url": "https://www.cnbcindonesia.com/research/20261221172127-128-796124/kisah-natal-mengapa-bayi-yesus-diberi-emas-mur-kemenyan",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-24T20:40:00+07:00",
+        "summary": "Di balik makna keagamaan emas, mur, dan kemenyan dalam kisah Natal, tersimpan sejarah perdagangan komoditas bernilai tinggi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Transaksi TapCash BNI Diproyeksi Tumbuh 11,33% Selama Libur Nataru 2026",
+        "url": "https://keuangan.kontan.co.id/news/transaksi-tapcash-bni-diproyeksi-tumbuh-1133-selama-libur-nataru-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T20:35:29+07:00",
+        "summary": "BNI memproyeksikan transaksi uang elektronik berbasis kartu TapCash meningkat selama periode libur Natal dan Tahun Baru (Nataru) 2026. &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "10 Gereja Terbesar di Dunia, Megahnya Bikin Melongo",
+        "url": "https://www.cnbcindonesia.com/research/20261224050901-128-796961/10-gereja-terbesar-di-dunia-megahnya-bikin-melongo",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-24T20:20:00+07:00",
+        "summary": "Perayaan Natal kerap dirayakan dengan ibadah yang digelar di gereja.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Diam-Diam Iran Pakai Emas Biar Tetap Bisa Dagang di Tengah Sanksi AS",
+        "url": "https://www.cnbcindonesia.com/research/20261223152641-128-796832/diam-diam-iran-pakai-emas-biar-tetap-bisa-dagang-di-tengah-sanksi-as",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-24T19:20:00+07:00",
+        "summary": "Iran mengandalkan emas untuk menopang ekonomi di tengah sanksi AS. Emas berfungsi sebagai penyimpan nilai dan alternatif transaksi internasional.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sanksi"
+        ]
+      },
+      {
+        "title": "Pamer Hidup Mewah, Rumah Orang Terkaya Sumatra Digeruduk Warga",
+        "url": "https://www.cnbcindonesia.com/market/20261224123930-17-797027/pamer-hidup-mewah-rumah-orang-terkaya-sumatra-digeruduk-warga",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T19:10:00+07:00",
+        "summary": "Kesultanan Langkat, yang kaya berkat minyak, mengalami kehancuran setelah masyarakat menggeruduk harta Sultan Mahmud.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pencairan QRIS Livin&#8217; Merchant Bank Mandiri Terkendala, Kepercayaan UMKM Diuji",
+        "url": "https://keuangan.kontan.co.id/news/pencairan-qris-livin-merchant-bank-mandiri-terkendala-kepercayaan-umkm-diuji",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T18:51:50+07:00",
+        "summary": "Gangguan pencairan QRIS Livin&rsquo; Merchant Bank Mandiri merugikan arus kas UMKM dan memicu desakan evaluasi sistem serta pengawasan layanan digital.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Seperti Apa Kinerja Bursa Saham Asia Tahun 2026? Begini Analisisnya",
+        "url": "https://www.cnbcindonesia.com/research/20261224155401-128-797048/seperti-apa-kinerja-bursa-saham-asia-tahun-2026-begini-analisisnya",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-24T18:50:00+07:00",
+        "summary": "Kinerja pasar saham Asia 2026 menunjukkan perbedaan signifikan. IHSG tertekan 39,97%, sementara bursa Asia Utara menguat. Prospek akhir tahun tetap menantang.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Awas Serangan Siber! Bank Sentral Eropa Minta Warga Simpan Uang Tunai",
+        "url": "https://www.cnbcindonesia.com/market/20261224174919-17-797063/awas-serangan-siber-bank-sentral-eropa-minta-warga-simpan-uang-tunai",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T18:40:20+07:00",
+        "summary": "Bank Sentral Eropa mendesak warga Eropa simpan uang tunai di rumah sebagai langkah berjaga-jaga menghadapi ancaman serangan siber yang meningkat.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Transaksi Uang Elektronik Perbankan Diproyeksi Melonjak Saat Nataru, Ini Pendorongnya",
+        "url": "https://keuangan.kontan.co.id/news/transaksi-uang-elektronik-perbankan-diproyeksi-melonjak-saat-nataru-ini-pendorongnya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T18:32:22+07:00",
+        "summary": "Transaksi uang elektronik berbasis kartu diproyeksikan meningkat selama periode libur Natal dan Tahun Baru (Nataru) 2026/2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Transaksi BRIZZI BRI Diprediksi Melonjak 11,7% Selama Libur Nataru",
+        "url": "https://keuangan.kontan.co.id/news/transaksi-brizzi-bri-diprediksi-melonjak-117-selama-libur-nataru",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T18:20:52+07:00",
+        "summary": "BRI memproyeksikan transaksi uang elektronik BRIZZI meningkat selama periode libur Natal dan Tahun Baru (Nataru) 2026/2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Transaksi Flazz BCA Tembus 1 Miliar hingga November 2026, Tumbuh 6,3%",
+        "url": "https://keuangan.kontan.co.id/news/transaksi-flazz-bca-tembus-1-miliar-hingga-november-2026-tumbuh-63",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T18:09:01+07:00",
+        "summary": "BCA catat lebih dari 1 miliar transaksi Flazz hingga November 2026, peningkatan penggunaan uang elektronik & penguatan ekosistem transaksi nasabah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Bantu Efisiensi Perusahaan Lewat Solusi Listrik Hemat Energi",
+        "url": "https://www.cnbcindonesia.com/market/20261214150209-19-794035/video-bantu-efisiensi-perusahaan-lewat-solusi-listrik-hemat-energi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T18:05:00+07:00",
+        "summary": "Bantu Perusahaan Lebih Efisien, Delta Electronic Kembankan Solusi Listrik Hemat Energi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Restui Akuisisi Tokio Marine Life oleh Lippo Life, Transaksi Rampung 6 Bulan",
+        "url": "https://keuangan.kontan.co.id/news/ojk-restui-akuisisi-tokio-marine-life-oleh-lippo-life-transaksi-rampung-6-bulan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T17:44:36+07:00",
+        "summary": "OJK setujui akuisisi Tokio Marine Life oleh Lippo Life ditargetkan rampung enam bulan, buka peluang ekspansi bisnis asuransi jiwa dan kesehatan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi",
+          "akuisisi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Waspada Risiko Siber, OCBC, BCA hingga Bank Saqu Batasi Limit Transaksi",
+        "url": "https://keuangan.kontan.co.id/news/waspada-risiko-siber-ocbc-bca-hingga-bank-saqu-batasi-limit-transaksi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T17:40:02+07:00",
+        "summary": "Sejumlah bank pangkas limit transaksi hingga 5 Januari 2027 untuk mengantisipasi risiko siber dan jaga keamanan dana nasabah selama libur Nataru.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Cari Utang Sampai ke Negeri China: RI Terbitkan Panda Bond",
+        "url": "https://www.cnbcindonesia.com/market/20261223205427-17-796954/cari-utang-sampai-ke-negeri-china-ri-terbitkan-panda-bond",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T17:00:00+07:00",
+        "summary": "Pemerintah Indonesia resmi terbitkan Panda Bond di China, meraup CNY17 miliar untuk APBN.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "CEO Terbaik Dunia Tahun 2026, Bukan Apple-Google-Microsoft",
+        "url": "https://www.cnbcindonesia.com/research/20261224094949-128-796988/ceo-terbaik-dunia-tahun-2026-bukan-apple-google-microsoft",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-24T16:40:00+07:00",
+        "summary": "Sepanjang 2026, CEO Dell, Michael Dell, dinobatkan sebagai CEO Terbaik oleh The Economist. Simak!",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Suku Bunga Naik, Asei dan Aswata Lebih Selektif Garap Asuransi Properti pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/suku-bunga-naik-asei-dan-aswata-lebih-selektif-garap-asuransi-properti-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-24T16:24:04+07:00",
+        "summary": "Asei Indonesia akan mengarahkan bisnis asuransi properti pada 2027 ke pertumbuhan yang selektif dan berorientasi pada profitabilitas.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "pertumbuhan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
+        "url": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-24T16:00:33+07:00",
+        "summary": "Jumlah saham yang delisting dari BEI mencapai rekor tertinggi dalam 5 tahun, dengan 19 emiten terhapus sepanjang 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.3333333333333333,
+        "positive_terms": [
+          "rekor",
+          "tertinggi"
+        ],
+        "negative_terms": [
+          "delisting"
+        ]
+      }
+    ]
+  }
+}
