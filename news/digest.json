@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-24T08:16+07:00",
+ "generated_for": "2026-12-24T15:40+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 435,
- "kept": 132,
- "dropped_noise": 6,
+ "scanned": 530,
+ "kept": 166,
+ "dropped_noise": 9,
  "items": [
   {
    "published": "2026-12-23T16:56+07:00",
@@ -94,6 +94,24 @@
    "also_in": [
     "cnbc_indonesia_market"
    ]
+  },
+  {
+   "published": "2026-12-23T20:15+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "OJK Jatuhkan Sanksi Kepada 3 Perusahaan Efek dan 8 Pihak Lain di Kasus Transaksi DSSA",
+   "link": "https://investasi.kontan.co.id/news/ojk-jatuhkan-sanksi-kepada-3-perusahaan-efek-dan-8-pihak-lain-di-kasus-transaksi-dssa",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-23T18:16+07:00",
@@ -242,6 +260,24 @@
    "also_in": []
   },
   {
+   "published": "2026-12-23T20:15+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Pasokan Batubara DMO Berpeluang Dongkrak Penjualan SMGR, Simak Rekomendasi Sahamnya",
+   "link": "https://investasi.kontan.co.id/news/pasokan-batubara-dmo-berpeluang-dongkrak-penjualan-smgr-simak-rekomendasi-sahamnya",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "SMGR"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-23T16:40+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -276,6 +312,55 @@
     "BBNI",
     "BBRI"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T15:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Prospek & Rekomendasi Saham ANTM 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131584/prospek-rekomendasi-saham-antm-2027",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T05:57+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Hari Ini Pasar Saham BEI Libur atau Buka? ​Cek Jadwal Libur Bursa Nataru 2026/2027",
+   "link": "https://investasi.kontan.co.id/news/hari-ini-pasar-saham-bei-libur-atau-buka-cek-jadwal-libur-bursa-nataru-20262027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T05:17+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Ditutup Menguat Rabu (23/12), Saham Nvidia Melonjak 4,4%",
+   "link": "https://investasi.kontan.co.id/news/wall-street-ditutup-menguat-rabu-2312-saham-nvidia-melonjak-44",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -374,81 +459,6 @@
     "bloomberg_technoz",
     "kontan_keuangan"
    ]
-  },
-  {
-   "published": "2026-12-23T14:15+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bobot Saham RI di Indeks MSCI Tinggal 0,43%, Ini Biang Keroknya",
-   "link": "https://www.cnbcindonesia.com/market/20261223133403-17-796756/bobot-saham-ri-di-indeks-msci-tinggal-043-ini-biang-keroknya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T13:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Saham HSC Bikin Anomali, IHSG Naik 22% saat MSCI Indonesia Turun 4%",
-   "link": "https://www.cnbcindonesia.com/market/20261223123958-17-796729/saham-hsc-bikin-anomali-ihsg-naik-22-saat-msci-indonesia-turun-4",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T12:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Sambut Nataru, IHSG Menguat Tapi Rupiah Masih di Rp 18.400/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261223122624-19-796725/video-sambut-nataru-ihsg-menguat-tapi-rupiah-masih-di-rp-18400-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T08:26+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Lagi Galak-galaknya, 5 Sekuritas Kena Sanksi dan Denda Miliaran",
-   "link": "https://www.cnbcindonesia.com/market/20261223082038-17-796586/bursa-lagi-galak-galaknya-5-sekuritas-kena-sanksi-denda-miliaran",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T08:21+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "IHSG Ada Asa Untuk Menguat di Tengah Tekanan Rupiah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131471/ihsg-ada-asa-untuk-menguat-di-tengah-tekanan-rupiah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": []
