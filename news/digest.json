@@ -1,12 +1,32 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-25T09:10+07:00",
+ "generated_for": "2026-12-25T17:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 227,
- "kept": 48,
- "dropped_noise": 5,
+ "scanned": 261,
+ "kept": 52,
+ "dropped_noise": 6,
  "items": [
+  {
+   "published": "2026-12-25T10:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rekomendasi Saham BRI (BBRI) usai Umumkan Dividen Rp21 T",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131635/rekomendasi-saham-bri-bbri-usai-umumkan-dividen-rp21-t",
+   "score": 8,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI"
+   ],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
   {
    "published": "2026-12-24T16:00+07:00",
    "source": "cnbc_indonesia_market",
@@ -73,15 +93,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T22:34+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-25T11:00+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "BEI Perpanjang Aturan ARB Saham hingga Juni 2027, Ini Rinciannya",
-   "link": "https://www.cnbcindonesia.com/market/20261223223255-17-796957/bei-perpanjang-aturan-arb-saham-hingga-juni-2027-ini-rinciannya",
-   "score": 6,
+   "title": "Perang Iran Vs Israel-AS Meletus, 25% Pasokan Impor Minyak RI Ambles",
+   "link": "https://www.cnbcindonesia.com/news/20261225085849-4-797150/perang-iran-vs-israel-as-meletus-25-pasokan-impor-minyak-ri-ambles",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "global",
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
@@ -216,68 +236,41 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T04:56+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-25T09:47+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN",
-   "link": "https://investasi.kontan.co.id/news/saham-hsc-susut-kapitalisasi-hingga-088-pada-23-desember-tertekan-bren",
-   "score": 5,
+   "title": "Harga Emas Antam Tetap Update di Hari Natal, Ini Daftarnya",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131630/harga-emas-antam-tetap-update-di-hari-natal-ini-daftarnya",
+   "score": 4,
    "categories": [
-    "pasar",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "BREN"
+    "ANTM"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-24T04:22+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-24T14:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17%",
-   "link": "https://investasi.kontan.co.id/news/daftar-saham-lq45-per-terendah-tertinggi-23-desember-2026-goto-naik-417",
-   "score": 5,
+   "title": "BRI Ingatkan Modus Penipuan Digital Saat Libur Nataru",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131609/bri-ingatkan-modus-penipuan-digital-saat-libur-nataru",
+   "score": 4,
    "categories": [
-    "pasar",
     "emiten"
    ],
    "tickers": [
-    "GOTO"
+    "BBRI"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T21:46+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Wall Street Melemah Pasca Rilis Data Inflasi, Kekhawatiran AI Masih Membayangi",
-   "link": "https://investasi.kontan.co.id/news/wall-street-melemah-pasca-rilis-data-inflasi-kekhawatiran-ai-masih-membayangi",
-   "score": 5,
-   "categories": [
-    "global",
-    "makro"
+   "flags": [
+    "terkonfirmasi"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T21:10+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
   },
   {
    "published": "2026-12-24T13:41+07:00",
@@ -331,70 +324,84 @@
    "also_in": []
   },
   {
-   "published": "2026-12-25T09:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-25T16:00+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Gencatan Senjata Natal Dimulai, Rusia Tolak Perpanjangan Jeda",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131625/gencatan-senjata-natal-dimulai-rusia-tolak-perpanjangan-jeda",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T07:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Gencatan Senjata Natal Rusia-Ukraina Memanas, Putin dan Zelensky Ribut",
-   "link": "https://www.cnbcindonesia.com/news/20261225054026-4-797127/gencatan-senjata-natal-rusia-ukraina-memanas-putin-zelensky-ribut",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T07:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "2 Menteri Keuangan RI di 2026: Purbaya Lengser, Suahasil Naik",
-   "link": "https://www.cnbcindonesia.com/news/20261225071346-4-797136/2-menteri-keuangan-ri-di-2026-purbaya-lengser-suahasil-naik",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T16:24+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Suku Bunga Naik, Asei dan Aswata Lebih Selektif Garap Asuransi Properti pada 2027",
-   "link": "https://keuangan.kontan.co.id/news/suku-bunga-naik-asei-dan-aswata-lebih-selektif-garap-asuransi-properti-pada-2027",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T15:30+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Pemerintah Siapkan Stimulus Rp 31,7 Triliun, Ini Saham yang Berpotensi Cuan pada 2027",
-   "link": "https://investasi.kontan.co.id/news/pemerintah-siapkan-stimulus-rp-317-triliun-ini-saham-yang-berpotensi-cuan-pada-2027",
+   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
+   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
    "score": 3,
    "categories": [
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T14:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Gerak Rupiah di Hari Natal Selama Satu Dekade",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131639/gerak-rupiah-di-hari-natal-selama-satu-dekade",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T12:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Di Hari Natal, Rupiah Offshore Menanti Kado Pemulihan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131638/di-hari-natal-rupiah-offshore-menanti-kado-pemulihan",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T12:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Saham Pop Mart Tertekan Imbas Melemahnya Permintaan Labubu",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131627/saham-pop-mart-tertekan-imbas-melemahnya-permintaan-labubu",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T11:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Efek Bitcoin Sentuh US$41.000, Saham Terkait Kripto Ambles",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131629/efek-bitcoin-sentuh-us-41-000-saham-terkait-kripto-ambles",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T10:36+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Batasi Seluruh Kegiatan Usaha Reasuransi Nasional Indonesia, Ini Sebabnya",
+   "link": "https://keuangan.kontan.co.id/news/ojk-batasi-seluruh-kegiatan-usaha-reasuransi-nasional-indonesia-ini-sebabnya",
+   "score": 3,
+   "categories": [
+    "kebijakan"
    ],
    "tickers": [],
    "flags": [],
