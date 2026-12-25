@@ -1,100 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-24T22:10+07:00",
+ "generated_for": "2026-12-25T09:10+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 513,
- "kept": 133,
- "dropped_noise": 10,
+ "scanned": 227,
+ "kept": 48,
+ "dropped_noise": 5,
  "items": [
-  {
-   "published": "2026-12-23T16:56+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Manipulasi Saham DSSA, OJK Denda 3 Sekuritas Rp10 M dan Sanksi 8 Orang",
-   "link": "https://www.cnbcindonesia.com/market/20261223165138-17-796880/manipulasi-saham-dssa-ojk-denda-3-sekuritas-rp10-m-dan-sanksi-8-orang",
-   "score": 13,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-23T11:04+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Ungkap Dugaan Manipulasi Saham NSSS, Samuel Sekuritas Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261223105947-17-796681/bei-ungkap-dugaan-manipulasi-saham-nsss-samuel-sekuritas-kena-sanksi",
-   "score": 13,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "NSSS"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-23T14:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Profil Samuel Cs Kena Sanksi BEI Usai Manipulasi Harga Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131514/profil-samuel-cs-kena-sanksi-bei-usai-manipulasi-harga-saham",
-   "score": 11,
-   "categories": [
-    "kebijakan",
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-23T17:57+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Denda 3 Broker & 8 Pihak Rp10 M Terkait Manipulasi Saham DSSA",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131546/ojk-denda-3-broker-8-pihak-rp10-m-terkait-manipulasi-saham-dssa",
-   "score": 10,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
   {
    "published": "2026-12-24T16:00+07:00",
    "source": "cnbc_indonesia_market",
@@ -108,186 +20,6 @@
     "korporasi"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T20:15+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "OJK Jatuhkan Sanksi Kepada 3 Perusahaan Efek dan 8 Pihak Lain di Kasus Transaksi DSSA",
-   "link": "https://investasi.kontan.co.id/news/ojk-jatuhkan-sanksi-kepada-3-perusahaan-efek-dan-8-pihak-lain-di-kasus-transaksi-dssa",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T18:16+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "KSEI Belum Salurkan Dana Investor Rugi Imbas Manipulasi Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131550/ksei-belum-salurkan-dana-investor-rugi-imbas-manipulasi-saham",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T18:16+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Kasus Saham DSSA, OJK Denda dan Bekukan Izin Bos Waterfront Sekuritas",
-   "link": "https://www.cnbcindonesia.com/market/20261223181400-17-796903/kasus-saham-dssa-ojk-denda-dan-bekukan-izin-bos-waterfront-sekuritas",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T18:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Selidiki Volatilitas Saham Nagita Slavina (VISI)",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131543/bei-selidiki-volatilitas-saham-nagita-slavina-visi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "VISI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T17:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Ungkap Dugaan Manipulasi Saham FUJI, KB Valbury Sekuritas Disanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261223144643-19-796814/bei-ungkap-dugaan-manipulasi-saham-fuji-kb-valbury-sekuritas-disanksi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "FUJI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T10:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Dugaan Manipulasi Saham CASA Terbongkar, Pacific Sekuritas Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261223104549-17-796671/dugaan-manipulasi-saham-casa-terbongkar-pacific-sekuritas-kena-sanksi",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "CASA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T10:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Cium Dugaan Manipulasi Saham FUJI, KB Valbury Sekuritas Disanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261223103230-17-796667/bei-cium-dugaan-manipulasi-saham-fuji-kb-valbury-sekuritas-disanksi",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "FUJI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T20:15+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Pasokan Batubara DMO Berpeluang Dongkrak Penjualan SMGR, Simak Rekomendasi Sahamnya",
-   "link": "https://investasi.kontan.co.id/news/pasokan-batubara-dmo-berpeluang-dongkrak-penjualan-smgr-simak-rekomendasi-sahamnya",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "SMGR"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T16:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menkeu Buka Opsi Pakaian Bekas Impor Ilegal Jadi Bahan Bakar PLTU",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131530/menkeu-buka-opsi-pakaian-bekas-impor-ilegal-jadi-bahan-bakar-pltu",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-12-23T11:11+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
-   "link": "https://keuangan.kontan.co.id/news/bni-akuisisi-67-saham-bri-danareksa-sekuritas-total-nilai-rp-7705-miliar",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI",
-    "BBRI"
-   ],
    "flags": [],
    "also_in": []
   },
@@ -356,59 +88,256 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T19:51+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-24T17:44+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK",
-   "link": "https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk",
-   "score": 6,
+   "title": "OJK Restui Akuisisi Tokio Marine Life oleh Lippo Life, Transaksi Rampung 6 Bulan",
+   "link": "https://keuangan.kontan.co.id/news/ojk-restui-akuisisi-tokio-marine-life-oleh-lippo-life-transaksi-rampung-6-bulan",
+   "score": 5,
    "categories": [
     "kebijakan",
-    "pasar"
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-23T18:15+07:00",
+   "published": "2026-12-24T15:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Penguatan IHSG Terpangkas, Tersisa 0,05% Tersengat Harga Minyak",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131548/penguatan-ihsg-terpangkas-tersisa-0-05-tersengat-harga-minyak",
-   "score": 6,
+   "title": "Investor Asing Masih di Posisi Jual, Lepas Saham BREN & BRPT",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131586/investor-asing-masih-di-posisi-jual-lepas-saham-bren-brpt",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BREN",
+    "BRPT"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T14:14+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "WIKA Berhasil Restrukturisasi Enam Surat Utang Senilai Rp 4,67 Triliun",
+   "link": "https://industri.kontan.co.id/news/wika-berhasil-restrukturisasi-enam-surat-utang-senilai-rp-467-triliun",
+   "score": 5,
+   "categories": [
+    "kurs",
+    "emiten"
+   ],
+   "tickers": [
+    "WIKA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T13:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Proyeksi Dividen Himbara di Tengah Ancaman Suku Bunga Hawkish",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131589/proyeksi-dividen-himbara-di-tengah-ancaman-suku-bunga-hawkish",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T11:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Inflasi AS Belum Jinak, The Fed Berpotensi Kembali Naikkan Bunga",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131581/inflasi-as-belum-jinak-the-fed-berpotensi-kembali-naikkan-bunga",
+   "score": 5,
    "categories": [
     "global",
-    "pasar"
+    "makro"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-23T17:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Menkeu Ungkap Strategi Debt Switching SBN dan Dana Rp200 T di Bank",
-   "link": "https://www.cnbcindonesia.com/market/20261223143916-19-796794/menkeu-ungkap-strategi-debt-switching-sbn-dan-dana-rp200-t-di-bank",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-23T17:20+07:00",
+   "published": "2026-12-24T09:50+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "KSEI Gandeng Nasdaq Perbarui Sistem, Bertahap Sampai 2029",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131540/ksei-gandeng-nasdaq-perbarui-sistem-bertahap-sampai-2029",
-   "score": 6,
+   "title": "Nissan Disebut Kembali Bahas Merger dengan Honda, Saham Naik 14%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131577/nissan-disebut-kembali-bahas-merger-dengan-honda-saham-naik-14",
+   "score": 5,
    "categories": [
-    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T07:25+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Tarif DSI 0,5% Dinilai Berisiko Gerus Margin Eksportir Batu Bara",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131570/tarif-dsi-0-5-dinilai-berisiko-gerus-margin-eksportir-batu-bara",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T05:45+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun",
+   "link": "https://investasi.kontan.co.id/news/ihsg-menguat-223-sepekan-saham-bbri-dan-bmri-jadi-sorotan-jelang-akhir-tahun",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T04:56+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN",
+   "link": "https://investasi.kontan.co.id/news/saham-hsc-susut-kapitalisasi-hingga-088-pada-23-desember-tertekan-bren",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BREN"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T04:22+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17%",
+   "link": "https://investasi.kontan.co.id/news/daftar-saham-lq45-per-terendah-tertinggi-23-desember-2026-goto-naik-417",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "GOTO"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T21:46+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Melemah Pasca Rilis Data Inflasi, Kekhawatiran AI Masih Membayangi",
+   "link": "https://investasi.kontan.co.id/news/wall-street-melemah-pasca-rilis-data-inflasi-kekhawatiran-ai-masih-membayangi",
+   "score": 5,
+   "categories": [
+    "global",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-23T21:10+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T13:41+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Pendapatan Naik 31,7% per Kuartal III, Film Jadi Penopang Kinerja RAAM",
+   "link": "https://industri.kontan.co.id/news/pendapatan-naik-317-per-kuartal-iii-film-jadi-penopang-kinerja-raam",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "RAAM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T07:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Update Harga Emas Antam di Cuti Bersama Natal",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131571/update-harga-emas-antam-di-cuti-bersama-natal",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T07:13+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Cek Harga Emas Antam Kamis (24/12): Naik Rp 10.000 Jadi Rp 2.440.000 Per Gram",
+   "link": "https://investasi.kontan.co.id/news/cek-harga-emas-antam-hari-ini-2312-naik-rp-10000-jadi-rp-2440000-per-gram",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T09:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Gencatan Senjata Natal Dimulai, Rusia Tolak Perpanjangan Jeda",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131625/gencatan-senjata-natal-dimulai-rusia-tolak-perpanjangan-jeda",
+   "score": 3,
+   "categories": [
     "global"
    ],
    "tickers": [],
@@ -416,35 +345,55 @@
    "also_in": []
   },
   {
-   "published": "2026-12-23T14:45+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-25T07:30+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "BRI Siapkan Uang Tunai Rp27,55 Triliun untuk Libur Nataru",
-   "link": "https://www.cnbcindonesia.com/market/20261223134200-17-796761/bri-siapkan-uang-tunai-rp2755-triliun-untuk-libur-nataru",
-   "score": 6,
+   "title": "Gencatan Senjata Natal Rusia-Ukraina Memanas, Putin dan Zelensky Ribut",
+   "link": "https://www.cnbcindonesia.com/news/20261225054026-4-797127/gencatan-senjata-natal-rusia-ukraina-memanas-putin-zelensky-ribut",
+   "score": 3,
    "categories": [
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz",
-    "kontan_keuangan"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-12-23T14:15+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-25T07:00+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Bobot Saham RI di Indeks MSCI Tinggal 0,43%, Ini Biang Keroknya",
-   "link": "https://www.cnbcindonesia.com/market/20261223133403-17-796756/bobot-saham-ri-di-indeks-msci-tinggal-043-ini-biang-keroknya",
-   "score": 6,
+   "title": "2 Menteri Keuangan RI di 2026: Purbaya Lengser, Suahasil Naik",
+   "link": "https://www.cnbcindonesia.com/news/20261225071346-4-797136/2-menteri-keuangan-ri-di-2026-purbaya-lengser-suahasil-naik",
+   "score": 3,
    "categories": [
-    "kebijakan",
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T16:24+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Suku Bunga Naik, Asei dan Aswata Lebih Selektif Garap Asuransi Properti pada 2027",
+   "link": "https://keuangan.kontan.co.id/news/suku-bunga-naik-asei-dan-aswata-lebih-selektif-garap-asuransi-properti-pada-2027",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T15:30+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Pemerintah Siapkan Stimulus Rp 31,7 Triliun, Ini Saham yang Berpotensi Cuan pada 2027",
+   "link": "https://investasi.kontan.co.id/news/pemerintah-siapkan-stimulus-rp-317-triliun-ini-saham-yang-berpotensi-cuan-pada-2027",
+   "score": 3,
+   "categories": [
     "pasar"
    ],
    "tickers": [],
