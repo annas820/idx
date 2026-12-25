@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-25T17:00+07:00",
+ "generated_for": "2026-12-25T22:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 261,
- "kept": 52,
- "dropped_noise": 6,
+ "scanned": 302,
+ "kept": 60,
+ "dropped_noise": 7,
  "items": [
   {
    "published": "2026-12-25T10:45+07:00",
@@ -44,6 +44,66 @@
    "also_in": []
   },
   {
+   "published": "2026-12-25T06:30+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Transaksi Saham di BEI Lesu Jelang Akhir Tahun, Nilai Harian Turun 9,82%",
+   "link": "https://investasi.kontan.co.id/news/transaksi-saham-di-bei-lesu-jelang-akhir-tahun-nilai-harian-turun-982",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T05:05+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Menguat pada Malam Natal, Ditopang Optimisme Perdagangan & Saham Megacap",
+   "link": "https://investasi.kontan.co.id/news/wall-street-menguat-pada-malam-natal-ditopang-optimisme-perdagangan-saham-megacap",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T22:40+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Wall Street Reli Jelang Natal, Saham Megacap Bersinar Usai Kesepakatan AS-China",
+   "link": "https://investasi.kontan.co.id/news/wall-street-reli-jelang-natal-saham-megacap-bersinar-usai-kesepakatan-as-china",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T16:02+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Kenaikan BI Rate Belum Cukup Dongkrak Rupiah, Ini Faktor Penekan pada 2027",
+   "link": "https://investasi.kontan.co.id/news/kenaikan-bi-rate-belum-cukup-dongkrak-rupiah-ini-faktor-penekan-pada-2027",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-24T15:15+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -63,34 +123,22 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T05:57+07:00",
+   "published": "2026-12-25T13:23+07:00",
    "source": "kontan_investasi",
    "tier": 3,
-   "title": "Hari Ini Pasar Saham BEI Libur atau Buka? ​Cek Jadwal Libur Bursa Nataru 2026/2027",
-   "link": "https://investasi.kontan.co.id/news/hari-ini-pasar-saham-bei-libur-atau-buka-cek-jadwal-libur-bursa-nataru-20262027",
-   "score": 6,
+   "title": "Ada 20 Hari, Ini Jadwal Libur Bursa di Tahun 2027",
+   "link": "https://investasi.kontan.co.id/news/ada-20-hari-ini-jadwal-libur-bursa-di-tahun-2027",
+   "score": 5,
    "categories": [
-    "kebijakan",
     "pasar"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T05:17+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Wall Street Ditutup Menguat Rabu (23/12), Saham Nvidia Melonjak 4,4%",
-   "link": "https://investasi.kontan.co.id/news/wall-street-ditutup-menguat-rabu-2312-saham-nvidia-melonjak-44",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
+   "flags": [
+    "terkonfirmasi"
    ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   },
   {
    "published": "2026-12-25T11:00+07:00",
@@ -101,6 +149,21 @@
    "score": 5,
    "categories": [
     "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T19:23+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Emas Terkoreksi 34%, Ini Saham Tambang Emas yang Layak Dicermati",
+   "link": "https://investasi.kontan.co.id/news/harga-emas-terkoreksi-34-ini-saham-tambang-emas-yang-layak-dicermati",
+   "score": 5,
+   "categories": [
+    "pasar",
     "komoditas"
    ],
    "tickers": [],
@@ -188,49 +251,18 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T09:50+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Nissan Disebut Kembali Bahas Merger dengan Honda, Saham Naik 14%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131577/nissan-disebut-kembali-bahas-merger-dengan-honda-saham-naik-14",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T07:25+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tarif DSI 0,5% Dinilai Berisiko Gerus Margin Eksportir Batu Bara",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131570/tarif-dsi-0-5-dinilai-berisiko-gerus-margin-eksportir-batu-bara",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T05:45+07:00",
+   "published": "2026-12-25T15:42+07:00",
    "source": "kontan_investasi",
    "tier": 3,
-   "title": "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun",
-   "link": "https://investasi.kontan.co.id/news/ihsg-menguat-223-sepekan-saham-bbri-dan-bmri-jadi-sorotan-jelang-akhir-tahun",
-   "score": 5,
+   "title": "Pendapatan DSSA Tumbuh 41,32%, Laba Bersih Naik 28,42% hingga September 2026",
+   "link": "https://investasi.kontan.co.id/news/pendapatan-dssa-tumbuh-4132-laba-bersih-naik-2842-hingga-september-2026",
+   "score": 4,
    "categories": [
-    "pasar",
+    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "BBRI",
-    "BMRI"
+    "DSSA"
    ],
    "flags": [],
    "also_in": []
@@ -248,6 +280,40 @@
    ],
    "tickers": [
     "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T07:31+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12)",
+   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-24T16:34+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Kinerja Dian Swastatika (DSSA) Tumbuh Double Digit, Laba Grup Sinarmas Naik 28,42%",
+   "link": "https://investasi.kontan.co.id/news/kinerja-dian-swastatika-dssa-tumbuh-double-digit-laba-grup-sinarmas-naik-2842",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
    ],
    "flags": [],
    "also_in": []
@@ -290,118 +356,56 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T07:30+07:00",
+   "published": "2026-12-25T20:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Update Harga Emas Antam di Cuti Bersama Natal",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131571/update-harga-emas-antam-di-cuti-bersama-natal",
-   "score": 4,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T07:13+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Cek Harga Emas Antam Kamis (24/12): Naik Rp 10.000 Jadi Rp 2.440.000 Per Gram",
-   "link": "https://investasi.kontan.co.id/news/cek-harga-emas-antam-hari-ini-2312-naik-rp-10000-jadi-rp-2440000-per-gram",
-   "score": 4,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T16:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
-   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T14:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Gerak Rupiah di Hari Natal Selama Satu Dekade",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131639/gerak-rupiah-di-hari-natal-selama-satu-dekade",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T12:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Di Hari Natal, Rupiah Offshore Menanti Kado Pemulihan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131638/di-hari-natal-rupiah-offshore-menanti-kado-pemulihan",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Saham Pop Mart Tertekan Imbas Melemahnya Permintaan Labubu",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131627/saham-pop-mart-tertekan-imbas-melemahnya-permintaan-labubu",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T11:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Efek Bitcoin Sentuh US$41.000, Saham Terkait Kripto Ambles",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131629/efek-bitcoin-sentuh-us-41-000-saham-terkait-kripto-ambles",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T10:36+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Batasi Seluruh Kegiatan Usaha Reasuransi Nasional Indonesia, Ini Sebabnya",
-   "link": "https://keuangan.kontan.co.id/news/ojk-batasi-seluruh-kegiatan-usaha-reasuransi-nasional-indonesia-ini-sebabnya",
+   "title": "Menkeu Rilis Aturan: Barang Rampasan Negara Bisa Jadi Modal BUMN",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131656/menkeu-rilis-aturan-barang-rampasan-negara-bisa-jadi-modal-bumn",
    "score": 3,
    "categories": [
     "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T19:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Aturan Baru Menkeu: Material Konstruksi Jembatan TNI AD Bebas PPN",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131655/aturan-baru-menkeu-material-konstruksi-jembatan-tni-ad-bebas-ppn",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T18:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Jadwal Lengkap RDG Bank Indonesia Sepanjang 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131654/jadwal-lengkap-rdg-bank-indonesia-sepanjang-2027",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T18:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Efek Rupiah di Atas Rp 18.000/USD ke Daya Tarik Investasi RI",
+   "link": "https://www.cnbcindonesia.com/market/20261215111121-19-794273/video-efek-rupiah-di-atas-rp-18000-usd-ke-daya-tarik-investasi-ri",
+   "score": 3,
+   "categories": [
+    "kurs"
    ],
    "tickers": [],
    "flags": [],
