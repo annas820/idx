@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-25T22:00+07:00",
+ "generated_for": "2026-12-26T01:58+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 302,
- "kept": 60,
+ "scanned": 251,
+ "kept": 50,
  "dropped_noise": 7,
  "items": [
   {
@@ -221,36 +221,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T13:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Proyeksi Dividen Himbara di Tengah Ancaman Suku Bunga Hawkish",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131589/proyeksi-dividen-himbara-di-tengah-ancaman-suku-bunga-hawkish",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T11:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Inflasi AS Belum Jinak, The Fed Berpotensi Kembali Naikkan Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131581/inflasi-as-belum-jinak-the-fed-berpotensi-kembali-naikkan-bunga",
-   "score": 5,
-   "categories": [
-    "global",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-25T15:42+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -339,23 +309,6 @@
    ]
   },
   {
-   "published": "2026-12-24T13:41+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Pendapatan Naik 31,7% per Kuartal III, Film Jadi Penopang Kinerja RAAM",
-   "link": "https://industri.kontan.co.id/news/pendapatan-naik-317-per-kuartal-iii-film-jadi-penopang-kinerja-raam",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "RAAM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-25T20:00+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -406,6 +359,48 @@
    "score": 3,
    "categories": [
     "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T17:46+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Cermati Emiten yang Berpeluang Raih Cuan dari Stimulus Ekonomi pada 2027",
+   "link": "https://investasi.kontan.co.id/news/cermati-emiten-yang-berpeluang-raih-cuan-dari-stimulus-ekonomi-pada-2027",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
+   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T15:25+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Prospek IHSG Setelah Libur Natal, Peluang Window Dressing Masih Terbuka?",
+   "link": "https://investasi.kontan.co.id/news/prospek-ihsg-setelah-libur-natal-peluang-window-dressing-masih-terbuka",
+   "score": 3,
+   "categories": [
+    "pasar"
    ],
    "tickers": [],
    "flags": [],

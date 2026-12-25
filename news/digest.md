@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-25T22:00+07:00 WIB | jendela 36 jam | dipindai 302, lolos 60, dibuang sebagai noise 7.
+Berita terbaru: 2026-12-26T01:58+07:00 WIB | jendela 36 jam | dipindai 251, lolos 50, dibuang sebagai noise 7.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
@@ -17,15 +17,15 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-24 17:44 kontan_keuangan: OJK Restui Akuisisi Tokio Marine Life oleh Lippo Life, Transaksi Rampung 6 Bulan (kebijakan/korporasi) <https://keuangan.kontan.co.id/news/ojk-restui-akuisisi-tokio-marine-life-oleh-lippo-life-transaksi-rampung-6-bulan>
 - **5** T3 12-24 15:00 bloomberg_technoz: Investor Asing Masih di Posisi Jual, Lepas Saham BREN & BRPT [BREN,BRPT] (pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/131586/investor-asing-masih-di-posisi-jual-lepas-saham-bren-brpt>
 - **5** T3 12-24 14:14 kontan_industri: WIKA Berhasil Restrukturisasi Enam Surat Utang Senilai Rp 4,67 Triliun [WIKA] (kurs/emiten) <https://industri.kontan.co.id/news/wika-berhasil-restrukturisasi-enam-surat-utang-senilai-rp-467-triliun>
-- **5** T3 12-24 13:00 bloomberg_technoz: Proyeksi Dividen Himbara di Tengah Ancaman Suku Bunga Hawkish (kebijakan/korporasi) <https://www.bloombergtechnoz.com/detail-news/131589/proyeksi-dividen-himbara-di-tengah-ancaman-suku-bunga-hawkish>
-- **5** T3 12-24 11:00 bloomberg_technoz: Inflasi AS Belum Jinak, The Fed Berpotensi Kembali Naikkan Bunga (global/makro) <https://www.bloombergtechnoz.com/detail-news/131581/inflasi-as-belum-jinak-the-fed-berpotensi-kembali-naikkan-bunga>
 - **4** T3 12-25 15:42 kontan_investasi: Pendapatan DSSA Tumbuh 41,32%, Laba Bersih Naik 28,42% hingga September 2026 [DSSA] (korporasi/emiten) <https://investasi.kontan.co.id/news/pendapatan-dssa-tumbuh-4132-laba-bersih-naik-2842-hingga-september-2026>
 - **4** T3 12-25 09:47 bloomberg_technoz: Harga Emas Antam Tetap Update di Hari Natal, Ini Daftarnya [ANTM] (komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131630/harga-emas-antam-tetap-update-di-hari-natal-ini-daftarnya>
 - **4** T3 12-25 07:31 kontan_investasi: Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12) [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512>
 - **4** T3 12-24 16:34 kontan_investasi: Kinerja Dian Swastatika (DSSA) Tumbuh Double Digit, Laba Grup Sinarmas Naik 28,42% [DSSA] (korporasi/emiten) <https://investasi.kontan.co.id/news/kinerja-dian-swastatika-dssa-tumbuh-double-digit-laba-grup-sinarmas-naik-2842>
 - **4** T3 12-24 14:00 bloomberg_technoz: BRI Ingatkan Modus Penipuan Digital Saat Libur Nataru [BBRI] (emiten; terkonfirmasi, juga di cnbc_indonesia_news) <https://www.bloombergtechnoz.com/detail-news/131609/bri-ingatkan-modus-penipuan-digital-saat-libur-nataru>
-- **4** T3 12-24 13:41 kontan_industri: Pendapatan Naik 31,7% per Kuartal III, Film Jadi Penopang Kinerja RAAM [RAAM] (korporasi/emiten) <https://industri.kontan.co.id/news/pendapatan-naik-317-per-kuartal-iii-film-jadi-penopang-kinerja-raam>
 - **3** T3 12-25 20:00 bloomberg_technoz: Menkeu Rilis Aturan: Barang Rampasan Negara Bisa Jadi Modal BUMN (kebijakan) <https://www.bloombergtechnoz.com/detail-news/131656/menkeu-rilis-aturan-barang-rampasan-negara-bisa-jadi-modal-bumn>
 - **3** T3 12-25 19:00 bloomberg_technoz: Aturan Baru Menkeu: Material Konstruksi Jembatan TNI AD Bebas PPN (kebijakan) <https://www.bloombergtechnoz.com/detail-news/131655/aturan-baru-menkeu-material-konstruksi-jembatan-tni-ad-bebas-ppn>
 - **3** T3 12-25 18:00 bloomberg_technoz: Jadwal Lengkap RDG Bank Indonesia Sepanjang 2027 (kebijakan) <https://www.bloombergtechnoz.com/detail-news/131654/jadwal-lengkap-rdg-bank-indonesia-sepanjang-2027>
 - **3** T3 12-25 18:00 cnbc_indonesia_market: Video: Efek Rupiah di Atas Rp 18.000/USD ke Daya Tarik Investasi RI (kurs) <https://www.cnbcindonesia.com/market/20261215111121-19-794273/video-efek-rupiah-di-atas-rp-18000-usd-ke-daya-tarik-investasi-ri>
+- **3** T3 12-25 17:46 kontan_investasi: Cermati Emiten yang Berpeluang Raih Cuan dari Stimulus Ekonomi pada 2027 (pasar) <https://investasi.kontan.co.id/news/cermati-emiten-yang-berpeluang-raih-cuan-dari-stimulus-ekonomi-pada-2027>
+- **3** T3 12-25 16:00 cnbc_indonesia_market: IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya (pasar) <https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya>
+- **3** T3 12-25 15:25 kontan_investasi: Prospek IHSG Setelah Libur Natal, Peluang Window Dressing Masih Terbuka? (pasar) <https://investasi.kontan.co.id/news/prospek-ihsg-setelah-libur-natal-peluang-window-dressing-masih-terbuka>
