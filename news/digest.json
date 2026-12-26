@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-26T01:58+07:00",
+ "generated_for": "2026-12-26T09:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 251,
- "kept": 50,
- "dropped_noise": 7,
+ "scanned": 154,
+ "kept": 35,
+ "dropped_noise": 2,
  "items": [
   {
    "published": "2026-12-25T10:45+07:00",
@@ -25,22 +25,6 @@
    "flags": [
     "petunjuk"
    ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T16:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Cetak Rekor Terbanyak, Ini Daftar Saham Delisting dari BEI Tahun 2026!",
-   "link": "https://www.cnbcindonesia.com/market/20261224090133-17-796976/cetak-rekor-terbanyak-ini-daftar-saham-delisting-dari-bei-tahun-2026",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
    "also_in": []
   },
   {
@@ -89,37 +73,18 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T16:02+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-26T09:00+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Kenaikan BI Rate Belum Cukup Dongkrak Rupiah, Ini Faktor Penekan pada 2027",
-   "link": "https://investasi.kontan.co.id/news/kenaikan-bi-rate-belum-cukup-dongkrak-rupiah-ini-faktor-penekan-pada-2027",
-   "score": 6,
+   "title": "Bursa Saham RI Sepi IPO, Cuma 9 Emiten Melantai Sepanjang 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261225225331-17-797261/bursa-saham-ri-sepi-ipo-cuma-9-emiten-melantai-sepanjang-2026",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "kurs"
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T15:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Prospek & Rekomendasi Saham ANTM 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131584/prospek-rekomendasi-saham-antm-2027",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [
-    "petunjuk"
-   ],
    "also_in": []
   },
   {
@@ -152,71 +117,6 @@
     "komoditas"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T19:23+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Harga Emas Terkoreksi 34%, Ini Saham Tambang Emas yang Layak Dicermati",
-   "link": "https://investasi.kontan.co.id/news/harga-emas-terkoreksi-34-ini-saham-tambang-emas-yang-layak-dicermati",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T17:44+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Restui Akuisisi Tokio Marine Life oleh Lippo Life, Transaksi Rampung 6 Bulan",
-   "link": "https://keuangan.kontan.co.id/news/ojk-restui-akuisisi-tokio-marine-life-oleh-lippo-life-transaksi-rampung-6-bulan",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T15:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Investor Asing Masih di Posisi Jual, Lepas Saham BREN & BRPT",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131586/investor-asing-masih-di-posisi-jual-lepas-saham-bren-brpt",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BREN",
-    "BRPT"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-24T14:14+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "WIKA Berhasil Restrukturisasi Enam Surat Utang Senilai Rp 4,67 Triliun",
-   "link": "https://industri.kontan.co.id/news/wika-berhasil-restrukturisasi-enam-surat-utang-senilai-rp-467-triliun",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
    "flags": [],
    "also_in": []
   },
@@ -272,41 +172,18 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T16:34+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-26T07:00+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Kinerja Dian Swastatika (DSSA) Tumbuh Double Digit, Laba Grup Sinarmas Naik 28,42%",
-   "link": "https://investasi.kontan.co.id/news/kinerja-dian-swastatika-dssa-tumbuh-double-digit-laba-grup-sinarmas-naik-2842",
-   "score": 4,
+   "title": "Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank",
+   "link": "https://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank",
+   "score": 3,
    "categories": [
-    "korporasi",
-    "emiten"
+    "kurs"
    ],
-   "tickers": [
-    "DSSA"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-24T14:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BRI Ingatkan Modus Penipuan Digital Saat Libur Nataru",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131609/bri-ingatkan-modus-penipuan-digital-saat-libur-nataru",
-   "score": 4,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "BBRI"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
   },
   {
    "published": "2026-12-25T20:00+07:00",
@@ -398,6 +275,104 @@
    "tier": 3,
    "title": "Prospek IHSG Setelah Libur Natal, Peluang Window Dressing Masih Terbuka?",
    "link": "https://investasi.kontan.co.id/news/prospek-ihsg-setelah-libur-natal-peluang-window-dressing-masih-terbuka",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T14:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Gerak Rupiah di Hari Natal Selama Satu Dekade",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131639/gerak-rupiah-di-hari-natal-selama-satu-dekade",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T13:58+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Saham Semikonduktor Tekan Nikkei, Advantest hingga SoftBank Berguguran",
+   "link": "https://investasi.kontan.co.id/news/saham-semikonduktor-tekan-nikkei-advantest-hingga-softbank-berguguran",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T13:24+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Ekonom Ini Prediksi Rupiah Rp 18.500-Rp 19.300 per Dolar AS pada Semester I-2027",
+   "link": "https://investasi.kontan.co.id/news/ekonom-ini-prediksi-rupiah-rp-18500-rp-19300-per-dolar-as-pada-semester-i-2027",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T12:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Di Hari Natal, Rupiah Offshore Menanti Kado Pemulihan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131638/di-hari-natal-rupiah-offshore-menanti-kado-pemulihan",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T12:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Saham Pop Mart Tertekan Imbas Melemahnya Permintaan Labubu",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131627/saham-pop-mart-tertekan-imbas-melemahnya-permintaan-labubu",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T12:30+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "IHSG Melemah 0,04% Pada Pekan Ini, Cek Proyeksinya untuk Pekan Depan",
+   "link": "https://investasi.kontan.co.id/news/ihsg-melemah-004-pada-pekan-ini-cek-proyeksinya-untuk-pekan-depan",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T11:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Efek Bitcoin Sentuh US$41.000, Saham Terkait Kripto Ambles",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131629/efek-bitcoin-sentuh-us-41-000-saham-terkait-kripto-ambles",
    "score": 3,
    "categories": [
     "pasar"
