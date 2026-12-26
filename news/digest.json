@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-26T09:50+07:00",
+ "generated_for": "2026-12-26T16:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 154,
- "kept": 35,
- "dropped_noise": 2,
+ "scanned": 192,
+ "kept": 40,
+ "dropped_noise": 3,
  "items": [
   {
    "published": "2026-12-25T10:45+07:00",
@@ -58,15 +58,15 @@
    "also_in": []
   },
   {
-   "published": "2026-12-24T22:40+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-26T11:05+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Wall Street Reli Jelang Natal, Saham Megacap Bersinar Usai Kesepakatan AS-China",
-   "link": "https://investasi.kontan.co.id/news/wall-street-reli-jelang-natal-saham-megacap-bersinar-usai-kesepakatan-as-china",
-   "score": 6,
+   "title": "Perang Iran, Gubernur Baru The Fed, hingga Rekor IPO Warnai 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131660/perang-iran-gubernur-baru-the-fed-hingga-rekor-ipo-warnai-2026",
+   "score": 5,
    "categories": [
     "global",
-    "pasar"
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -168,6 +168,90 @@
    "tickers": [
     "ANTM"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T16:05+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Optimis Pendaftaran Peserta Program Penjaminan Polis Bisa Berjalan Sesuai Target",
+   "link": "https://keuangan.kontan.co.id/news/ojk-optimis-pendaftaran-peserta-program-penjaminan-polis-bisa-berjalan-sesuai-target",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
+   "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T15:59+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Tarif Transjakarta Jadi Rp 5.000 per 3 Jam Berlaku 2 Januari 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T14:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Makin Panas, Kapal Perang AS Diam-Diam Mendekati Pantai Kuba",
+   "link": "https://www.cnbcindonesia.com/news/20261226103742-4-797296/makin-panas-kapal-perang-as-diam-diam-mendekati-pantai-kuba",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T14:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Strategi Sekuritas Saat Bisnis Brokerage Sepi di Tengah Sentimen MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261216160121-19-794832/strategi-sekuritas-saat-bisnis-brokerage-sepi-di-tengah-sentimen-msci",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T10:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kyiv Diserang Rudal Balistik Tak Lama Usai Gencatan Senjata Natal",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131666/kyiv-diserang-rudal-balistik-tak-lama-usai-gencatan-senjata-natal",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -292,90 +376,6 @@
    "score": 3,
    "categories": [
     "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T13:58+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Saham Semikonduktor Tekan Nikkei, Advantest hingga SoftBank Berguguran",
-   "link": "https://investasi.kontan.co.id/news/saham-semikonduktor-tekan-nikkei-advantest-hingga-softbank-berguguran",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T13:24+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Ekonom Ini Prediksi Rupiah Rp 18.500-Rp 19.300 per Dolar AS pada Semester I-2027",
-   "link": "https://investasi.kontan.co.id/news/ekonom-ini-prediksi-rupiah-rp-18500-rp-19300-per-dolar-as-pada-semester-i-2027",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T12:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Di Hari Natal, Rupiah Offshore Menanti Kado Pemulihan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131638/di-hari-natal-rupiah-offshore-menanti-kado-pemulihan",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Saham Pop Mart Tertekan Imbas Melemahnya Permintaan Labubu",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131627/saham-pop-mart-tertekan-imbas-melemahnya-permintaan-labubu",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T12:30+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "IHSG Melemah 0,04% Pada Pekan Ini, Cek Proyeksinya untuk Pekan Depan",
-   "link": "https://investasi.kontan.co.id/news/ihsg-melemah-004-pada-pekan-ini-cek-proyeksinya-untuk-pekan-depan",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T11:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Efek Bitcoin Sentuh US$41.000, Saham Terkait Kripto Ambles",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131629/efek-bitcoin-sentuh-us-41-000-saham-terkait-kripto-ambles",
-   "score": 3,
-   "categories": [
-    "pasar"
    ],
    "tickers": [],
    "flags": [],
