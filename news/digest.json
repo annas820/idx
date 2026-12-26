@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-26T16:30+07:00",
+ "generated_for": "2026-12-26T22:00+07:00",
  "window_hours": 36,
  "min_score": 3,
  "scanned": 192,
- "kept": 40,
- "dropped_noise": 3,
+ "kept": 34,
+ "dropped_noise": 6,
  "items": [
   {
    "published": "2026-12-25T10:45+07:00",
@@ -25,36 +25,6 @@
    "flags": [
     "petunjuk"
    ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T06:30+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Transaksi Saham di BEI Lesu Jelang Akhir Tahun, Nilai Harian Turun 9,82%",
-   "link": "https://investasi.kontan.co.id/news/transaksi-saham-di-bei-lesu-jelang-akhir-tahun-nilai-harian-turun-982",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T05:05+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Wall Street Menguat pada Malam Natal, Ditopang Optimisme Perdagangan & Saham Megacap",
-   "link": "https://investasi.kontan.co.id/news/wall-street-menguat-pada-malam-natal-ditopang-optimisme-perdagangan-saham-megacap",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
    "also_in": []
   },
   {
@@ -138,36 +108,44 @@
    "also_in": []
   },
   {
-   "published": "2026-12-25T09:47+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-26T20:48+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Harga Emas Antam Tetap Update di Hari Natal, Ini Daftarnya",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131630/harga-emas-antam-tetap-update-di-hari-natal-ini-daftarnya",
-   "score": 4,
+   "title": "OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting",
+   "link": "https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting",
+   "score": 3,
    "categories": [
-    "komoditas",
-    "emiten"
+    "kebijakan"
    ],
-   "tickers": [
-    "ANTM"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-25T07:31+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-26T18:30+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12)",
-   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512",
-   "score": 4,
+   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
+   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
+   "score": 3,
    "categories": [
-    "komoditas",
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "ANTM"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T17:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Jasa Titip Barang Konser BTS Patok Tarif hingga Rp50.000",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131677/jasa-titip-barang-konser-bts-patok-tarif-hingga-rp50-000",
+   "score": 3,
+   "categories": [
+    "global"
    ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -376,6 +354,20 @@
    "score": 3,
    "categories": [
     "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-25T13:58+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Saham Semikonduktor Tekan Nikkei, Advantest hingga SoftBank Berguguran",
+   "link": "https://investasi.kontan.co.id/news/saham-semikonduktor-tekan-nikkei-advantest-hingga-softbank-berguguran",
+   "score": 3,
+   "categories": [
+    "pasar"
    ],
    "tickers": [],
    "flags": [],

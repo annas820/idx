@@ -1,19 +1,18 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-26T16:30+07:00 WIB | jendela 36 jam | dipindai 192, lolos 40, dibuang sebagai noise 3.
+Berita terbaru: 2026-12-26T22:00+07:00 WIB | jendela 36 jam | dipindai 192, lolos 34, dibuang sebagai noise 6.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
 - **8** T3 12-25 10:45 bloomberg_technoz: Rekomendasi Saham BRI (BBRI) usai Umumkan Dividen Rp21 T [BBRI] (pasar/korporasi/emiten; petunjuk) <https://www.bloombergtechnoz.com/detail-news/131635/rekomendasi-saham-bri-bbri-usai-umumkan-dividen-rp21-t>
-- **6** T3 12-25 06:30 kontan_investasi: Transaksi Saham di BEI Lesu Jelang Akhir Tahun, Nilai Harian Turun 9,82% (kebijakan/pasar) <https://investasi.kontan.co.id/news/transaksi-saham-di-bei-lesu-jelang-akhir-tahun-nilai-harian-turun-982>
-- **6** T3 12-25 05:05 kontan_investasi: Wall Street Menguat pada Malam Natal, Ditopang Optimisme Perdagangan & Saham Megacap (global/pasar) <https://investasi.kontan.co.id/news/wall-street-menguat-pada-malam-natal-ditopang-optimisme-perdagangan-saham-megacap>
 - **5** T3 12-26 11:05 bloomberg_technoz: Perang Iran, Gubernur Baru The Fed, hingga Rekor IPO Warnai 2026 (global/korporasi) <https://www.bloombergtechnoz.com/detail-news/131660/perang-iran-gubernur-baru-the-fed-hingga-rekor-ipo-warnai-2026>
 - **5** T3 12-26 09:00 cnbc_indonesia_market: Bursa Saham RI Sepi IPO, Cuma 9 Emiten Melantai Sepanjang 2026 (pasar/korporasi) <https://www.cnbcindonesia.com/market/20261225225331-17-797261/bursa-saham-ri-sepi-ipo-cuma-9-emiten-melantai-sepanjang-2026>
 - **5** T3 12-25 13:23 kontan_investasi: Ada 20 Hari, Ini Jadwal Libur Bursa di Tahun 2027 (pasar; terkonfirmasi, juga di bloomberg_technoz) <https://investasi.kontan.co.id/news/ada-20-hari-ini-jadwal-libur-bursa-di-tahun-2027>
 - **5** T3 12-25 11:00 cnbc_indonesia_news: Perang Iran Vs Israel-AS Meletus, 25% Pasokan Impor Minyak RI Ambles (global/komoditas) <https://www.cnbcindonesia.com/news/20261225085849-4-797150/perang-iran-vs-israel-as-meletus-25-pasokan-impor-minyak-ri-ambles>
 - **4** T3 12-25 15:42 kontan_investasi: Pendapatan DSSA Tumbuh 41,32%, Laba Bersih Naik 28,42% hingga September 2026 [DSSA] (korporasi/emiten) <https://investasi.kontan.co.id/news/pendapatan-dssa-tumbuh-4132-laba-bersih-naik-2842-hingga-september-2026>
-- **4** T3 12-25 09:47 bloomberg_technoz: Harga Emas Antam Tetap Update di Hari Natal, Ini Daftarnya [ANTM] (komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131630/harga-emas-antam-tetap-update-di-hari-natal-ini-daftarnya>
-- **4** T3 12-25 07:31 kontan_investasi: Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12) [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512>
+- **3** T3 12-26 20:48 kontan_keuangan: OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting (kebijakan) <https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting>
+- **3** T3 12-26 18:30 cnbc_indonesia_market: Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya (global) <https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya>
+- **3** T3 12-26 17:00 bloomberg_technoz: Jasa Titip Barang Konser BTS Patok Tarif hingga Rp50.000 (global) <https://www.bloombergtechnoz.com/detail-news/131677/jasa-titip-barang-konser-bts-patok-tarif-hingga-rp50-000>
 - **3** T3 12-26 16:05 kontan_keuangan: OJK Optimis Pendaftaran Peserta Program Penjaminan Polis Bisa Berjalan Sesuai Target (kebijakan) <https://keuangan.kontan.co.id/news/ojk-optimis-pendaftaran-peserta-program-penjaminan-polis-bisa-berjalan-sesuai-target>
 - **3** T3 12-26 16:00 cnbc_indonesia_market: Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak (kebijakan) <https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak>
 - **3** T3 12-26 15:59 cnbc_indonesia_news: Tarif Transjakarta Jadi Rp 5.000 per 3 Jam Berlaku 2 Januari 2027 (global) <https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027>
@@ -29,3 +28,4 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **3** T3 12-25 16:00 cnbc_indonesia_market: IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya (pasar) <https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya>
 - **3** T3 12-25 15:25 kontan_investasi: Prospek IHSG Setelah Libur Natal, Peluang Window Dressing Masih Terbuka? (pasar) <https://investasi.kontan.co.id/news/prospek-ihsg-setelah-libur-natal-peluang-window-dressing-masih-terbuka>
 - **3** T3 12-25 14:00 bloomberg_technoz: Gerak Rupiah di Hari Natal Selama Satu Dekade (kurs) <https://www.bloombergtechnoz.com/detail-news/131639/gerak-rupiah-di-hari-natal-selama-satu-dekade>
+- **3** T3 12-25 13:58 kontan_investasi: Saham Semikonduktor Tekan Nikkei, Advantest hingga SoftBank Berguguran (pasar) <https://investasi.kontan.co.id/news/saham-semikonduktor-tekan-nikkei-advantest-hingga-softbank-berguguran>
