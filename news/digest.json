@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-27T21:00+07:00",
+ "generated_for": "2026-12-27T22:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 204,
- "kept": 36,
- "dropped_noise": 9,
+ "scanned": 200,
+ "kept": 34,
+ "dropped_noise": 10,
  "items": [
   {
    "published": "2026-12-27T12:00+07:00",
@@ -40,22 +40,6 @@
    "tickers": [
     "TPIA"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T09:58+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "AUM ETF Emas BEI Tumbuh, Likuiditas dan Edukasi Investor Masih Jadi Tantangan",
-   "link": "https://investasi.kontan.co.id/news/aum-etf-emas-bei-tumbuh-likuiditas-dan-edukasi-investor-masih-jadi-tantangan",
-   "score": 7,
-   "categories": [
-    "kebijakan",
-    "makro",
-    "komoditas"
-   ],
-   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -150,21 +134,6 @@
    "score": 5,
    "categories": [
     "global",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T09:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Saham RI Sepi IPO, Cuma 9 Emiten Melantai Sepanjang 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261225225331-17-797261/bursa-saham-ri-sepi-ipo-cuma-9-emiten-melantai-sepanjang-2026",
-   "score": 5,
-   "categories": [
-    "pasar",
     "korporasi"
    ],
    "tickers": [],
@@ -394,6 +363,34 @@
    "score": 3,
    "categories": [
     "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T08:28+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Reliance Finance Rilis Obligasi Rp 400 Miliar, Tawarkan Bunga Tetap 9,5% per Tahun",
+   "link": "https://keuangan.kontan.co.id/news/reliance-finance-rilis-obligasi-rp-400-miliar-tawarkan-bunga-tetap-95-per-tahun",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T07:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
+   "link": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
+   "score": 3,
+   "categories": [
+    "global"
    ],
    "tickers": [],
    "flags": [],
