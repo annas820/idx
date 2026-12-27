@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-27T22:00+07:00 WIB | jendela 36 jam | dipindai 200, lolos 34, dibuang sebagai noise 10.
+Berita terbaru: 2026-12-28T06:30+07:00 WIB | jendela 36 jam | dipindai 136, lolos 25, dibuang sebagai noise 8.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
@@ -10,12 +10,10 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-27 09:00 cnbc_indonesia_market: MSCI Bikin Geger! Bursa RI Terancam Turun ke Standalone Market (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261226163113-17-797353/msci-bikin-geger-bursa-ri-terancam-turun-ke-standalone-market>
 - **5** T3 12-27 12:38 kontan_keuangan: BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya [BBNI,BBRI] (pasar/emiten) <https://keuangan.kontan.co.id/news/bri-jual-67-saham-bri-danareksa-sekuritas-ke-bni-rp-7705-miliar-ini-tujuannya>
 - **5** T3 12-27 07:43 kontan_keuangan: Saham LIFE Anjlok 37,93% Sebulan, MSIG Life Siapkan Langkah Penuhi Aturan Free Float [LIFE] (pasar/emiten) <https://keuangan.kontan.co.id/news/saham-life-anjlok-3793-sebulan-msig-life-siapkan-langkah-penuhi-aturan-free-float>
-- **5** T3 12-26 14:56 kontan_investasi: Brigit Biofarmaka (OBAT) Lepas 51% Saham Anak Usaha [OBAT] (pasar/emiten) <https://investasi.kontan.co.id/news/brigit-biofarmaka-obat-lepas-51-saham-anak-usaha>
-- **5** T3 12-26 11:05 bloomberg_technoz: Perang Iran, Gubernur Baru The Fed, hingga Rekor IPO Warnai 2026 (global/korporasi) <https://www.bloombergtechnoz.com/detail-news/131660/perang-iran-gubernur-baru-the-fed-hingga-rekor-ipo-warnai-2026>
 - **4** T3 12-27 14:01 bloomberg_technoz: Kuartal III-2026, DSSA Cetak Kenaikan Laba 28% Jadi Setara Rp4 T [DSSA] (korporasi/emiten) <https://www.bloombergtechnoz.com/detail-news/131697/kuartal-iii-2026-dssa-cetak-kenaikan-laba-28-jadi-setara-rp4-t>
-- **4** T3 12-26 16:56 kontan_industri: Sambut Konser BTS, Pertamina Patra Niaga Dukung Pasokan Energi untuk Mobilitas ARMY [ARMY] (emiten; terkonfirmasi, juga di cnbc_indonesia_news) <https://industri.kontan.co.id/news/sambut-konser-bts-pertamina-patra-niaga-dukung-pasokan-energi-untuk-mobilitas-army>
-- **4** T3 12-26 15:00 kontan_investasi: Merger dengan Pertagas Jadi Katalis PGN (PGAS) pada 2027, Simak Rekomendasi Analis [PGAS] (korporasi/emiten) <https://investasi.kontan.co.id/news/merger-dengan-pertagas-jadi-katalis-pgn-pgas-pada-2027-simak-rekomendasi-analis>
-- **4** T3 12-26 14:00 cnbc_indonesia_news: Pertamina Dukung Energi untuk Mobilitas ARMY Sambut Konser BTS [ARMY] (emiten; terkonfirmasi, juga di kontan_industri) <https://www.cnbcindonesia.com/news/20261226135739-4-797323/pertamina-dukung-energi-untuk-mobilitas-army-sambut-konser-bts>
+- **3** T3 12-28 06:30 cnbc_indonesia_news: Potret Chaos "Perang Saudara" di Israel, Tel Aviv Lumpuh (global) <https://www.cnbcindonesia.com/news/20261227202853-7-797528/potret-chaos-perang-saudara-di-israel-tel-aviv-lumpuh>
+- **3** T3 12-28 05:00 bloomberg_technoz: Target IHSG di Pekan Terakhir 2026 (pasar) <https://www.bloombergtechnoz.com/detail-news/131710/target-ihsg-di-pekan-terakhir-2026>
+- **3** T3 12-28 05:00 bloomberg_technoz: Kalender Ekonomi: Pasar Tunggu Sinyal The Fed Jelang Akhir Tahun (global) <https://www.bloombergtechnoz.com/detail-news/131708/kalender-ekonomi-pasar-tunggu-sinyal-the-fed-jelang-akhir-tahun>
 - **3** T3 12-27 19:45 cnbc_indonesia_news: Ini Alasan Iran Tetapkan Angkatan Laut Australia Sebagai Teroris (global) <https://www.cnbcindonesia.com/news/20261227160756-4-797503/ini-alasan-iran-tetapkan-angkatan-laut-australia-sebagai-teroris>
 - **3** T3 12-27 19:30 bloomberg_technoz: OJK Batasi Kegiatan Usaha ke PT Reasuransi Nasional Indonesia (kebijakan) <https://www.bloombergtechnoz.com/detail-news/131707/ojk-batasi-kegiatan-usaha-ke-pt-reasuransi-nasional-indonesia>
 - **3** T3 12-27 19:30 cnbc_indonesia_news: Aturan Baru BPJS Kesehatan: JKN KRIS A-B-C Resmi Berlaku, Ini Iurannya (kebijakan) <https://www.cnbcindonesia.com/news/20261227160204-4-797502/aturan-baru-bpjs-kesehatan-jkn-kris-a-b-c-resmi-berlaku-ini-iurannya>
@@ -29,3 +27,5 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **3** T3 12-27 09:15 bloomberg_technoz: BEI Perpanjang Batas ARB 7% hingga Pertengahan 2027 (kebijakan) <https://www.bloombergtechnoz.com/detail-news/131685/bei-perpanjang-batas-arb-7-hingga-pertengahan-2027>
 - **3** T3 12-27 08:28 kontan_keuangan: Reliance Finance Rilis Obligasi Rp 400 Miliar, Tawarkan Bunga Tetap 9,5% per Tahun (kurs) <https://keuangan.kontan.co.id/news/reliance-finance-rilis-obligasi-rp-400-miliar-tawarkan-bunga-tetap-95-per-tahun>
 - **3** T3 12-27 07:15 cnbc_indonesia_news: Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang (global) <https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang>
+- **3** T3 12-26 20:48 kontan_keuangan: OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting (kebijakan) <https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting>
+- **3** T3 12-26 18:30 cnbc_indonesia_market: Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya (global) <https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya>

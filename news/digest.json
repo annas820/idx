@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-27T22:00+07:00",
+ "generated_for": "2026-12-28T06:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 200,
- "kept": 34,
- "dropped_noise": 10,
+ "scanned": 136,
+ "kept": 25,
+ "dropped_noise": 8,
  "items": [
   {
    "published": "2026-12-27T12:00+07:00",
@@ -109,38 +109,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-26T14:56+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Brigit Biofarmaka (OBAT) Lepas 51% Saham Anak Usaha",
-   "link": "https://investasi.kontan.co.id/news/brigit-biofarmaka-obat-lepas-51-saham-anak-usaha",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "OBAT"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T11:05+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Perang Iran, Gubernur Baru The Fed, hingga Rekor IPO Warnai 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131660/perang-iran-gubernur-baru-the-fed-hingga-rekor-ipo-warnai-2026",
-   "score": 5,
-   "categories": [
-    "global",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-27T14:01+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -158,61 +126,46 @@
    "also_in": []
   },
   {
-   "published": "2026-12-26T16:56+07:00",
-   "source": "kontan_industri",
+   "published": "2026-12-28T06:30+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Sambut Konser BTS, Pertamina Patra Niaga Dukung Pasokan Energi untuk Mobilitas ARMY",
-   "link": "https://industri.kontan.co.id/news/sambut-konser-bts-pertamina-patra-niaga-dukung-pasokan-energi-untuk-mobilitas-army",
-   "score": 4,
+   "title": "Potret Chaos \"Perang Saudara\" di Israel, Tel Aviv Lumpuh",
+   "link": "https://www.cnbcindonesia.com/news/20261227202853-7-797528/potret-chaos-perang-saudara-di-israel-tel-aviv-lumpuh",
+   "score": 3,
    "categories": [
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "ARMY"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-12-26T15:00+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Merger dengan Pertagas Jadi Katalis PGN (PGAS) pada 2027, Simak Rekomendasi Analis",
-   "link": "https://investasi.kontan.co.id/news/merger-dengan-pertagas-jadi-katalis-pgn-pgas-pada-2027-simak-rekomendasi-analis",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "PGAS"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-26T14:00+07:00",
-   "source": "cnbc_indonesia_news",
+   "published": "2026-12-28T05:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Pertamina Dukung Energi untuk Mobilitas ARMY Sambut Konser BTS",
-   "link": "https://www.cnbcindonesia.com/news/20261226135739-4-797323/pertamina-dukung-energi-untuk-mobilitas-army-sambut-konser-bts",
-   "score": 4,
+   "title": "Target IHSG di Pekan Terakhir 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131710/target-ihsg-di-pekan-terakhir-2026",
+   "score": 3,
    "categories": [
-    "emiten"
+    "pasar"
    ],
-   "tickers": [
-    "ARMY"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T05:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kalender Ekonomi: Pasar Tunggu Sinyal The Fed Jelang Akhir Tahun",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131708/kalender-ekonomi-pasar-tunggu-sinyal-the-fed-jelang-akhir-tahun",
+   "score": 3,
+   "categories": [
+    "global"
    ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_industri"
-   ]
+   "tickers": [],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-27T19:45+07:00",
@@ -388,6 +341,34 @@
    "tier": 3,
    "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
    "link": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T20:48+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting",
+   "link": "https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-26T18:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
+   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
    "score": 3,
    "categories": [
     "global"
