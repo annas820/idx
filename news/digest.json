@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-27T13:45+07:00",
+ "generated_for": "2026-12-27T21:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 167,
- "kept": 29,
- "dropped_noise": 6,
+ "scanned": 204,
+ "kept": 36,
+ "dropped_noise": 9,
  "items": [
   {
    "published": "2026-12-27T12:00+07:00",
@@ -54,6 +54,21 @@
     "kebijakan",
     "makro",
     "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T15:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Alasan MI Minta BEI Kaji Ulang Kebijakan Haircut 100% Saham HSC",
+   "link": "https://www.cnbcindonesia.com/market/20261218112358-19-795364/video-alasan-mi-minta-bei-kaji-ulang-kebijakan-haircut-100-saham-hsc",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
@@ -157,18 +172,18 @@
    "also_in": []
   },
   {
-   "published": "2026-12-26T04:23+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-27T14:01+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "10 Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17%",
-   "link": "https://investasi.kontan.co.id/news/10-saham-lq45-per-terendah-tertinggi-23-desember-2026-goto-naik-417",
-   "score": 5,
+   "title": "Kuartal III-2026, DSSA Cetak Kenaikan Laba 28% Jadi Setara Rp4 T",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131697/kuartal-iii-2026-dssa-cetak-kenaikan-laba-28-jadi-setara-rp4-t",
+   "score": 4,
    "categories": [
-    "pasar",
+    "korporasi",
     "emiten"
    ],
    "tickers": [
-    "GOTO"
+    "DSSA"
    ],
    "flags": [],
    "also_in": []
@@ -231,19 +246,114 @@
    ]
   },
   {
-   "published": "2026-12-26T07:43+07:00",
-   "source": "kontan_investasi",
+   "published": "2026-12-27T19:45+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Harga Emas Antam Stagnan di Rp 2.442.000 per Gram pada Sabtu (26/12)",
-   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-stagnan-di-rp-2442000-per-gram-pada-sabtu-2612",
-   "score": 4,
+   "title": "Ini Alasan Iran Tetapkan Angkatan Laut Australia Sebagai Teroris",
+   "link": "https://www.cnbcindonesia.com/news/20261227160756-4-797503/ini-alasan-iran-tetapkan-angkatan-laut-australia-sebagai-teroris",
+   "score": 3,
    "categories": [
-    "komoditas",
-    "emiten"
+    "global"
    ],
-   "tickers": [
-    "ANTM"
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T19:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Batasi Kegiatan Usaha ke PT Reasuransi Nasional Indonesia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131707/ojk-batasi-kegiatan-usaha-ke-pt-reasuransi-nasional-indonesia",
+   "score": 3,
+   "categories": [
+    "kebijakan"
    ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T19:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Aturan Baru BPJS Kesehatan: JKN KRIS A-B-C Resmi Berlaku, Ini Iurannya",
+   "link": "https://www.cnbcindonesia.com/news/20261227160204-4-797502/aturan-baru-bpjs-kesehatan-jkn-kris-a-b-c-resmi-berlaku-ini-iurannya",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T19:10+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Media Asing Soroti Isu RI Beli Sistem Pertahanan S-400 dari Turki",
+   "link": "https://www.cnbcindonesia.com/news/20261227182006-4-797514/media-asing-soroti-isu-ri-beli-sistem-pertahanan-s-400-dari-turki",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T16:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Jakarta Terapkan Tarif Integrasi Transportasi Per 2 Januari 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131694/jakarta-terapkan-tarif-integrasi-transportasi-per-2-januari-2026",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Geliat Bursa RI 2026 Meredup, Transaksi Saham Makin Sepi",
+   "link": "https://www.cnbcindonesia.com/market/20261226195425-17-797414/geliat-bursa-ri-2026-meredup-transaksi-saham-makin-sepi",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T15:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Serangan Rudal Houthi Tewaskan Dua Orang di Riyadh",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131700/serangan-rudal-houthi-tewaskan-dua-orang-di-riyadh",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T14:00+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Prabowo Blak-blakan Sebut Pemimpin Dunia Khawatir Perang Dunia III",
+   "link": "https://www.cnbcindonesia.com/news/20261226050827-4-797265/prabowo-blak-blakan-sebut-pemimpin-dunia-khawatir-perang-dunia-iii",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -284,118 +394,6 @@
    "score": 3,
    "categories": [
     "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T08:28+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Reliance Finance Rilis Obligasi Rp 400 Miliar, Tawarkan Bunga Tetap 9,5% per Tahun",
-   "link": "https://keuangan.kontan.co.id/news/reliance-finance-rilis-obligasi-rp-400-miliar-tawarkan-bunga-tetap-95-per-tahun",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T07:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
-   "link": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T20:48+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting",
-   "link": "https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T18:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
-   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T17:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Jasa Titip Barang Konser BTS Patok Tarif hingga Rp50.000",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131677/jasa-titip-barang-konser-bts-patok-tarif-hingga-rp50-000",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T16:05+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Optimis Pendaftaran Peserta Program Penjaminan Polis Bisa Berjalan Sesuai Target",
-   "link": "https://keuangan.kontan.co.id/news/ojk-optimis-pendaftaran-peserta-program-penjaminan-polis-bisa-berjalan-sesuai-target",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T16:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
-   "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T15:59+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Tarif Transjakarta Jadi Rp 5.000 per 3 Jam Berlaku 2 Januari 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
-   "score": 3,
-   "categories": [
-    "global"
    ],
    "tickers": [],
    "flags": [],
