@@ -1,12 +1,30 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-27T07:15+07:00",
+ "generated_for": "2026-12-27T13:45+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 144,
- "kept": 22,
- "dropped_noise": 5,
+ "scanned": 167,
+ "kept": 29,
+ "dropped_noise": 6,
  "items": [
+  {
+   "published": "2026-12-27T12:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Arah IHSG dan Rupiah 2027 Jika RI \"Selamat\" Dari Penilaian MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261216160135-19-794839/video-arah-ihsg-rupiah-2027-jika-ri-selamat-dari-penilaian-msci",
+   "score": 10,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
   {
    "published": "2026-12-27T07:13+07:00",
    "source": "bloomberg_technoz",
@@ -38,6 +56,56 @@
     "komoditas"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T09:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "MSCI Bikin Geger! Bursa RI Terancam Turun ke Standalone Market",
+   "link": "https://www.cnbcindonesia.com/market/20261226163113-17-797353/msci-bikin-geger-bursa-ri-terancam-turun-ke-standalone-market",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T12:38+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
+   "link": "https://keuangan.kontan.co.id/news/bri-jual-67-saham-bri-danareksa-sekuritas-ke-bni-rp-7705-miliar-ini-tujuannya",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI",
+    "BBRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T07:43+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham LIFE Anjlok 37,93% Sebulan, MSIG Life Siapkan Langkah Penuhi Aturan Free Float",
+   "link": "https://keuangan.kontan.co.id/news/saham-life-anjlok-3793-sebulan-msig-life-siapkan-langkah-penuhi-aturan-free-float",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "LIFE"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -180,6 +248,62 @@
    "also_in": []
   },
   {
+   "published": "2026-12-27T13:00+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "\"Neraka\" di Perbatasan, 2 Negara Muslim Asia Terjebak Perang Berdarah",
+   "link": "https://www.cnbcindonesia.com/news/20261227114003-4-797486/neraka-di-perbatasan-2-negara-muslim-asia-terjebak-perang-berdarah",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T11:00+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "RI Tahan Harga BBM Subsidi di Saat Harga Minyak Dunia Melejit!",
+   "link": "https://www.cnbcindonesia.com/news/20261226123214-4-797305/ri-tahan-harga-bbm-subsidi-di-saat-harga-minyak-dunia-melejit",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T09:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "BEI Perpanjang Batas ARB 7% hingga Pertengahan 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131685/bei-perpanjang-batas-arb-7-hingga-pertengahan-2027",
+   "score": 3,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-27T08:28+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Reliance Finance Rilis Obligasi Rp 400 Miliar, Tawarkan Bunga Tetap 9,5% per Tahun",
+   "link": "https://keuangan.kontan.co.id/news/reliance-finance-rilis-obligasi-rp-400-miliar-tawarkan-bunga-tetap-95-per-tahun",
+   "score": 3,
+   "categories": [
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-27T07:15+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
@@ -272,76 +396,6 @@
    "score": 3,
    "categories": [
     "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T14:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Makin Panas, Kapal Perang AS Diam-Diam Mendekati Pantai Kuba",
-   "link": "https://www.cnbcindonesia.com/news/20261226103742-4-797296/makin-panas-kapal-perang-as-diam-diam-mendekati-pantai-kuba",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T14:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Strategi Sekuritas Saat Bisnis Brokerage Sepi di Tengah Sentimen MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261216160121-19-794832/strategi-sekuritas-saat-bisnis-brokerage-sepi-di-tengah-sentimen-msci",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T10:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Kyiv Diserang Rudal Balistik Tak Lama Usai Gencatan Senjata Natal",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131666/kyiv-diserang-rudal-balistik-tak-lama-usai-gencatan-senjata-natal",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T07:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank",
-   "link": "https://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-25T20:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Menkeu Rilis Aturan: Barang Rampasan Negara Bisa Jadi Modal BUMN",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131656/menkeu-rilis-aturan-barang-rampasan-negara-bisa-jadi-modal-bumn",
-   "score": 3,
-   "categories": [
-    "kebijakan"
    ],
    "tickers": [],
    "flags": [],
