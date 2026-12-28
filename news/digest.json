@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-28T06:30+07:00",
+ "generated_for": "2026-12-28T12:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 136,
- "kept": 25,
- "dropped_noise": 8,
+ "scanned": 197,
+ "kept": 57,
+ "dropped_noise": 5,
  "items": [
   {
    "published": "2026-12-27T12:00+07:00",
@@ -26,6 +26,38 @@
    "also_in": []
   },
   {
+   "published": "2026-12-28T10:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "5 Calon Emiten Siap IPO di BEI, Ada 2 Perusahaan Besar",
+   "link": "https://www.cnbcindonesia.com/market/20261228091008-17-797605/5-calon-emiten-siap-ipo-di-bei-ada-2-perusahaan-besar",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T08:52+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bursa Asia Melemah, Investor Cermati Inflasi dan Risalah The Fed",
+   "link": "https://www.cnbcindonesia.com/market/20261228084947-17-797586/bursa-asia-melemah-investor-cermati-inflasi-dan-risalah-the-fed",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-27T07:13+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -40,6 +72,66 @@
    "tickers": [
     "TPIA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T11:05+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "BEI Selidiki Transaksi Saham 4 Emiten di 2026, Begini Hasilnya",
+   "link": "https://www.cnbcindonesia.com/market/20261228095604-17-797624/bei-selidiki-transaksi-saham-4-emiten-di-2026-begini-hasilnya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T09:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "INDEF: BI Rate Naik 150 Bps, Rupiah Tetap Terlemah di Kawasan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131725/indef-bi-rate-naik-150-bps-rupiah-tetap-terlemah-di-kawasan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T09:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Aturan Baru Terbit! Eksportir Kini Bisa Tukar 100% DHE SDA ke Rupiah",
+   "link": "https://www.cnbcindonesia.com/news/20261228084852-4-797585/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T09:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten dan Sekuritas Kena Sanksi Berjamaah di 2026, Denda Triliunan",
+   "link": "https://www.cnbcindonesia.com/market/20261227231522-17-797551/emiten-sekuritas-kena-sanksi-berjamaah-di-2026-denda-triliunan",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -68,6 +160,38 @@
    "categories": [
     "kebijakan",
     "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T10:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Target Baru Saham ANTM, Bisa Melesat 61%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131731/target-baru-saham-antm-bisa-melesat-61",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T09:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Buru Cuan Jelang Akhir Tahun! Ada 7 Emiten Mau Bagi Dividen",
+   "link": "https://www.cnbcindonesia.com/market/20261228085527-17-797588/buru-cuan-jelang-akhir-tahun-ada-7-emiten-mau-bagi-dividen",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
@@ -109,6 +233,39 @@
    "also_in": []
   },
   {
+   "published": "2026-12-28T08:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Rangkuman Rekomendasi Saham Hari Ini, 28 Desember 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131721/rangkuman-rekomendasi-saham-hari-ini-28-desember-2026",
+   "score": 4,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "petunjuk"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T07:21+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Posisi Harga Emas Antam Usai Libur Natal",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131716/posisi-harga-emas-antam-usai-libur-natal",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-27T14:01+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -126,11 +283,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T06:30+07:00",
+   "published": "2026-12-28T12:50+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Potret Chaos \"Perang Saudara\" di Israel, Tel Aviv Lumpuh",
-   "link": "https://www.cnbcindonesia.com/news/20261227202853-7-797528/potret-chaos-perang-saudara-di-israel-tel-aviv-lumpuh",
+   "title": "51.154 WP Ikut Program Penghapusan Sanksi Pajak, DJP Kumpulkan Rp4,9 T",
+   "link": "https://www.cnbcindonesia.com/news/20261228113716-4-797669/51154-wp-ikut-program-penghapusan-sanksi-pajak-djp-kumpulkan-rp49-t",
    "score": 3,
    "categories": [
     "global"
@@ -140,11 +297,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T05:00+07:00",
+   "published": "2026-12-28T12:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Target IHSG di Pekan Terakhir 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131710/target-ihsg-di-pekan-terakhir-2026",
+   "title": "Saham LQ45 Berguguran di 2026: Saham Prajogo Pangestu Terboncos",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131736/saham-lq45-berguguran-di-2026-saham-prajogo-pangestu-terboncos",
    "score": 3,
    "categories": [
     "pasar"
@@ -154,11 +311,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T05:00+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-28T12:20+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Kalender Ekonomi: Pasar Tunggu Sinyal The Fed Jelang Akhir Tahun",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131708/kalender-ekonomi-pasar-tunggu-sinyal-the-fed-jelang-akhir-tahun",
+   "title": "Video: Saudi Cegat Rudal Houthi, 2 Wanita Tewas dan 24 Orang Terluka",
+   "link": "https://www.cnbcindonesia.com/news/20261228092853-8-797609/video-saudi-cegat-rudal-houthi-2-wanita-tewas-dan-24-orang-terluka",
    "score": 3,
    "categories": [
     "global"
@@ -168,11 +325,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T19:45+07:00",
+   "published": "2026-12-28T12:10+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Ini Alasan Iran Tetapkan Angkatan Laut Australia Sebagai Teroris",
-   "link": "https://www.cnbcindonesia.com/news/20261227160756-4-797503/ini-alasan-iran-tetapkan-angkatan-laut-australia-sebagai-teroris",
+   "title": "Video: Tarif Integrasi Angkutan Umum Jakarta Mulai Berlaku di 2027",
+   "link": "https://www.cnbcindonesia.com/news/20261228092536-8-797607/video-tarif-integrasi-angkutan-umum-jakarta-mulai-berlaku-di-2027",
    "score": 3,
    "categories": [
     "global"
@@ -182,67 +339,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T19:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Batasi Kegiatan Usaha ke PT Reasuransi Nasional Indonesia",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131707/ojk-batasi-kegiatan-usaha-ke-pt-reasuransi-nasional-indonesia",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T19:30+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Aturan Baru BPJS Kesehatan: JKN KRIS A-B-C Resmi Berlaku, Ini Iurannya",
-   "link": "https://www.cnbcindonesia.com/news/20261227160204-4-797502/aturan-baru-bpjs-kesehatan-jkn-kris-a-b-c-resmi-berlaku-ini-iurannya",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T19:10+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Media Asing Soroti Isu RI Beli Sistem Pertahanan S-400 dari Turki",
-   "link": "https://www.cnbcindonesia.com/news/20261227182006-4-797514/media-asing-soroti-isu-ri-beli-sistem-pertahanan-s-400-dari-turki",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T16:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Jakarta Terapkan Tarif Integrasi Transportasi Per 2 Januari 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131694/jakarta-terapkan-tarif-integrasi-transportasi-per-2-januari-2026",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T16:00+07:00",
+   "published": "2026-12-28T12:07+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Geliat Bursa RI 2026 Meredup, Transaksi Saham Makin Sepi",
-   "link": "https://www.cnbcindonesia.com/market/20261226195425-17-797414/geliat-bursa-ri-2026-meredup-transaksi-saham-makin-sepi",
+   "title": "IHSG Sesi I Ditutup Melemah Tipis 0,07% ke 5.185,5",
+   "link": "https://www.cnbcindonesia.com/market/20261228120517-17-797689/ihsg-sesi-i-ditutup-melemah-tipis-007-ke-51855",
    "score": 3,
    "categories": [
     "pasar"
@@ -252,81 +353,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T15:30+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-28T12:03+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Serangan Rudal Houthi Tewaskan Dua Orang di Riyadh",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131700/serangan-rudal-houthi-tewaskan-dua-orang-di-riyadh",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T14:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Prabowo Blak-blakan Sebut Pemimpin Dunia Khawatir Perang Dunia III",
-   "link": "https://www.cnbcindonesia.com/news/20261226050827-4-797265/prabowo-blak-blakan-sebut-pemimpin-dunia-khawatir-perang-dunia-iii",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T13:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "\"Neraka\" di Perbatasan, 2 Negara Muslim Asia Terjebak Perang Berdarah",
-   "link": "https://www.cnbcindonesia.com/news/20261227114003-4-797486/neraka-di-perbatasan-2-negara-muslim-asia-terjebak-perang-berdarah",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T11:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "RI Tahan Harga BBM Subsidi di Saat Harga Minyak Dunia Melejit!",
-   "link": "https://www.cnbcindonesia.com/news/20261226123214-4-797305/ri-tahan-harga-bbm-subsidi-di-saat-harga-minyak-dunia-melejit",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T09:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "BEI Perpanjang Batas ARB 7% hingga Pertengahan 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131685/bei-perpanjang-batas-arb-7-hingga-pertengahan-2027",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T08:28+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Reliance Finance Rilis Obligasi Rp 400 Miliar, Tawarkan Bunga Tetap 9,5% per Tahun",
-   "link": "https://keuangan.kontan.co.id/news/reliance-finance-rilis-obligasi-rp-400-miliar-tawarkan-bunga-tetap-95-per-tahun",
+   "title": "Video; Jelang Tutup Tahun 2026, Rupiah Masih Terjebak di Rp 18.400/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261228113721-19-797666/video-jelang-tutup-tahun-2026-rupiah-masih-terjebak-di-rp-18400-usd",
    "score": 3,
    "categories": [
     "kurs"
@@ -336,11 +367,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T07:15+07:00",
+   "published": "2026-12-28T11:55+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
-   "link": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
+   "title": "Pertamina Temukan Potensi 1 Miliar Barel Minyak, di Sini Lokasinya",
+   "link": "https://www.cnbcindonesia.com/news/20261228103335-4-797647/pertamina-temukan-potensi-1-miliar-barel-minyak-di-sini-lokasinya",
    "score": 3,
    "categories": [
     "global"
@@ -350,28 +381,14 @@
    "also_in": []
   },
   {
-   "published": "2026-12-26T20:48+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Temukan Adanya Tindakan Perilaku Agen yang Lakukan Praktik Twisting",
-   "link": "https://keuangan.kontan.co.id/news/ojk-temukan-adanya-tindakan-perilaku-agen-yang-lakukan-praktik-twisting",
-   "score": 3,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-26T18:30+07:00",
+   "published": "2026-12-28T11:51+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
-   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
+   "title": "Video: Perdagangan Lesu di Akhir Tahun, IHSG Tertahan di 5.100-an",
+   "link": "https://www.cnbcindonesia.com/market/20261228113730-19-797667/video-perdagangan-lesu-di-akhir-tahun-ihsg-tertahan-di-5100-an",
    "score": 3,
    "categories": [
-    "global"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
