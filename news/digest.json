@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-28T12:50+07:00",
+ "generated_for": "2026-12-28T22:38+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 197,
- "kept": 57,
- "dropped_noise": 5,
+ "scanned": 415,
+ "kept": 120,
+ "dropped_noise": 4,
  "items": [
   {
    "published": "2026-12-27T12:00+07:00",
@@ -23,6 +23,22 @@
    "flags": [
     "petunjuk"
    ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T16:59+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Asumsi Harga Minyak di APBN Meleset, Menkeu Ungkap Nasib Subsidi BBM",
+   "link": "https://www.cnbcindonesia.com/news/20261228164955-4-797840/asumsi-harga-minyak-di-apbn-meleset-menkeu-ungkap-nasib-subsidi-bbm",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
    "also_in": []
   },
   {
@@ -58,20 +74,113 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T07:13+07:00",
+   "published": "2026-12-28T19:25+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "TPIA Rampungkan Buyback Saham Lebih Cepat",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131683/tpia-rampungkan-buyback-saham-lebih-cepat",
+   "title": "Harga Jauh di Bawah IPO, CNMA Singgung Soal MSCI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131782/harga-jauh-di-bawah-ipo-cnma-singgung-soal-msci",
    "score": 7,
    "categories": [
-    "pasar",
+    "kebijakan",
     "korporasi",
     "emiten"
    ],
    "tickers": [
-    "TPIA"
+    "CNMA"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T15:12+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Timah dan Persetujuan RKAB Jadi Penentu Prospek Saham TINS pada 2027",
+   "link": "https://investasi.kontan.co.id/news/harga-timah-dan-persetujuan-rkab-jadi-penentu-prospek-saham-tins-pada-2027",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "TINS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T17:27+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Rupiah Tertekan Utang Pemerintah dan Sinyal The Fed, Ini Proyeksinya",
+   "link": "https://investasi.kontan.co.id/news/rupiah-tertekan-utang-pemerintah-dan-sinyal-the-fed-ini-proyeksinya",
+   "score": 6,
+   "categories": [
+    "global",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T17:20+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Tekanan Suku Bunga Global Membayangi Pasar Saham, Dana Asing Keluar Makin Deras?",
+   "link": "https://investasi.kontan.co.id/news/tekanan-suku-bunga-global-membayangi-pasar-saham-dana-asing-keluar-makin-deras",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T16:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Aturan Baru DHE SDA Terbit, Pemerintah Pede Rupiah Bakal Perkasa",
+   "link": "https://www.cnbcindonesia.com/news/20261228150425-4-797772/aturan-baru-dhe-sda-terbit-pemerintah-pede-rupiah-bakal-perkasa",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T15:00+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Aturan Baru Terbit! Eksportir Kini  Bisa Tukar 100% DHE SDA ke Rupiah",
+   "link": "https://www.cnbcindonesia.com/news/20261228114838-8-797684/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T13:18+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Tekanan Jual Akhir Tahun, Profit Taking Hantui IHSG dan Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261228130856-19-797726/video-tekanan-jual-akhir-tahun-profit-taking-hantui-ihsg-rupiah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -151,43 +260,132 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T09:00+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-28T19:34+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "MSCI Bikin Geger! Bursa RI Terancam Turun ke Standalone Market",
-   "link": "https://www.cnbcindonesia.com/market/20261226163113-17-797353/msci-bikin-geger-bursa-ri-terancam-turun-ke-standalone-market",
-   "score": 6,
+   "title": "OJK Beri Izin Usaha PT Reasuransi Nusantara Makmur Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-pt-reasuransi-nusantara-makmur-syariah",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "kebijakan"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
   },
   {
-   "published": "2026-12-28T10:40+07:00",
+   "published": "2026-12-28T19:15+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Target Baru Saham ANTM, Bisa Melesat 61%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131731/target-baru-saham-antm-bisa-melesat-61",
+   "title": "Upaya Pemenuhan Free Float KIAS Terkendala Kasus BLBI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131781/upaya-pemenuhan-free-float-kias-terkendala-kasus-blbi",
    "score": 5,
    "categories": [
     "pasar",
     "emiten"
    ],
    "tickers": [
-    "ANTM"
+    "KIAS"
    ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-28T09:40+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-28T18:45+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Buru Cuan Jelang Akhir Tahun! Ada 7 Emiten Mau Bagi Dividen",
-   "link": "https://www.cnbcindonesia.com/market/20261228085527-17-797588/buru-cuan-jelang-akhir-tahun-ada-7-emiten-mau-bagi-dividen",
+   "title": "Biaya Ekspor Satu Pintu Berpotensi Gerus Margin Emiten Batubara, Cek Rekomendasinya",
+   "link": "https://investasi.kontan.co.id/news/biaya-ekspor-satu-pintu-berpotensi-gerus-margin-emiten-batubara-cek-rekomendasinya",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T18:32+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
+   "link": "https://keuangan.kontan.co.id/news/asing-borong-saham-bbca-dan-bmri-bbri-justru-dilepas-pada-sesi-ii-senin-2812",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T18:28+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Target Pendapatan Dana Brata Melonjak 169% di 2027, Begini Prospek Saham TEBE",
+   "link": "https://investasi.kontan.co.id/news/target-pendapatan-dana-brata-melonjak-169-di-2027-begini-prospek-saham-tebe",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "TEBE"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T17:36+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Banks Sideways Jelang Akhir 2026, Simak Prospek BBCA, BBNI, BBRI & BMRI",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-sideways-jelang-akhir-2026-simak-prospek-bbca-bbni-bbri-bmri",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBNI",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T17:25+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Impor Minyak RI Diproyeksi Turun Hingga 85 Juta Barel di Tahun 2030",
+   "link": "https://www.cnbcindonesia.com/news/20261228155913-4-797803/impor-minyak-ri-diproyeksi-turun-hingga-85-juta-barel-di-tahun-2030",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-28T17:11+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Daerah Ramai-Ramai Bidik IPO, Tapi Jalan Menuju Bursa Ternyata Tak Mudah",
+   "link": "https://keuangan.kontan.co.id/news/bank-daerah-ramai-ramai-bidik-ipo-tapi-jalan-menuju-bursa-ternyata-tak-mudah",
    "score": 5,
    "categories": [
     "pasar",
@@ -198,201 +396,22 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T12:38+07:00",
+   "published": "2026-12-28T17:09+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
-   "link": "https://keuangan.kontan.co.id/news/bri-jual-67-saham-bri-danareksa-sekuritas-ke-bni-rp-7705-miliar-ini-tujuannya",
+   "title": "OJK Beri Izin Usaha Reasuransi Syariah kepada Marein Reasuransi Syariah",
+   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-reasuransi-syariah-kepada-marein-reasuransi-syariah",
    "score": 5,
    "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI",
-    "BBRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T07:43+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham LIFE Anjlok 37,93% Sebulan, MSIG Life Siapkan Langkah Penuhi Aturan Free Float",
-   "link": "https://keuangan.kontan.co.id/news/saham-life-anjlok-3793-sebulan-msig-life-siapkan-langkah-penuhi-aturan-free-float",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "LIFE"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T08:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Rangkuman Rekomendasi Saham Hari Ini, 28 Desember 2026",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131721/rangkuman-rekomendasi-saham-hari-ini-28-desember-2026",
-   "score": 4,
-   "categories": [
-    "pasar"
+    "kebijakan"
    ],
    "tickers": [],
    "flags": [
-    "petunjuk"
+    "terkonfirmasi"
    ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T07:21+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Posisi Harga Emas Antam Usai Libur Natal",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131716/posisi-harga-emas-antam-usai-libur-natal",
-   "score": 4,
-   "categories": [
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-27T14:01+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Kuartal III-2026, DSSA Cetak Kenaikan Laba 28% Jadi Setara Rp4 T",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131697/kuartal-iii-2026-dssa-cetak-kenaikan-laba-28-jadi-setara-rp4-t",
-   "score": 4,
-   "categories": [
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:50+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "51.154 WP Ikut Program Penghapusan Sanksi Pajak, DJP Kumpulkan Rp4,9 T",
-   "link": "https://www.cnbcindonesia.com/news/20261228113716-4-797669/51154-wp-ikut-program-penghapusan-sanksi-pajak-djp-kumpulkan-rp49-t",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Saham LQ45 Berguguran di 2026: Saham Prajogo Pangestu Terboncos",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131736/saham-lq45-berguguran-di-2026-saham-prajogo-pangestu-terboncos",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:20+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Saudi Cegat Rudal Houthi, 2 Wanita Tewas dan 24 Orang Terluka",
-   "link": "https://www.cnbcindonesia.com/news/20261228092853-8-797609/video-saudi-cegat-rudal-houthi-2-wanita-tewas-dan-24-orang-terluka",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:10+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Tarif Integrasi Angkutan Umum Jakarta Mulai Berlaku di 2027",
-   "link": "https://www.cnbcindonesia.com/news/20261228092536-8-797607/video-tarif-integrasi-angkutan-umum-jakarta-mulai-berlaku-di-2027",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:07+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "IHSG Sesi I Ditutup Melemah Tipis 0,07% ke 5.185,5",
-   "link": "https://www.cnbcindonesia.com/market/20261228120517-17-797689/ihsg-sesi-i-ditutup-melemah-tipis-007-ke-51855",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T12:03+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video; Jelang Tutup Tahun 2026, Rupiah Masih Terjebak di Rp 18.400/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261228113721-19-797666/video-jelang-tutup-tahun-2026-rupiah-masih-terjebak-di-rp-18400-usd",
-   "score": 3,
-   "categories": [
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T11:55+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Pertamina Temukan Potensi 1 Miliar Barel Minyak, di Sini Lokasinya",
-   "link": "https://www.cnbcindonesia.com/news/20261228103335-4-797647/pertamina-temukan-potensi-1-miliar-barel-minyak-di-sini-lokasinya",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T11:51+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Perdagangan Lesu di Akhir Tahun, IHSG Tertahan di 5.100-an",
-   "link": "https://www.cnbcindonesia.com/market/20261228113730-19-797667/video-perdagangan-lesu-di-akhir-tahun-ihsg-tertahan-di-5100-an",
-   "score": 3,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
   }
  ],
  "watchlist_hits": []
