@@ -1,0 +1,283 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-28T20:56:35Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Dividen Interim BMRI Rp18,20 Triliun, Kredit Tumbuh 15,3% hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/dividen-bmri-rp1820-triliun-kredit-tumbuh-153-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T20:48:11+07:00",
+        "summary": "Bank Mandiri bagikan dividen interim Rp 18,20 triliun, sementara penyaluran kredit mencapai Rp 1.674 triliun dengan NPL gross turun menjadi 0,94%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.3333333333333333,
+        "positive_terms": [
+          "tumbuh",
+          "dividen"
+        ],
+        "negative_terms": [
+          "turun"
+        ]
+      },
+      {
+        "title": "PT SMI Kucurkan Rp 186,57 Miliar untuk Ekspansi Dua RSUD di Jember",
+        "url": "https://keuangan.kontan.co.id/news/pt-smi-kucurkan-rp-18657-miliar-untuk-ekspansi-dua-rsud-di-jember",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T20:40:22+07:00",
+        "summary": "Dari total pembiayaan tersebut, sebesar Rp 130 miliar dialokasikan untuk RSD dr. Soebandi dan Rp 56,57 miliar untuk RSD Balung",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Iran \"Gadaikan\" Ekonomi, Gelontorkan 13% Anggaran Negara untuk Militer",
+        "url": "https://www.cnbcindonesia.com/research/20261228154747-128-797794/iran-gadaikan-ekonomi-gelontorkan-13-anggaran-negara-untuk-militer",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-28T20:10:19+07:00",
+        "summary": "Iran berencana mengalokasikan 12,9% anggaran publiknya untuk pertahanan pada 2027, meski ekspor minyak terhambat",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kebijakan Pajak Mobil Listrik Berubah, Bagaimana Dampaknya bagi Multifinance?",
+        "url": "https://keuangan.kontan.co.id/news/kebijakan-pajak-mobil-listrik-berubah-bagaimana-dampaknya-bagi-multifinance",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T19:43:15+07:00",
+        "summary": "Insentif pajak mobil listrik pada 2027 bergantung pada pemda. CNAF menilai perubahan kebijakan ini menjadi tantangan multifinance.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Trump Sebut Musuh Paling Berbahaya AS, Bukan China-Rusia Tapi The Fed",
+        "url": "https://www.cnbcindonesia.com/market/20261228162209-17-797814/trump-sebut-musuh-paling-berbahaya-as-bukan-china-rusia-tapi-the-fed",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-28T19:40:00+07:00",
+        "summary": "Presiden Trump menyebut Federal Reserve sebagai \"musuh paling berbahaya\" bagi AS, mendesak penurunan suku bunga untuk mendukung ekonomi yang tertekan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "tertekan",
+          "penurunan"
+        ]
+      },
+      {
+        "title": "OJK Beri Izin Usaha PT Reasuransi Nusantara Makmur Syariah",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-pt-reasuransi-nusantara-makmur-syariah",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T19:34:52+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) memberikan izin usaha di bidang reasuransi dengan prinsip syariah kepada PT Reasuransi Nusantara Makmur Syariah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Fakta Menyedihkan! Banyak Pekerja RI Gak Dapat Hak Cuti - THR",
+        "url": "https://www.cnbcindonesia.com/research/20261228161728-128-797812/fakta-menyedihkan-banyak-pekerja-ri-gak-dapat-hak-cuti--thr",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-28T19:30:33+07:00",
+        "summary": "Setiap pekerja berhak mendapatkan perlindungan dari eksploitasi dan diskriminasi dalam hubungan kerja.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Cabut Izin Usaha China Life Insurance Indonesia",
+        "url": "https://keuangan.kontan.co.id/news/ojk-cabut-izin-usaha-china-life-insurance-indonesia",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T19:15:21+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mencabut izin usaha PT China Life Insurance Indonesia setelah perusahaan menyelesaikan seluruh kewajibannya",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Asuransi Bintang (ASBI) Catat Aset Rp 1,02 Triliun hingga November 2026",
+        "url": "https://keuangan.kontan.co.id/news/asuransi-bintang-asbi-catat-aset-rp-102-triliun-hingga-november-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T18:55:54+07:00",
+        "summary": "Asuransi Bintang (ASBI) mencatat aset Rp 1,02 triliun hingga November 2026, didukung langkah perbaikan likuiditas dan permodalan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Google, Apple - Facebook Kehilangan Takhta, Ini Raja Baru Wall Street!",
+        "url": "https://www.cnbcindonesia.com/research/20261228143418-128-797758/google-apple--facebook-kehilangan-takhta-ini-raja-baru-wall-street",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-28T18:40:07+07:00",
+        "summary": "Kepemimpinan pasar saham AS 2026 bergeser, dengan reli menyebar ke sektor bioteknologi dan AI",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
+        "url": "https://keuangan.kontan.co.id/news/asing-borong-saham-bbca-dan-bmri-bbri-justru-dilepas-pada-sesi-ii-senin-2812",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T18:32:43+07:00",
+        "summary": "Asing memborong saham BBCA dan BMRI pada sesi II perdagangan 28 Desember 2026, sementara BBRI justru mencatatkan net sell.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "sell"
+        ]
+      },
+      {
+        "title": "QNB Indonesia Minta Pemegang Saham Warkat Konversi ke Scripless, Ini Batas Waktunya",
+        "url": "https://keuangan.kontan.co.id/news/qnb-indonesia-minta-pemegang-saham-warkat-konversi-ke-scripless-ini-batas-waktunya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T18:17:08+07:00",
+        "summary": "Mengacu pada POJK No 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Sebanyak 20 BPR/BPRS Tutup Sepanjang 2026, Tekanan Diprediksi Masih Berlanjut",
+        "url": "https://keuangan.kontan.co.id/news/sebanyak-20-bprbprs-tutup-sepanjang-2026-tekanan-diprediksi-masih-berlanjut",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T18:10:29+07:00",
+        "summary": "Otoritas Jasa Keuangan (OJK) mencabut izin 20 Bank Perekonomian Rakyat (BPR) dan BPR Syariah (BPRS) di 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Daftar Terbaru Nama Mata Uang Semua Negara di Dunia",
+        "url": "https://www.cnbcindonesia.com/research/20261228163141-128-797834/daftar-terbaru-nama-mata-uang-semua-negara-di-dunia",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-28T18:10:00+07:00",
+        "summary": "Mata uang berfungsi sebagai alat pembayaran dalam ekonomi global. Artikel ini membahas berbagai mata uang, perubahan kebijakan, dan standar kode ISO 4217.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dibayangi Jatuh Tempo, Penerbitan Surat Utang 2027 Diramal Rp170 T",
+        "url": "https://www.cnbcindonesia.com/market/20261228165340-17-797841/dibayangi-jatuh-tempo-penerbitan-surat-utang-2027-diramal-rp170-t",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-28T18:05:40+07:00",
+        "summary": "Pefindo memproyeksikan penerbitan surat utang korporasi baru mencapai Rp170,23 triliun pada 2027, meski dihadapkan pada tantangan kenaikan yield dan persaingan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "kenaikan"
+        ],
+        "negative_terms": [
+          "jatuh"
+        ]
+      },
+      {
+        "title": "BNI Perkuat Layanan Wealth Management, Siapkan Fasilitas Eksklusif saat Nataru",
+        "url": "https://keuangan.kontan.co.id/news/bni-perkuat-layanan-wealth-management-siapkan-fasilitas-eksklusif-saat-nataru",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T18:03:13+07:00",
+        "summary": "BNI memperkuat layanan wealth management melalui BNI Emerald dan BNI Private dengan fasilitas perjalanan eksklusif selama libur Nataru.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Adhi Karya Rombak Direksi dan Komisaris, Ini Jajaran Terbarunya",
+        "url": "https://www.cnbcindonesia.com/market/20261228174419-17-797863/adhi-karya-rombak-direksi-dan-komisaris-ini-jajaran-terbarunya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-28T17:47:09+07:00",
+        "summary": "PT Adhi Karya (Persero) Tbk. umumkan susunan dewan komisaris dan direksi baru setelah RUPSLB.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: RKAB Tambang Dipangkas, Industri Alat Berat Incar Perkebunan",
+        "url": "https://www.cnbcindonesia.com/market/20261228170303-19-797847/video-rkab-tambang-dipangkas-industri-alat-berat-incar-perkebunan",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-28T17:42:25+07:00",
+        "summary": "Terdampak Pemangkasa RKAB Tambang, Industri Alat Berat Incar Perkebunan - Konstruksi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Pegadaian dan POGI Perkuat Kesehatan Ibu dan Finansial Keluarga",
+        "url": "https://keuangan.kontan.co.id/news/pegadaian-dan-pogi-perkuat-kesehatan-ibu-dan-finansial-keluarga",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T17:39:08+07:00",
+        "summary": "Keluarga sejahtera berawal dari ibu yang sehat dan keuangan terencana. Melalui SPRIN CARE 2026, Pegadaian dan POGI memperkuat kedua fondasi itu",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Central Asia",
+        "url": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-central-asia",
+        "source": "kontan/keuangan",
+        "published": "2026-12-28T17:36:42+07:00",
+        "summary": "OJK resmi memberikan izin usaha di bidang asuransi umum dengan prinsip syariah kepada PT Asuransi Umum Asuransi Central Asia Syariah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}
