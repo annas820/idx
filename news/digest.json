@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-29T07:50+07:00",
+ "generated_for": "2026-12-29T15:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 375,
- "kept": 118,
- "dropped_noise": 2,
+ "scanned": 540,
+ "kept": 168,
+ "dropped_noise": 12,
  "items": [
+  {
+   "published": "2026-12-29T12:43+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Bidik Pengembangan Stablecoin Rupiah Rampung Kuartal I-2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131829/ojk-bidik-pengembangan-stablecoin-rupiah-rampung-kuartal-i-2027",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "kurs",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-28T16:59+07:00",
    "source": "cnbc_indonesia_news",
@@ -56,6 +72,43 @@
    "also_in": []
   },
   {
+   "published": "2026-12-29T13:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "RI Diproyeksi Impor Minyak Mentah 131 Juta Barel pada 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131832/ri-diproyeksi-impor-minyak-mentah-131-juta-barel-pada-2027",
+   "score": 7,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-29T09:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap",
+   "link": "https://www.cnbcindonesia.com/market/20261229085926-17-797952/emiten-grup-djarum--ibst--delisting-dari-bursa-ri-alasannya-terungkap",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "IBST"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-28T19:25+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -74,6 +127,25 @@
    "also_in": []
   },
   {
+   "published": "2026-12-28T17:25+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Impor Minyak RI Diproyeksi Turun Hingga 85 Juta Barel di Tahun 2030",
+   "link": "https://www.cnbcindonesia.com/news/20261228155913-4-797803/impor-minyak-ri-diproyeksi-turun-hingga-85-juta-barel-di-tahun-2030",
+   "score": 7,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
    "published": "2026-12-28T15:12+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -88,6 +160,66 @@
    "tickers": [
     "TINS"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T14:27+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "IHSG Merosot 1% Lebih, Imbas Aturan Baru Tambang?",
+   "link": "https://www.cnbcindonesia.com/market/20261229142042-17-798119/ihsg-merosot-1-lebih-imbas-aturan-baru-tambang",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T13:40+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Aturan Baru OJK, Bank Bisa Jual Produk Terstruktur Saham-Komoditas",
+   "link": "https://www.cnbcindonesia.com/market/20261229132642-17-798098/aturan-baru-ojk-bank-bisa-jual-produk-terstruktur-saham-komoditas",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T11:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: IHSG Anjlok Lebih 1% dan Rupiah Masih di Rp 18.400-an per USD",
+   "link": "https://www.cnbcindonesia.com/market/20261229112637-19-798028/video-ihsg-anjlok-lebih-1-rupiah-masih-di-rp-18400-an-per-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T08:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Gerak IHSG Dibayangi Nilai Tukar Rupiah dan Risiko Geopolitik",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131805/gerak-ihsg-dibayangi-nilai-tukar-rupiah-dan-risiko-geopolitik",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -227,153 +359,14 @@
    "also_in": []
   },
   {
-   "published": "2026-12-29T06:00+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BNI Alihkan Piutang Anak Usaha Dafam Property (DFAM) ke Pemegang Saham",
-   "link": "https://keuangan.kontan.co.id/news/bni-alihkan-piutang-anak-usaha-dafam-property-dfam-ke-pemegang-saham",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI",
-    "DFAM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T19:34+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Beri Izin Usaha PT Reasuransi Nusantara Makmur Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-pt-reasuransi-nusantara-makmur-syariah",
-   "score": 5,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-28T19:15+07:00",
+   "published": "2026-12-29T14:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Upaya Pemenuhan Free Float KIAS Terkendala Kasus BLBI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131781/upaya-pemenuhan-free-float-kias-terkendala-kasus-blbi",
+   "title": "Pefindo Nyatakan Perumnas Berstatus Gagal Bayar",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131854/pefindo-nyatakan-perumnas-berstatus-gagal-bayar",
    "score": 5,
    "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "KIAS"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T18:45+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Biaya Ekspor Satu Pintu Berpotensi Gerus Margin Emiten Batubara, Cek Rekomendasinya",
-   "link": "https://investasi.kontan.co.id/news/biaya-ekspor-satu-pintu-berpotensi-gerus-margin-emiten-batubara-cek-rekomendasinya",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T18:32+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
-   "link": "https://keuangan.kontan.co.id/news/asing-borong-saham-bbca-dan-bmri-bbri-justru-dilepas-pada-sesi-ii-senin-2812",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T18:28+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Target Pendapatan Dana Brata Melonjak 169% di 2027, Begini Prospek Saham TEBE",
-   "link": "https://investasi.kontan.co.id/news/target-pendapatan-dana-brata-melonjak-169-di-2027-begini-prospek-saham-tebe",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "TEBE"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T17:36+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Banks Sideways Jelang Akhir 2026, Simak Prospek BBCA, BBNI, BBRI & BMRI",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-sideways-jelang-akhir-2026-simak-prospek-bbca-bbni-bbri-bmri",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBNI",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T17:25+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Impor Minyak RI Diproyeksi Turun Hingga 85 Juta Barel di Tahun 2030",
-   "link": "https://www.cnbcindonesia.com/news/20261228155913-4-797803/impor-minyak-ri-diproyeksi-turun-hingga-85-juta-barel-di-tahun-2030",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T17:11+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Daerah Ramai-Ramai Bidik IPO, Tapi Jalan Menuju Bursa Ternyata Tak Mudah",
-   "link": "https://keuangan.kontan.co.id/news/bank-daerah-ramai-ramai-bidik-ipo-tapi-jalan-menuju-bursa-ternyata-tak-mudah",
-   "score": 5,
-   "categories": [
-    "pasar",
+    "kredit",
     "korporasi"
    ],
    "tickers": [],
@@ -381,40 +374,38 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T17:09+07:00",
+   "published": "2026-12-29T13:40+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
-   "title": "OJK Beri Izin Usaha Reasuransi Syariah kepada Marein Reasuransi Syariah",
-   "link": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-reasuransi-syariah-kepada-marein-reasuransi-syariah",
+   "title": "Bank Mandiri Akan Bayar Kupon Obligasi Berkelanjutan Tahap I 2025 Pada Maret 2027",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-terbitkan-obligasi-keberlanjutan-rp-5-triliun-tawarkan-kupon-595",
    "score": 5,
    "categories": [
-    "kebijakan"
+    "kurs",
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
+   "tickers": [
+    "BMRI"
    ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-12-28T16:49+07:00",
+   "published": "2026-12-29T12:30+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Beri Izin Usaha 2 Reasuransi Syariah jelang Tutup Tahun",
-   "link": "https://www.cnbcindonesia.com/market/20261228164815-17-797839/ojk-beri-izin-usaha-2-reasuransi-syariah-jelang-tutup-tahun",
+   "title": "Ekonom Bank Mandiri Ramal BI Rate Bisa Naik ke 6,5% pada 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261229115404-17-798040/ekonom-bank-mandiri-ramal-bi-rate-bisa-naik-ke-65-pada-2027",
    "score": 5,
    "categories": [
-    "kebijakan"
+    "kebijakan",
+    "emiten"
    ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
+   "tickers": [
+    "BMRI"
    ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
+   "flags": [],
+   "also_in": []
   }
  ],
  "watchlist_hits": []
