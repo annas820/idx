@@ -1,10 +1,9 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-28T22:38+07:00 WIB | jendela 36 jam | dipindai 415, lolos 120, dibuang sebagai noise 4.
+Berita terbaru: 2026-12-29T07:50+07:00 WIB | jendela 36 jam | dipindai 375, lolos 118, dibuang sebagai noise 2.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
-- **10** T3 12-27 12:00 cnbc_indonesia_market: Video: Arah IHSG dan Rupiah 2027 Jika RI "Selamat" Dari Penilaian MSCI (kebijakan/pasar/kurs; petunjuk) <https://www.cnbcindonesia.com/market/20261216160135-19-794839/video-arah-ihsg-rupiah-2027-jika-ri-selamat-dari-penilaian-msci>
 - **8** T3 12-28 16:59 cnbc_indonesia_news: Asumsi Harga Minyak di APBN Meleset, Menkeu Ungkap Nasib Subsidi BBM (kebijakan/global/makro) <https://www.cnbcindonesia.com/news/20261228164955-4-797840/asumsi-harga-minyak-di-apbn-meleset-menkeu-ungkap-nasib-subsidi-bbm>
 - **8** T3 12-28 10:10 cnbc_indonesia_market: 5 Calon Emiten Siap IPO di BEI, Ada 2 Perusahaan Besar (kebijakan/pasar/korporasi) <https://www.cnbcindonesia.com/market/20261228091008-17-797605/5-calon-emiten-siap-ipo-di-bei-ada-2-perusahaan-besar>
 - **8** T3 12-28 08:52 cnbc_indonesia_market: Bursa Asia Melemah, Investor Cermati Inflasi dan Risalah The Fed (global/pasar/makro) <https://www.cnbcindonesia.com/market/20261228084947-17-797586/bursa-asia-melemah-investor-cermati-inflasi-dan-risalah-the-fed>
@@ -19,7 +18,7 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-28 09:30 bloomberg_technoz: INDEF: BI Rate Naik 150 Bps, Rupiah Tetap Terlemah di Kawasan (kebijakan/kurs) <https://www.bloombergtechnoz.com/detail-news/131725/indef-bi-rate-naik-150-bps-rupiah-tetap-terlemah-di-kawasan>
 - **6** T3 12-28 09:15 cnbc_indonesia_news: Aturan Baru Terbit! Eksportir Kini Bisa Tukar 100% DHE SDA ke Rupiah (kebijakan/kurs) <https://www.cnbcindonesia.com/news/20261228084852-4-797585/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah>
 - **6** T3 12-28 09:00 cnbc_indonesia_market: Emiten dan Sekuritas Kena Sanksi Berjamaah di 2026, Denda Triliunan (global/pasar) <https://www.cnbcindonesia.com/market/20261227231522-17-797551/emiten-sekuritas-kena-sanksi-berjamaah-di-2026-denda-triliunan>
-- **6** T3 12-27 15:00 cnbc_indonesia_market: Video: Alasan MI Minta BEI Kaji Ulang Kebijakan Haircut 100% Saham HSC (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261218112358-19-795364/video-alasan-mi-minta-bei-kaji-ulang-kebijakan-haircut-100-saham-hsc>
+- **5** T3 12-29 06:00 kontan_keuangan: BNI Alihkan Piutang Anak Usaha Dafam Property (DFAM) ke Pemegang Saham [BBNI,DFAM] (pasar/emiten) <https://keuangan.kontan.co.id/news/bni-alihkan-piutang-anak-usaha-dafam-property-dfam-ke-pemegang-saham>
 - **5** T3 12-28 19:34 kontan_keuangan: OJK Beri Izin Usaha PT Reasuransi Nusantara Makmur Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-pt-reasuransi-nusantara-makmur-syariah>
 - **5** T3 12-28 19:15 bloomberg_technoz: Upaya Pemenuhan Free Float KIAS Terkendala Kasus BLBI [KIAS] (pasar/emiten) <https://www.bloombergtechnoz.com/detail-news/131781/upaya-pemenuhan-free-float-kias-terkendala-kasus-blbi>
 - **5** T3 12-28 18:45 kontan_investasi: Biaya Ekspor Satu Pintu Berpotensi Gerus Margin Emiten Batubara, Cek Rekomendasinya (pasar/komoditas) <https://investasi.kontan.co.id/news/biaya-ekspor-satu-pintu-berpotensi-gerus-margin-emiten-batubara-cek-rekomendasinya>
@@ -29,3 +28,4 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **5** T3 12-28 17:25 cnbc_indonesia_news: Impor Minyak RI Diproyeksi Turun Hingga 85 Juta Barel di Tahun 2030 (global/komoditas) <https://www.cnbcindonesia.com/news/20261228155913-4-797803/impor-minyak-ri-diproyeksi-turun-hingga-85-juta-barel-di-tahun-2030>
 - **5** T3 12-28 17:11 kontan_keuangan: Bank Daerah Ramai-Ramai Bidik IPO, Tapi Jalan Menuju Bursa Ternyata Tak Mudah (pasar/korporasi) <https://keuangan.kontan.co.id/news/bank-daerah-ramai-ramai-bidik-ipo-tapi-jalan-menuju-bursa-ternyata-tak-mudah>
 - **5** T3 12-28 17:09 kontan_keuangan: OJK Beri Izin Usaha Reasuransi Syariah kepada Marein Reasuransi Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-reasuransi-syariah-kepada-marein-reasuransi-syariah>
+- **5** T3 12-28 16:49 cnbc_indonesia_market: OJK Beri Izin Usaha 2 Reasuransi Syariah jelang Tutup Tahun (kebijakan; terkonfirmasi, juga di kontan_keuangan) <https://www.cnbcindonesia.com/market/20261228164815-17-797839/ojk-beri-izin-usaha-2-reasuransi-syariah-jelang-tutup-tahun>

@@ -1,30 +1,12 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-28T22:38+07:00",
+ "generated_for": "2026-12-29T07:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 415,
- "kept": 120,
- "dropped_noise": 4,
+ "scanned": 375,
+ "kept": 118,
+ "dropped_noise": 2,
  "items": [
-  {
-   "published": "2026-12-27T12:00+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Arah IHSG dan Rupiah 2027 Jika RI \"Selamat\" Dari Penilaian MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261216160135-19-794839/video-arah-ihsg-rupiah-2027-jika-ri-selamat-dari-penilaian-msci",
-   "score": 10,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [
-    "petunjuk"
-   ],
-   "also_in": []
-  },
   {
    "published": "2026-12-28T16:59+07:00",
    "source": "cnbc_indonesia_news",
@@ -245,17 +227,20 @@
    "also_in": []
   },
   {
-   "published": "2026-12-27T15:00+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-29T06:00+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Video: Alasan MI Minta BEI Kaji Ulang Kebijakan Haircut 100% Saham HSC",
-   "link": "https://www.cnbcindonesia.com/market/20261218112358-19-795364/video-alasan-mi-minta-bei-kaji-ulang-kebijakan-haircut-100-saham-hsc",
-   "score": 6,
+   "title": "BNI Alihkan Piutang Anak Usaha Dafam Property (DFAM) ke Pemegang Saham",
+   "link": "https://keuangan.kontan.co.id/news/bni-alihkan-piutang-anak-usaha-dafam-property-dfam-ke-pemegang-saham",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "pasar",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "BBNI",
+    "DFAM"
+   ],
    "flags": [],
    "also_in": []
   },
@@ -411,6 +396,24 @@
    ],
    "also_in": [
     "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-28T16:49+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Beri Izin Usaha 2 Reasuransi Syariah jelang Tutup Tahun",
+   "link": "https://www.cnbcindonesia.com/market/20261228164815-17-797839/ojk-beri-izin-usaha-2-reasuransi-syariah-jelang-tutup-tahun",
+   "score": 5,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
    ]
   }
  ],
