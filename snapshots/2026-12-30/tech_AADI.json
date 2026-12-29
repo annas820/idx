@@ -1,0 +1,70 @@
+{
+  "schema": "idx.technical.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-29T18:10:54Z",
+  "cached": true,
+  "stale": false,
+  "data": {
+    "symbol": "AADI",
+    "name": "PT Adaro Andalan Indonesia Tbk",
+    "currency": "IDR",
+    "as_of": "2026-12-28T09:00:00+07:00",
+    "period": "1y",
+    "candles_used": 239,
+    "price": 9075.0,
+    "change_pct_1d": 0.2762430939226519,
+    "change_pct_1w": -0.819672131147541,
+    "change_pct_1m": -14.184397163120568,
+    "change_pct_3m": -21.935483870967744,
+    "high_52w": 12925.0,
+    "low_52w": 6750.0,
+    "moving_averages": {
+      "sma20": 9557.5,
+      "sma50": 10149.5,
+      "sma200": 9954.125,
+      "ema20": 9425.486237228659,
+      "ema50": 9952.35811632906,
+      "ema200": 9664.371648129389
+    },
+    "rsi14": 38.24332517300487,
+    "macd": {
+      "line": -353.93824797658453,
+      "signal": -359.2701641126164,
+      "histogram": 5.33191613603185
+    },
+    "bollinger": {
+      "upper": 10917.656241025274,
+      "middle": 9557.5,
+      "lower": 8197.343758974726,
+      "percent_b": 0.32263067085723335,
+      "bandwidth_pct": 28.46259463301645
+    },
+    "atr14": 292.71374592772906,
+    "volume": {
+      "last": 4026700,
+      "avg20": 12604565,
+      "ratio": 0.31946362290170266
+    },
+    "levels": {
+      "support": [
+        8800.0
+      ],
+      "resistance": [
+        9375.0,
+        10850.0,
+        10900.0
+      ]
+    },
+    "trend": "sideways",
+    "signal": {
+      "label": "neutral",
+      "score": 0,
+      "reasons": [
+        "moving averages disagree: no clear trend",
+        "RSI 38 is neutral",
+        "MACD just crossed above its signal line",
+        "price below the 200-day average"
+      ]
+    }
+  }
+}

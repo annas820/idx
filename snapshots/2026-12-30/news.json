@@ -1,0 +1,288 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-29T18:10:26Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Perluasan Produk Terstruktur Buka Peluang Pendapatan Baru bagi Bank",
+        "url": "https://keuangan.kontan.co.id/news/perluasan-produk-terstruktur-buka-peluang-pendapatan-baru-bagi-bank",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T22:45:20+07:00",
+        "summary": "OJK memperluas aset dasar structured product perbankan ke komoditas dan ekuitas. Simak peluang bisnis serta risiko bagi nasabah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Tak Banyak yang Tahu: Kuba Jadi Eksportir Dokter Terbesar di Dunia!",
+        "url": "https://www.cnbcindonesia.com/research/20261229180459-128-798213/tak-banyak-yang-tahu-kuba-jadi-eksportir-dokter-terbesar-di-dunia",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-29T20:10:26+07:00",
+        "summary": "Kuba menyimpan salah satu aset strategis yang jarang dimiliki negara lain, yakni tenaga medis dalam jumlah besar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK-Polda Sumsel Bongkar Penipuan, Duit Korban Rp500 Juta Selamat",
+        "url": "https://www.cnbcindonesia.com/market/20261229195527-17-798234/ojk-polda-sumsel-bongkar-penipuan-duit-korban-rp500-juta-selamat",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T20:05:27+07:00",
+        "summary": "OJK dan Polda Sumsel selamatkan Rp500 juta dana korban penipuan transaksi keuangan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "penipuan"
+        ]
+      },
+      {
+        "title": "Jelang Tenggat Ekuitas Minimum, Victoria Investama Suntik Rp 9,95 Miliar ke VINS",
+        "url": "https://keuangan.kontan.co.id/news/jelang-tenggat-ekuitas-minimum-victoria-investama-suntik-rp-995-miliar-ke-vins",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T19:44:28+07:00",
+        "summary": "VICO suntik modal Rp 9,95 miliar ke VINS melalui private placement tahap II untuk memenuhi ketentuan ekuitas minimum OJK sebesar Rp 250 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bidik Nasabah Kelas Atas, BNI Perluas Fasilitas Wealth Management Saat Nataru",
+        "url": "https://keuangan.kontan.co.id/news/bidik-nasabah-kelas-atas-bni-perluas-fasilitas-wealth-management-saat-nataru",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T19:35:54+07:00",
+        "summary": "Penawaran tersebut mencakup akses ruang tunggu bandara, layanan bantuan perjalanan, hingga keuntungan transaksi kartu kredit",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN Batasi Limit Transaksi Selama Libur Nataru 2026, BI-FAST Rp 100 Juta per Hari",
+        "url": "https://keuangan.kontan.co.id/news/btn-batasi-limit-transaksi-selama-libur-nataru-2026-bi-fast-rp-100-juta-per-hari",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T19:22:38+07:00",
+        "summary": "BTN menurunkan limit transaksi di sejumlah kanal digital selama libur Natal 2026 dan Tahun Baru 2027 untuk menjaga keamanan transaksi nasabah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Cuma 4 Negara Bisa Tembus Klub Sultan US$1 Triliun, Terbaru Korea",
+        "url": "https://www.cnbcindonesia.com/research/20261229170613-128-798194/cuma-4-negara-bisa-tembus-klub-sultan-us-1-triliun-terbaru-korea",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-29T19:20:03+07:00",
+        "summary": "Korea Selatan resmi mencatatkan nilai ekspor tahunan lebih dari US$1 triliun pada November 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham",
+        "url": "https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T19:17:36+07:00",
+        "summary": "Tertuang dalam POJK Nomor 27 Tahun 2026 tentang Penyelenggaraan Structured Product oleh Bank Umum yang diterbitkan pada 29 Desember 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dolar AS Awal Tahun Rp16.000-an Kini Rp18.400, Ini Penyebab Utamanya!",
+        "url": "https://www.cnbcindonesia.com/market/20261229163216-17-798169/dolar-as-awal-tahun-rp16000-an-kini-rp18400-ini-penyebab-utamanya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T18:50:30+07:00",
+        "summary": "Awal tahun dolar AS Rp16.000-an/US$ kini harus memasuki penghujung 2026 dengan berada di kisaran Rp18.400-an/US$.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
+        "url": "https://keuangan.kontan.co.id/news/saham-big-banks-tertekan-sepanjang-2026-valuasi-kian-menarik-dengan-potensi-dividen",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T18:41:01+07:00",
+        "summary": "Saham big banks berpeluang rebound pada 2027 setelah terkoreksi sepanjang 2026, valuasi atraktif dan potensi dividen, meski pemulihan selektif.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.2,
+        "positive_terms": [
+          "rebound",
+          "dividen",
+          "pemulihan"
+        ],
+        "negative_terms": [
+          "terkoreksi",
+          "tertekan"
+        ]
+      },
+      {
+        "title": "2 Bank Tutup di Akhir Tahun, LPS Siapkan Dana Klaim Nasabah Rp17,96 M",
+        "url": "https://www.cnbcindonesia.com/market/20261229164033-17-798171/2-bank-tutup-di-akhir-tahun-lps-siapkan-dana-klaim-nasabah-rp1796-m",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T18:15:33+07:00",
+        "summary": "LPS mulai bayar klaim penjaminan simpanan untuk nasabah dua BPR yang izinnya dicabut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Christian Lesmana Resmi Nahkodai Bank Neo Commerce, Siapkan Lima Strategi Bisnis 2027",
+        "url": "https://keuangan.kontan.co.id/news/christian-lesmana-resmi-nahkodai-bank-neo-commerce-siapkan-lima-strategi-bisnis-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T17:54:54+07:00",
+        "summary": "Bank Neo Commerce (BBYB) memasuki babak baru kepemimpinan setelah Christian Lesmana resmi menjabat sebagai direktur utama. &#8203;",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AS Kehabisan 'Peluru' Minyak? Stok Cadangan Terjun ke Titik Terendah",
+        "url": "https://www.cnbcindonesia.com/research/20261229110222-128-798016/as-kehabisan-peluru-minyak-stok-cadangan-terjun-ke-titik-terendah",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-29T17:35:12+07:00",
+        "summary": "Cadangan minyak strategis AS menyusut menjadi 255,7 juta barel akibat pelepasan stok darurat di tengah perang Timur Tengah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "terendah"
+        ]
+      },
+      {
+        "title": "Hartadinata (HRTA) Kantongi Izin Nasional untuk Bisnis Gadai, GADAIKU Siap Ekspansi",
+        "url": "https://keuangan.kontan.co.id/news/hartadinata-hrta-kantongi-izin-nasional-untuk-bisnis-gadai-gadaiku-siap-ekspansi",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T17:30:01+07:00",
+        "summary": "HRTA memperluas bisnis pergadaian GADAIKU ke seluruh Indonesia setelah mengantongi izin OJK, dengan 153 cabang dan strategi ekspansi nasional.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Tak Cuma PPN Gratis, Pemerintah Dorong Pemda Diskon BPHTB hingga 50%",
+        "url": "https://www.cnbcindonesia.com/market/20261229153620-17-798142/tak-cuma-ppn-gratis-pemerintah-dorong-pemda-diskon-bphtb-hingga-50",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T17:05:16+07:00",
+        "summary": "Pemerintah siapkan insentif pajak untuk pembiayaan perumahan kelas menengah, termasuk PPN 100% dan diskon BPHTB hingga 50%. Program mulai Januari 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Asuransi Bintang (ASBI) Beberkan Enam Langkah Pemulihan Usai Kasus Dugaan Fraud",
+        "url": "https://keuangan.kontan.co.id/news/asuransi-bintang-asbi-beberkan-enam-langkah-pemulihan-usai-kasus-dugaan-fraud",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T17:02:07+07:00",
+        "summary": "Asuransi Bintang menyiapkan enam langkah perbaikan tata kelola & memperkuat likuiditas setelah kasus dugaan fraud melalui dukungan pemegang saham.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "pemulihan"
+        ],
+        "negative_terms": [
+          "fraud"
+        ]
+      },
+      {
+        "title": "OJK Cabut Izin China Life Insurance, Ini Alasannya",
+        "url": "https://www.cnbcindonesia.com/market/20261229151526-17-798139/ojk-cabut-izin-china-life-insurance-ini-alasannya",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T16:55:26+07:00",
+        "summary": "OJK mencabut izin usaha PT China Life Insurance Indonesia setelah penyelesaian kewajiban.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bukan China-Rusia, Trump Sebut The Fed Musuh Paling Berbahaya bagi AS",
+        "url": "https://www.cnbcindonesia.com/research/20261229111910-128-798029/bukan-china-rusia-trump-sebut-the-fed-musuh-paling-berbahaya-bagi-as",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-29T16:46:13+07:00",
+        "summary": "Trump menyebut The Fed sebagai musuh terbesar AS, melebihi China dan Rusia, sembari mendesak penurunan suku bunga acuan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "penurunan"
+        ]
+      },
+      {
+        "title": "Kasus Fraud Pegawai Bank Berulang Sepanjang 2026, Pengawasan Internal Bank Disorot",
+        "url": "https://keuangan.kontan.co.id/news/kasus-fraud-pegawai-bank-berulang-sepanjang-2026-pengawasan-internal-bank-disorot",
+        "source": "kontan/keuangan",
+        "published": "2026-12-29T16:38:00+07:00",
+        "summary": "Fraud perbankan berulang sepanjang 2026 mendorong OJK dan bank memperkuat pengawasan internal, tata kelola, serta perlindungan dana nasabah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "fraud"
+        ]
+      },
+      {
+        "title": "Video: OJK Beri Izin Penerbitan Usaha untuk Generali Syariah",
+        "url": "https://www.cnbcindonesia.com/market/20261229131857-19-798083/video-ojk-beri-izin-penerbitan-usaha-untuk-generali-syariah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-29T16:30:16+07:00",
+        "summary": "OJK Beri Izin Penerbitan Usaha untuk Generali Syariah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

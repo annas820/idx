@@ -1,4 +1,4 @@
-# Buku kedua: PILIHAN CLO Rp1 juta (diskresi, uang bayangan) — data sampai 20261223
+# Buku kedua: PILIHAN CLO Rp1 juta (diskresi, uang bayangan) — data sampai 20261228
 - Modal awal Rp1.000.000; nilai sekarang **Rp1.000.000** (+0.00%); kas Rp1.000.000
 - Posisi terbuka 0, order menunggu 0, transaksi selesai 0 (menang 0)
 - Penurunan terdalam sejak mulai: 0.00%
@@ -18,4 +18,4 @@
 
 ## Perbandingan sejak penutupan 8 Des
 - Pilihan Clo: +0.00%
-- Buku mekanis: -0.42%
+- Buku mekanis: -0.60%
