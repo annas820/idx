@@ -1,10 +1,10 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-29T23:06+07:00",
+ "generated_for": "2026-12-30T05:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 602,
- "kept": 169,
+ "scanned": 429,
+ "kept": 118,
  "dropped_noise": 16,
  "items": [
   {
@@ -18,22 +18,6 @@
     "kebijakan",
     "kurs",
     "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T16:59+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Asumsi Harga Minyak di APBN Meleset, Menkeu Ungkap Nasib Subsidi BBM",
-   "link": "https://www.cnbcindonesia.com/news/20261228164955-4-797840/asumsi-harga-minyak-di-apbn-meleset-menkeu-ungkap-nasib-subsidi-bbm",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "makro"
    ],
    "tickers": [],
    "flags": [],
@@ -95,39 +79,17 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T17:25+07:00",
-   "source": "cnbc_indonesia_news",
+   "published": "2026-12-30T05:25+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Impor Minyak RI Diproyeksi Turun Hingga 85 Juta Barel di Tahun 2030",
-   "link": "https://www.cnbcindonesia.com/news/20261228155913-4-797803/impor-minyak-ri-diproyeksi-turun-hingga-85-juta-barel-di-tahun-2030",
-   "score": 7,
+   "title": "S&P 500 Sinyalkan ‘Death Cross’ di Tengah Aksi Jual Saham AI",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131905/s-p-500-sinyalkan-death-cross-di-tengah-aksi-jual-saham-ai",
+   "score": 6,
    "categories": [
     "global",
-    "komoditas"
+    "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-28T15:12+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Harga Timah dan Persetujuan RKAB Jadi Penentu Prospek Saham TINS pada 2027",
-   "link": "https://investasi.kontan.co.id/news/harga-timah-dan-persetujuan-rkab-jadi-penentu-prospek-saham-tins-pada-2027",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "TINS"
-   ],
    "flags": [],
    "also_in": []
   },
@@ -237,81 +199,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T17:27+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Rupiah Tertekan Utang Pemerintah dan Sinyal The Fed, Ini Proyeksinya",
-   "link": "https://investasi.kontan.co.id/news/rupiah-tertekan-utang-pemerintah-dan-sinyal-the-fed-ini-proyeksinya",
-   "score": 6,
-   "categories": [
-    "global",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T17:20+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Tekanan Suku Bunga Global Membayangi Pasar Saham, Dana Asing Keluar Makin Deras?",
-   "link": "https://investasi.kontan.co.id/news/tekanan-suku-bunga-global-membayangi-pasar-saham-dana-asing-keluar-makin-deras",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T16:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Aturan Baru DHE SDA Terbit, Pemerintah Pede Rupiah Bakal Perkasa",
-   "link": "https://www.cnbcindonesia.com/news/20261228150425-4-797772/aturan-baru-dhe-sda-terbit-pemerintah-pede-rupiah-bakal-perkasa",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T15:00+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Aturan Baru Terbit! Eksportir Kini  Bisa Tukar 100% DHE SDA ke Rupiah",
-   "link": "https://www.cnbcindonesia.com/news/20261228114838-8-797684/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T13:18+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Tekanan Jual Akhir Tahun, Profit Taking Hantui IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261228130856-19-797726/video-tekanan-jual-akhir-tahun-profit-taking-hantui-ihsg-rupiah",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-29T19:26+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -407,6 +294,120 @@
     "korporasi"
    ],
    "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T13:40+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Bank Mandiri Akan Bayar Kupon Obligasi Berkelanjutan Tahap I 2025 Pada Maret 2027",
+   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-terbitkan-obligasi-keberlanjutan-rp-5-triliun-tawarkan-kupon-595",
+   "score": 5,
+   "categories": [
+    "kurs",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T12:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Ekonom Bank Mandiri Ramal BI Rate Bisa Naik ke 6,5% pada 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261229115404-17-798040/ekonom-bank-mandiri-ramal-bi-rate-bisa-naik-ke-65-pada-2027",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T11:41+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Minyak Berpotensi Catat Kenaikan Tahunan Terkuat - Emas Melemah",
+   "link": "https://www.cnbcindonesia.com/market/20261229112636-19-798030/video-minyak-berpotensi-catat-kenaikan-tahunan-terkuat--emas-melemah",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T11:19+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Video: Catatan Ekonom Atas Ekonomi 2026: PDB di Atas 5%-Tekanan Rupiah",
+   "link": "https://www.cnbcindonesia.com/news/20261229104734-8-798004/video-catatan-ekonom-atas-ekonomi-2026-pdb-di-atas-5-tekanan-rupiah",
+   "score": 5,
+   "categories": [
+    "kurs",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T10:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Angkasa Pura dan Incheon Airport Caplok Saham WIKA di Bandara Batam",
+   "link": "https://www.cnbcindonesia.com/market/20261229094909-17-797976/angkasa-pura-dan-incheon-airport-caplok-saham-wika-di-bandara-batam",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "WIKA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T09:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Tarif Ekspor Batu Bara Dkk via PT DSI Dinilai 'Kemahalan'",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131811/tarif-ekspor-batu-bara-dkk-via-pt-dsi-dinilai-kemahalan",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T06:00+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "BNI Alihkan Piutang Anak Usaha Dafam Property (DFAM) ke Pemegang Saham",
+   "link": "https://keuangan.kontan.co.id/news/bni-alihkan-piutang-anak-usaha-dafam-property-dfam-ke-pemegang-saham",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBNI",
+    "DFAM"
+   ],
    "flags": [],
    "also_in": []
   }
