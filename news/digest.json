@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-29T15:00+07:00",
+ "generated_for": "2026-12-29T23:06+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 540,
- "kept": 168,
- "dropped_noise": 12,
+ "scanned": 602,
+ "kept": 169,
+ "dropped_noise": 16,
  "items": [
   {
    "published": "2026-12-29T12:43+07:00",
@@ -33,38 +33,6 @@
    "categories": [
     "kebijakan",
     "global",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T10:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "5 Calon Emiten Siap IPO di BEI, Ada 2 Perusahaan Besar",
-   "link": "https://www.cnbcindonesia.com/market/20261228091008-17-797605/5-calon-emiten-siap-ipo-di-bei-ada-2-perusahaan-besar",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T08:52+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bursa Asia Melemah, Investor Cermati Inflasi dan Risalah The Fed",
-   "link": "https://www.cnbcindonesia.com/market/20261228084947-17-797586/bursa-asia-melemah-investor-cermati-inflasi-dan-risalah-the-fed",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar",
     "makro"
    ],
    "tickers": [],
@@ -160,6 +128,51 @@
    "tickers": [
     "TINS"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T19:17+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham",
+   "link": "https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T16:00+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: 2026, Bursa Saham RI \"Merana Dihantam\" MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261229132002-19-798087/video-2026-bursa-saham-ri-merana-dihantam-msci",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-29T15:44+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Nilai Transaksi Kian Turun, IHSG dan Rupiah Terus Melemah",
+   "link": "https://www.cnbcindonesia.com/market/20261229153541-19-798143/video-nilai-transaksi-kian-turun-ihsg-rupiah-terus-melemah",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -299,60 +312,84 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T11:05+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "BEI Selidiki Transaksi Saham 4 Emiten di 2026, Begini Hasilnya",
-   "link": "https://www.cnbcindonesia.com/market/20261228095604-17-797624/bei-selidiki-transaksi-saham-4-emiten-di-2026-begini-hasilnya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-28T09:30+07:00",
+   "published": "2026-12-29T19:26+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "INDEF: BI Rate Naik 150 Bps, Rupiah Tetap Terlemah di Kawasan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131725/indef-bi-rate-naik-150-bps-rupiah-tetap-terlemah-di-kawasan",
-   "score": 6,
+   "title": "Pertamina Bawa Pulang 2,4 Juta Barel Minyak dari Luar Negeri",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131889/pertamina-bawa-pulang-2-4-juta-barel-minyak-dari-luar-negeri",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "kurs"
+    "global"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2026-12-29T18:41+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-tertekan-sepanjang-2026-valuasi-kian-menarik-dengan-potensi-dividen",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "korporasi"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-28T09:15+07:00",
+   "published": "2026-12-29T18:01+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Aturan Baru Terbit! Eksportir Kini Bisa Tukar 100% DHE SDA ke Rupiah",
-   "link": "https://www.cnbcindonesia.com/news/20261228084852-4-797585/aturan-baru-terbit-eksportir-kini-bisa-tukar-100-dhe-sda-ke-rupiah",
-   "score": 6,
+   "title": "Bawa 2,4 Juta Barel Minyak, Pertamina Optimalkan Aset Luar Negeri",
+   "link": "https://www.cnbcindonesia.com/news/20261229175127-4-798204/bawa-24-juta-barel-minyak-pertamina-optimalkan-aset-luar-negeri",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "kurs"
+    "global"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
   },
   {
-   "published": "2026-12-28T09:00+07:00",
+   "published": "2026-12-29T16:55+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Emiten dan Sekuritas Kena Sanksi Berjamaah di 2026, Denda Triliunan",
-   "link": "https://www.cnbcindonesia.com/market/20261227231522-17-797551/emiten-sekuritas-kena-sanksi-berjamaah-di-2026-denda-triliunan",
-   "score": 6,
+   "title": "OJK Cabut Izin China Life Insurance, Ini Alasannya",
+   "link": "https://www.cnbcindonesia.com/market/20261229151526-17-798139/ojk-cabut-izin-china-life-insurance-ini-alasannya",
+   "score": 5,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
+  {
+   "published": "2026-12-29T15:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "DSI Diusulkan Beri Masa Transisi 2-3 Bulan Tanpa Tarif Ekspor",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131863/dsi-diusulkan-beri-masa-transisi-2-3-bulan-tanpa-tarif-ekspor",
+   "score": 5,
    "categories": [
     "global",
-    "pasar"
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
@@ -370,40 +407,6 @@
     "korporasi"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T13:40+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Mandiri Akan Bayar Kupon Obligasi Berkelanjutan Tahap I 2025 Pada Maret 2027",
-   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-terbitkan-obligasi-keberlanjutan-rp-5-triliun-tawarkan-kupon-595",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T12:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Ekonom Bank Mandiri Ramal BI Rate Bisa Naik ke 6,5% pada 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261229115404-17-798040/ekonom-bank-mandiri-ramal-bi-rate-bisa-naik-ke-65-pada-2027",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
    "flags": [],
    "also_in": []
   }
