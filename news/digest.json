@@ -1,12 +1,67 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-30T10:24+07:00",
+ "generated_for": "2026-12-30T18:40+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 411,
- "kept": 124,
- "dropped_noise": 20,
+ "scanned": 623,
+ "kept": 192,
+ "dropped_noise": 27,
  "items": [
+  {
+   "published": "2026-12-30T16:44+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Sempat Masuk Indeks MSCI, Asing Protes Usai Saham DSSA Rontok",
+   "link": "https://www.cnbcindonesia.com/market/20261230164053-17-798521/sempat-masuk-indeks-msci-asing-protes-usai-saham-dssa-rontok",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T15:04+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Bareskrim dan OJK Ungkap Modus Kejahatan Manipulasi Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261230144625-17-798465/bareskrim-ojk-ungkap-modus-kejahatan-manipulasi-saham-dssa",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T11:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Awasi Ketat MNC Bank, Minta Ini ke Manajemen dan Pemegang Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261230110159-17-798360/ojk-awasi-ketat-mnc-bank-minta-ini-ke-manajemen-pemegang-saham",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_keuangan"
+   ]
+  },
   {
    "published": "2026-12-30T09:30+07:00",
    "source": "bloomberg_technoz",
@@ -34,6 +89,41 @@
     "kebijakan",
     "kurs",
     "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T14:35+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "OJK Awasi Ketat Likuiditas MNC Bank, Minta Manajemen Perkuat Pendanaan",
+   "link": "https://keuangan.kontan.co.id/news/ojk-awasi-ketat-likuiditas-mnc-bank-minta-manajemen-perkuat-pendanaan",
+   "score": 7,
+   "categories": [
+    "kebijakan",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-30T12:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Airlangga Beberkan Impor Migas Defisit US$27,76 M Jadi Beban Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261230111242-17-798364/airlangga-beberkan-impor-migas-defisit-us-2776-m-jadi-beban-rupiah",
+   "score": 7,
+   "categories": [
+    "kurs",
+    "makro",
+    "komoditas"
    ],
    "tickers": [],
    "flags": [],
@@ -73,6 +163,141 @@
    "tickers": [
     "IBST"
    ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T17:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261230170425-19-798524/video-bei-resmi-tutup-perdagangan-bursa-saham-ri-2026",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T15:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Investasi Saham Dikurangi, OJK Minta Asuransi Uji Ketahanan",
+   "link": "https://www.cnbcindonesia.com/market/20261230132954-19-798432/video-investasi-saham-dikurangi-ojk-minta-asuransi-uji-ketahanan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T15:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Kasus Minna Padi, Insider Trading hingga Jual Saham yang Suspensi",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131982/kasus-minna-padi-insider-trading-hingga-jual-saham-yang-suspensi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T15:11+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Akhir Tahun 2026, IHSG Menguat Tipis dan Rupiah Makin Miris",
+   "link": "https://www.cnbcindonesia.com/market/20261230145216-19-798476/video-akhir-tahun-2026-ihsg-menguat-tipis-rupiah-makin-miris",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T14:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Periksa 49 Emiten dan 40 Manajer Investasi di 2026, Ada Apa?",
+   "link": "https://www.cnbcindonesia.com/market/20261230130424-17-798412/ojk-periksa-49-emiten-dan-40-manajer-investasi-di-2026-ada-apa",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T13:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Menkeu Tetapkan Aturan Baru Tarif PNBP Tes Masuk PTN, Bisa Gratis!",
+   "link": "https://www.cnbcindonesia.com/news/20261230111726-4-798368/menkeu-tetapkan-aturan-baru-tarif-pnbp-tes-masuk-ptn-bisa-gratis",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T13:11+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Bos BEI Ungkap Reformasi Bursa 2027 Termasuk Transparansi Saham",
+   "link": "https://www.cnbcindonesia.com/market/20261230123402-19-798395/video-bos-bei-ungkap-reformasi-bursa-2027-termasuk-transparansi-saham",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T12:04+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Perdagangan Akhir 2026, IHSG Labil dan Rupiah Dekati Rp18.500/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261230111313-19-798365/video-perdagangan-akhir-2026-ihsg-labil-rupiah-dekati-rp18500-usd",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T10:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Aturan Baru PNBP: Menkeu Bisa Atur Tarif hingga Blokir Layanan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131925/aturan-baru-pnbp-menkeu-bisa-atur-tarif-hingga-blokir-layanan",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -183,243 +408,6 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-29T14:27+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "IHSG Merosot 1% Lebih, Imbas Aturan Baru Tambang?",
-   "link": "https://www.cnbcindonesia.com/market/20261229142042-17-798119/ihsg-merosot-1-lebih-imbas-aturan-baru-tambang",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T13:40+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Aturan Baru OJK, Bank Bisa Jual Produk Terstruktur Saham-Komoditas",
-   "link": "https://www.cnbcindonesia.com/market/20261229132642-17-798098/aturan-baru-ojk-bank-bisa-jual-produk-terstruktur-saham-komoditas",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T11:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: IHSG Anjlok Lebih 1% dan Rupiah Masih di Rp 18.400-an per USD",
-   "link": "https://www.cnbcindonesia.com/market/20261229112637-19-798028/video-ihsg-anjlok-lebih-1-rupiah-masih-di-rp-18400-an-per-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T08:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Gerak IHSG Dibayangi Nilai Tukar Rupiah dan Risiko Geopolitik",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131805/gerak-ihsg-dibayangi-nilai-tukar-rupiah-dan-risiko-geopolitik",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T10:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Penambang Nilai Tarif 0,5% Ekspor Batu Bara Cs via DSI Tak Adil",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131935/penambang-nilai-tarif-0-5-ekspor-batu-bara-cs-via-dsi-tak-adil",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T09:13+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Hari Terakhir Bursa 2026, IHSG Dibuka Melemah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131923/hari-terakhir-bursa-2026-ihsg-dibuka-melemah",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-30T09:04+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "IHSG Dibuka Melemah 0,10% ke 5.115,2 di Hari Terakhir Perdagangan 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261230084954-17-798297/ihsg-dibuka-melemah-010-ke-51152-di-hari-terakhir-perdagangan-2026",
-   "score": 5,
-   "categories": [
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-30T07:11+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Lakukan Spin Off UUS, ASRM Kantongi Izin OJK untuk PT Asuransi Ramayana Syariah",
-   "link": "https://keuangan.kontan.co.id/news/lakukan-spin-off-uus-asrm-kantongi-izin-ojk-untuk-pt-asuransi-ramayana-syariah",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "ASRM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T06:06+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Bank Berpeluang Menguat pada 2027, Cek Rekomendasi BBRI, BBCA, BMRI, BBNI",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-bank-berpeluang-menguat-pada-2027-cek-rekomendasi-bbri-bbca-bmri-bbni",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBNI",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T06:00+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Banks Berpeluang Bangkit pada 2027, Ini Rekomendasi BBCA, BBRI, BMRI, BBNI",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-berpeluang-bangkit-pada-2027-ini-rekomendasi-bbca-bbri-bmri-bbni",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA",
-    "BBNI",
-    "BBRI",
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T19:26+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pertamina Bawa Pulang 2,4 Juta Barel Minyak dari Luar Negeri",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131889/pertamina-bawa-pulang-2-4-juta-barel-minyak-dari-luar-negeri",
-   "score": 5,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
-  },
-  {
-   "published": "2026-12-29T18:41+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
-   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-tertekan-sepanjang-2026-valuasi-kian-menarik-dengan-potensi-dividen",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T18:01+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bawa 2,4 Juta Barel Minyak, Pertamina Optimalkan Aset Luar Negeri",
-   "link": "https://www.cnbcindonesia.com/news/20261229175127-4-798204/bawa-24-juta-barel-minyak-pertamina-optimalkan-aset-luar-negeri",
-   "score": 5,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "bloomberg_technoz"
-   ]
-  },
-  {
-   "published": "2026-12-29T16:55+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Cabut Izin China Life Insurance, Ini Alasannya",
-   "link": "https://www.cnbcindonesia.com/market/20261229151526-17-798139/ojk-cabut-izin-china-life-insurance-ini-alasannya",
-   "score": 5,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_keuangan"
-   ]
   }
  ],
  "watchlist_hits": []
