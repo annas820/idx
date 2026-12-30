@@ -1,0 +1,287 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-30T22:42:55Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "Ini 4 Wanita Terkaya di Indonesia, Hartanya Bikin Geleng-geleng!",
+        "url": "https://www.cnbcindonesia.com/market/20261230144833-17-798463/ini-4-wanita-terkaya-di-indonesia-hartanya-bikin-geleng-geleng",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T21:55:33+07:00",
+        "summary": "Sejumlah perempuan Indonesia berhasil masuk dalam daftar miliarder dunia versi Forbes.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BMRI Makin Dekat Dengan Nasabah Dengan Apresiasi di Akhir Tahun",
+        "url": "https://www.cnbcindonesia.com/market/20261230213020-17-798587/bmri-makin-dekat-dengan-nasabah-dengan-apresiasi-di-akhir-tahun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T21:35:03+07:00",
+        "summary": "Bank Mandiri menyambut Tahun Baru 2027 dengan apresiasi bagi nasabah melalui Livin' Call dan cendera mata lokal, mendukung UMKM dan pengalaman positif.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "positif",
+          "apresiasi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Ini Deretan Provinsi RI yang Paling Banyak Sumbang Koruptor",
+        "url": "https://www.cnbcindonesia.com/research/20261230175705-128-798562/ini-deretan-provinsi-ri-yang-paling-banyak-sumbang-koruptor",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-30T20:40:01+07:00",
+        "summary": "Kasus korupsi masih menjadi persoalan serius di Indonesia. Data Komisi Pemberantasan Korupsi (KPK)",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "korupsi"
+        ]
+      },
+      {
+        "title": "Gunung Fuji Bisa Bangun Usai 319 Tahun Tertidur, Tokyo Terancam Lumpuh",
+        "url": "https://www.cnbcindonesia.com/research/20261230141738-128-798456/gunung-fuji-bisa-bangun-usai-319-tahun-tertidur-tokyo-terancam-lumpuh",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-30T19:50:02+07:00",
+        "summary": "Erupsi Gunung Fuji berpotensi melumpuhkan aktivitas ekonomi dan infrastruktur vital Tokyo, kawasan metropolitan berpenduduk 37 juta jiwa.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Batas Konversi Saham Warkat 2030, BSWD Ingatkan Risiko Saham Tak Bisa Diperdagangkan",
+        "url": "https://keuangan.kontan.co.id/news/batas-konversi-saham-warkat-2030-bswd-ingatkan-risiko-saham-tak-bisa-diperdagangkan",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T19:30:41+07:00",
+        "summary": "BSWD meminta pemegang saham yang masih memiliki saham dalam bentuk warkat atau surat kolektif saham (SKS) segera mengonversi kepemilikannya",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Prabowo Utus Menko Airlangga Buka Perdagangan Bursa di 2027",
+        "url": "https://www.cnbcindonesia.com/market/20261230191328-17-798563/prabowo-utus-menko-airlangga-buka-perdagangan-bursa-di-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T19:25:28+07:00",
+        "summary": "Presiden Prabowo Subianto absen dalam pembukaan perdagangan bursa. Menko Perekonomian Airlangga Hartarto akan mewakili pemerintah dalam acara tersebut.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA",
+        "url": "https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T19:15:08+07:00",
+        "summary": "OJK mendukung penelusuran kasus manipulasi saham DSSA senilai Rp10,6 triliun. Bareskrim telah menetapkan 18 tersangka dan mengamankan barang bukti.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "PNM Siap Lunasi Dua Surat Utang Jatuh Tempo pada Februari dan Maret 2027",
+        "url": "https://keuangan.kontan.co.id/news/pnm-siap-lunasi-dua-surat-utang-jatuh-tempo-pada-februari-dan-maret-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:53:33+07:00",
+        "summary": "Permodalan Nasional Madani (Persero) atau PNM siap melunasi dua surat utang yang akan jatuh tempo pada Februari dan Maret 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "jatuh"
+        ]
+      },
+      {
+        "title": "Investor RI Wajib Tahu, Ini Jadwal Review Indeks MSCI di 2027",
+        "url": "https://www.cnbcindonesia.com/research/20261230140550-128-798448/investor-ri-wajib-tahu-ini-jadwal-review-indeks-msci-di-2027",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-30T18:50:01+07:00",
+        "summary": "MSCI menetapkan jadwal tinjauan indeks 2027, penting bagi pasar modal Indonesia",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+        "url": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T18:48:06+07:00",
+        "summary": "Bareskrim Polri masih memburu 3 tersangka kasus manipulasi harga saham DSSA.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN Siapkan KPR Subsidi Bunga 6% untuk Kelas Menengah Mulai Januari 2027",
+        "url": "https://keuangan.kontan.co.id/news/btn-siapkan-kpr-subsidi-bunga-6-untuk-kelas-menengah-mulai-januari-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:44:54+07:00",
+        "summary": "BTN siapkan akad perdana KPR subsidi untuk masyarakat berpenghasilan tanggung pada Januari 2027 dengan bunga tetap 6% dan tenor hingga 30 tahun.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Besar Pastikan Permodalan Kuat untuk Topang Ekspansi pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/bank-besar-pastikan-permodalan-kuat-untuk-topang-ekspansi-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:36:11+07:00",
+        "summary": "Sejumlah bank nasional memastikan kesiapan permodalan untuk menopang ekspansi bisnis dan menjalankan penugasan pemerintah sepanjang 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "CNAF Siapkan Strategi Jaga Pertumbuhan Pembiayaan Kendaraan pada 2027",
+        "url": "https://keuangan.kontan.co.id/news/cnaf-siapkan-strategi-jaga-pertumbuhan-pembiayaan-kendaraan-pada-2027",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:30:00+07:00",
+        "summary": "CIMB Niaga Auto Finance (CNAF) melihat peluang bisnis pembiayaan kendaraan masih terbuka pada 2027, meskipun industri otomotif tertekan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [
+          "pertumbuhan"
+        ],
+        "negative_terms": [
+          "tertekan"
+        ]
+      },
+      {
+        "title": "Video: Upaya Pemerintah Pulihkan Kepercayaan Investor Hadapi Isu MSCI",
+        "url": "https://www.cnbcindonesia.com/market/20261230174644-19-798549/video-upaya-pemerintah-pulihkan-kepercayaan-investor-hadapi-isu-msci",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T18:25:13+07:00",
+        "summary": "Bakom dan Upaya Pemerintah Pulihkan Kepercayaan Investor Hadapi Isu MSCI",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12)",
+        "url": "https://keuangan.kontan.co.id/news/asing-net-buy-bbca-bmri-bbri-dan-bris-rp-960-miliar-pada-sesi-ii-rabu-3012",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:22:01+07:00",
+        "summary": "Asing memborong saham BBCA, BMRI, BBRI, dan BRIS pada akhir 2026. BBCA memimpin net buy dengan nilai Rp 514 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "buy"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "5 Anak Muda Ini Masuk Daftar Orang Terkaya Dunia, Ada yang 21 Tahun",
+        "url": "https://www.cnbcindonesia.com/market/20261230125414-17-798409/5-anak-muda-ini-masuk-daftar-orang-terkaya-dunia-ada-yang-21-tahun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T18:20:50+07:00",
+        "summary": "Usia muda bukan penghalang untuk masuk dalam jajaran miliarder dunia.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Modal Inti Rp 6 Triliun, Bank KBMI 1 Pacu Organik Sambil Tunggu Aturan OJK",
+        "url": "https://keuangan.kontan.co.id/news/modal-inti-rp-6-triliun-bank-kbmi-1-pacu-organik-sambil-tunggu-aturan-ojk",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:20:24+07:00",
+        "summary": "Sejumlah bank KBMI 1 memperkuat modal inti secara organik menuju Rp 6 triliun sambil menunggu kepastian aturan konsolidasi perbankan dari OJK.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN dan BSN Telah Salurkan 160.435 Rumah Subsidi di Sepanjang 2026",
+        "url": "https://keuangan.kontan.co.id/news/btn-dan-bsn-telah-salurkan-160435-rumah-subsidi-di-sepanjang-2026",
+        "source": "kontan/keuangan",
+        "published": "2026-12-30T18:06:12+07:00",
+        "summary": "BTN dan BSN menyalurkan 160.435 rumah subsidi sepanjang 2026. Pada 2027, BTN melanjutkan pembiayaan FLPP dan Tapera.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Penampakan IHSG Akhir Tahun 2026 Ditutup Hijau",
+        "url": "https://www.cnbcindonesia.com/market/20261230173433-18-798538/penampakan-ihsg-akhir-tahun-2026-ditutup-hijau",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T17:58:21+07:00",
+        "summary": "IHSG tutup perdagangan terakhir 2026 menguat 0,60% ke level 5.151,49. Bursa Efek Indonesia kembali dibuka pada 4 Januari 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Investor Pasar Modal RI Tembus 35,9 Juta di 2026, Melesat 77%",
+        "url": "https://www.cnbcindonesia.com/market/20261230143814-17-798459/investor-pasar-modal-ri-tembus-359-juta-di-2026-melesat-77",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-30T17:55:14+07:00",
+        "summary": "Kustodian Sentral Efek Indonesia (KSEI) mencatat jumlah investor pasar modal naik 77% sepanjang tahun 2026. Angka ini mencakup 35.927.783 investor.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "melesat"
+        ],
+        "negative_terms": []
+      }
+    ]
+  }
+}
