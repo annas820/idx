@@ -1,12 +1,30 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-30T18:40+07:00",
+ "generated_for": "2026-12-31T05:40+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 623,
- "kept": 192,
- "dropped_noise": 27,
+ "scanned": 421,
+ "kept": 134,
+ "dropped_noise": 12,
  "items": [
+  {
+   "published": "2026-12-30T19:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-30T16:44+07:00",
    "source": "cnbc_indonesia_market",
@@ -79,22 +97,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-29T12:43+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Bidik Pengembangan Stablecoin Rupiah Rampung Kuartal I-2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131829/ojk-bidik-pengembangan-stablecoin-rupiah-rampung-kuartal-i-2027",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "kurs",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-30T14:35+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -130,39 +132,32 @@
    "also_in": []
   },
   {
-   "published": "2026-12-29T13:30+07:00",
+   "published": "2026-12-30T19:20+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "RI Diproyeksi Impor Minyak Mentah 131 Juta Barel pada 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131832/ri-diproyeksi-impor-minyak-mentah-131-juta-barel-pada-2027",
-   "score": 7,
+   "title": "OJK Beber Mekanisme Pengembalian Dana Korban Manipulasi Saham",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132011/ojk-beber-mekanisme-pengembalian-dana-korban-manipulasi-saham",
+   "score": 6,
    "categories": [
-    "global",
-    "komoditas"
+    "kebijakan",
+    "pasar"
    ],
    "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_news"
-   ]
+   "flags": [],
+   "also_in": []
   },
   {
-   "published": "2026-12-29T09:35+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-30T19:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI, Alasannya Terungkap",
-   "link": "https://www.cnbcindonesia.com/market/20261229085926-17-797952/emiten-grup-djarum--ibst--delisting-dari-bursa-ri-alasannya-terungkap",
-   "score": 7,
+   "title": "OJK Sebut Presiden Absen di Pembukaan Perdagangan Bursa 2027",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132009/ojk-sebut-presiden-absen-di-pembukaan-perdagangan-bursa-2027",
+   "score": 6,
    "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
+    "kebijakan",
+    "pasar"
    ],
-   "tickers": [
-    "IBST"
-   ],
+   "tickers": [],
    "flags": [],
    "also_in": []
   },
@@ -380,32 +375,36 @@
    "also_in": []
   },
   {
-   "published": "2026-12-29T16:00+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-30T19:30+07:00",
+   "source": "kontan_keuangan",
    "tier": 3,
-   "title": "Video: 2026, Bursa Saham RI \"Merana Dihantam\" MSCI",
-   "link": "https://www.cnbcindonesia.com/market/20261229132002-19-798087/video-2026-bursa-saham-ri-merana-dihantam-msci",
-   "score": 6,
+   "title": "Batas Konversi Saham Warkat 2030, BSWD Ingatkan Risiko Saham Tak Bisa Diperdagangkan",
+   "link": "https://keuangan.kontan.co.id/news/batas-konversi-saham-warkat-2030-bswd-ingatkan-risiko-saham-tak-bisa-diperdagangkan",
+   "score": 5,
    "categories": [
-    "kebijakan",
-    "pasar"
+    "pasar",
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "BSWD"
+   ],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-29T15:44+07:00",
+   "published": "2026-12-30T18:48+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Video: Nilai Transaksi Kian Turun, IHSG dan Rupiah Terus Melemah",
-   "link": "https://www.cnbcindonesia.com/market/20261229153541-19-798143/video-nilai-transaksi-kian-turun-ihsg-rupiah-terus-melemah",
-   "score": 6,
+   "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+   "score": 5,
    "categories": [
     "pasar",
-    "kurs"
+    "emiten"
    ],
-   "tickers": [],
+   "tickers": [
+    "DSSA"
+   ],
    "flags": [],
    "also_in": []
   }
