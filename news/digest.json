@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-30T05:30+07:00",
+ "generated_for": "2026-12-30T10:24+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 429,
- "kept": 118,
- "dropped_noise": 16,
+ "scanned": 411,
+ "kept": 124,
+ "dropped_noise": 20,
  "items": [
+  {
+   "published": "2026-12-30T09:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Aturan Baru PNBP Bisa Tekan Laba Emiten Lebih dari 40%",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131926/aturan-baru-pnbp-bisa-tekan-laba-emiten-lebih-dari-40",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-29T12:43+07:00",
    "source": "bloomberg_technoz",
@@ -61,19 +77,49 @@
    "also_in": []
   },
   {
-   "published": "2026-12-28T19:25+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2026-12-30T10:15+07:00",
+   "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Harga Jauh di Bawah IPO, CNMA Singgung Soal MSCI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131782/harga-jauh-di-bawah-ipo-cnma-singgung-soal-msci",
-   "score": 7,
+   "title": "Belum Beres Urusan Lapkeu, 2 Saham Kena Gembok BEI",
+   "link": "https://www.cnbcindonesia.com/market/20261230093619-17-798315/belum-beres-urusan-lapkeu-2-saham-kena-gembok-bei",
+   "score": 6,
    "categories": [
     "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T09:40+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Tarif Sudah Diatur PP, Legalitas Aturan Baru PNBP Tambahan Disoal",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131928/tarif-sudah-diatur-pp-legalitas-aturan-baru-pnbp-tambahan-disoal",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T07:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Turun Rp10.000, Buyback Lebih Tajam",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131914/harga-emas-antam-hari-ini-turun-rp10-000-buyback-lebih-tajam",
+   "score": 6,
+   "categories": [
     "korporasi",
+    "komoditas",
     "emiten"
    ],
    "tickers": [
-    "CNMA"
+    "ANTM"
    ],
    "flags": [],
    "also_in": []
@@ -199,6 +245,114 @@
    "also_in": []
   },
   {
+   "published": "2026-12-30T10:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Penambang Nilai Tarif 0,5% Ekspor Batu Bara Cs via DSI Tak Adil",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131935/penambang-nilai-tarif-0-5-ekspor-batu-bara-cs-via-dsi-tak-adil",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T09:13+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Hari Terakhir Bursa 2026, IHSG Dibuka Melemah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/131923/hari-terakhir-bursa-2026-ihsg-dibuka-melemah",
+   "score": 5,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2026-12-30T09:04+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "IHSG Dibuka Melemah 0,10% ke 5.115,2 di Hari Terakhir Perdagangan 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261230084954-17-798297/ihsg-dibuka-melemah-010-ke-51152-di-hari-terakhir-perdagangan-2026",
+   "score": 5,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz"
+   ]
+  },
+  {
+   "published": "2026-12-30T07:11+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Lakukan Spin Off UUS, ASRM Kantongi Izin OJK untuk PT Asuransi Ramayana Syariah",
+   "link": "https://keuangan.kontan.co.id/news/lakukan-spin-off-uus-asrm-kantongi-izin-ojk-untuk-pt-asuransi-ramayana-syariah",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "emiten"
+   ],
+   "tickers": [
+    "ASRM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T06:06+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Bank Berpeluang Menguat pada 2027, Cek Rekomendasi BBRI, BBCA, BMRI, BBNI",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-bank-berpeluang-menguat-pada-2027-cek-rekomendasi-bbri-bbca-bmri-bbni",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBNI",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-30T06:00+07:00",
+   "source": "kontan_keuangan",
+   "tier": 3,
+   "title": "Saham Big Banks Berpeluang Bangkit pada 2027, Ini Rekomendasi BBCA, BBRI, BMRI, BBNI",
+   "link": "https://keuangan.kontan.co.id/news/saham-big-banks-berpeluang-bangkit-pada-2027-ini-rekomendasi-bbca-bbri-bmri-bbni",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA",
+    "BBNI",
+    "BBRI",
+    "BMRI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-29T19:26+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -266,150 +420,6 @@
    "also_in": [
     "kontan_keuangan"
    ]
-  },
-  {
-   "published": "2026-12-29T15:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "DSI Diusulkan Beri Masa Transisi 2-3 Bulan Tanpa Tarif Ekspor",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131863/dsi-diusulkan-beri-masa-transisi-2-3-bulan-tanpa-tarif-ekspor",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T14:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Pefindo Nyatakan Perumnas Berstatus Gagal Bayar",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131854/pefindo-nyatakan-perumnas-berstatus-gagal-bayar",
-   "score": 5,
-   "categories": [
-    "kredit",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T13:40+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Bank Mandiri Akan Bayar Kupon Obligasi Berkelanjutan Tahap I 2025 Pada Maret 2027",
-   "link": "https://keuangan.kontan.co.id/news/bank-mandiri-terbitkan-obligasi-keberlanjutan-rp-5-triliun-tawarkan-kupon-595",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T12:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Ekonom Bank Mandiri Ramal BI Rate Bisa Naik ke 6,5% pada 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261229115404-17-798040/ekonom-bank-mandiri-ramal-bi-rate-bisa-naik-ke-65-pada-2027",
-   "score": 5,
-   "categories": [
-    "kebijakan",
-    "emiten"
-   ],
-   "tickers": [
-    "BMRI"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T11:41+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Minyak Berpotensi Catat Kenaikan Tahunan Terkuat - Emas Melemah",
-   "link": "https://www.cnbcindonesia.com/market/20261229112636-19-798030/video-minyak-berpotensi-catat-kenaikan-tahunan-terkuat--emas-melemah",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T11:19+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Catatan Ekonom Atas Ekonomi 2026: PDB di Atas 5%-Tekanan Rupiah",
-   "link": "https://www.cnbcindonesia.com/news/20261229104734-8-798004/video-catatan-ekonom-atas-ekonomi-2026-pdb-di-atas-5-tekanan-rupiah",
-   "score": 5,
-   "categories": [
-    "kurs",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T10:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Angkasa Pura dan Incheon Airport Caplok Saham WIKA di Bandara Batam",
-   "link": "https://www.cnbcindonesia.com/market/20261229094909-17-797976/angkasa-pura-dan-incheon-airport-caplok-saham-wika-di-bandara-batam",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T09:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tarif Ekspor Batu Bara Dkk via PT DSI Dinilai 'Kemahalan'",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131811/tarif-ekspor-batu-bara-dkk-via-pt-dsi-dinilai-kemahalan",
-   "score": 5,
-   "categories": [
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T06:00+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "BNI Alihkan Piutang Anak Usaha Dafam Property (DFAM) ke Pemegang Saham",
-   "link": "https://keuangan.kontan.co.id/news/bni-alihkan-piutang-anak-usaha-dafam-property-dfam-ke-pemegang-saham",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BBNI",
-    "DFAM"
-   ],
-   "flags": [],
-   "also_in": []
   }
  ],
  "watchlist_hits": []
