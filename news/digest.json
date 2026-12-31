@@ -1,12 +1,28 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-31T05:40+07:00",
+ "generated_for": "2026-12-31T07:55+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 421,
- "kept": 134,
- "dropped_noise": 12,
+ "scanned": 395,
+ "kept": 137,
+ "dropped_noise": 13,
  "items": [
+  {
+   "published": "2026-12-31T06:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-30T19:15+07:00",
    "source": "cnbc_indonesia_market",
@@ -126,6 +142,36 @@
     "kurs",
     "makro",
     "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T06:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Bursa Asia Diprediksi Melemah usai Risalah Hawkish The Fed",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132027/bursa-asia-diprediksi-melemah-usai-risalah-hawkish-the-fed",
+   "score": 6,
+   "categories": [
+    "global",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T06:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Risalah The Fed: Kenaikan Suku Bunga Lanjutan Dinilai Masih Perlu",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132024/risalah-the-fed-kenaikan-suku-bunga-lanjutan-dinilai-masih-perlu",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
    ],
    "tickers": [],
    "flags": [],
@@ -356,55 +402,6 @@
     "pasar"
    ],
    "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-29T19:17+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham",
-   "link": "https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T19:30+07:00",
-   "source": "kontan_keuangan",
-   "tier": 3,
-   "title": "Batas Konversi Saham Warkat 2030, BSWD Ingatkan Risiko Saham Tak Bisa Diperdagangkan",
-   "link": "https://keuangan.kontan.co.id/news/batas-konversi-saham-warkat-2030-bswd-ingatkan-risiko-saham-tak-bisa-diperdagangkan",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "BSWD"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T18:48+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
-   "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
-   "score": 5,
-   "categories": [
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
    "flags": [],
    "also_in": []
   }

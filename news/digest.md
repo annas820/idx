@@ -1,9 +1,10 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2026-12-31T05:40+07:00 WIB | jendela 36 jam | dipindai 421, lolos 134, dibuang sebagai noise 12.
+Berita terbaru: 2026-12-31T07:55+07:00 WIB | jendela 36 jam | dipindai 395, lolos 137, dibuang sebagai noise 13.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
+- **8** T3 12-31 06:30 bloomberg_technoz: Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga>
 - **8** T3 12-30 19:15 cnbc_indonesia_market: OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa>
 - **8** T3 12-30 16:44 cnbc_indonesia_market: Sempat Masuk Indeks MSCI, Asing Protes Usai Saham DSSA Rontok [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261230164053-17-798521/sempat-masuk-indeks-msci-asing-protes-usai-saham-dssa-rontok>
 - **8** T3 12-30 15:04 cnbc_indonesia_market: Bareskrim dan OJK Ungkap Modus Kejahatan Manipulasi Saham DSSA [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261230144625-17-798465/bareskrim-ojk-ungkap-modus-kejahatan-manipulasi-saham-dssa>
@@ -11,6 +12,8 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **8** T3 12-30 09:30 bloomberg_technoz: Aturan Baru PNBP Bisa Tekan Laba Emiten Lebih dari 40% (kebijakan/pasar/korporasi) <https://www.bloombergtechnoz.com/detail-news/131926/aturan-baru-pnbp-bisa-tekan-laba-emiten-lebih-dari-40>
 - **7** T3 12-30 14:35 kontan_keuangan: OJK Awasi Ketat Likuiditas MNC Bank, Minta Manajemen Perkuat Pendanaan (kebijakan/makro; terkonfirmasi, juga di cnbc_indonesia_market) <https://keuangan.kontan.co.id/news/ojk-awasi-ketat-likuiditas-mnc-bank-minta-manajemen-perkuat-pendanaan>
 - **7** T3 12-30 12:45 cnbc_indonesia_market: Airlangga Beberkan Impor Migas Defisit US$27,76 M Jadi Beban Rupiah (kurs/makro/komoditas) <https://www.cnbcindonesia.com/market/20261230111242-17-798364/airlangga-beberkan-impor-migas-defisit-us-2776-m-jadi-beban-rupiah>
+- **6** T3 12-31 06:45 bloomberg_technoz: Bursa Asia Diprediksi Melemah usai Risalah Hawkish The Fed (global/pasar) <https://www.bloombergtechnoz.com/detail-news/132027/bursa-asia-diprediksi-melemah-usai-risalah-hawkish-the-fed>
+- **6** T3 12-31 06:00 bloomberg_technoz: Risalah The Fed: Kenaikan Suku Bunga Lanjutan Dinilai Masih Perlu (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132024/risalah-the-fed-kenaikan-suku-bunga-lanjutan-dinilai-masih-perlu>
 - **6** T3 12-30 19:20 bloomberg_technoz: OJK Beber Mekanisme Pengembalian Dana Korban Manipulasi Saham (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/132011/ojk-beber-mekanisme-pengembalian-dana-korban-manipulasi-saham>
 - **6** T3 12-30 19:00 bloomberg_technoz: OJK Sebut Presiden Absen di Pembukaan Perdagangan Bursa 2027 (kebijakan/pasar) <https://www.bloombergtechnoz.com/detail-news/132009/ojk-sebut-presiden-absen-di-pembukaan-perdagangan-bursa-2027>
 - **6** T3 12-30 17:50 cnbc_indonesia_market: Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026 (kebijakan/pasar) <https://www.cnbcindonesia.com/market/20261230170425-19-798524/video-bei-resmi-tutup-perdagangan-bursa-saham-ri-2026>
@@ -26,6 +29,3 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-30 09:40 bloomberg_technoz: Tarif Sudah Diatur PP, Legalitas Aturan Baru PNBP Tambahan Disoal (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/131928/tarif-sudah-diatur-pp-legalitas-aturan-baru-pnbp-tambahan-disoal>
 - **6** T3 12-30 07:10 bloomberg_technoz: Harga Emas Antam Hari Ini Turun Rp10.000, Buyback Lebih Tajam [ANTM] (korporasi/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/131914/harga-emas-antam-hari-ini-turun-rp10-000-buyback-lebih-tajam>
 - **6** T3 12-30 05:25 bloomberg_technoz: S&P 500 Sinyalkan ‘Death Cross’ di Tengah Aksi Jual Saham AI (global/pasar) <https://www.bloombergtechnoz.com/detail-news/131905/s-p-500-sinyalkan-death-cross-di-tengah-aksi-jual-saham-ai>
-- **6** T3 12-29 19:17 kontan_keuangan: OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham (kebijakan/pasar) <https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham>
-- **5** T3 12-30 19:30 kontan_keuangan: Batas Konversi Saham Warkat 2030, BSWD Ingatkan Risiko Saham Tak Bisa Diperdagangkan [BSWD] (pasar/emiten) <https://keuangan.kontan.co.id/news/batas-konversi-saham-warkat-2030-bswd-ingatkan-risiko-saham-tak-bisa-diperdagangkan>
-- **5** T3 12-30 18:48 cnbc_indonesia_market: Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA [DSSA] (pasar/emiten) <https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa>
