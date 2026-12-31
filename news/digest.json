@@ -1,12 +1,62 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-31T07:55+07:00",
+ "generated_for": "2026-12-31T14:50+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 395,
- "kept": 137,
+ "scanned": 506,
+ "kept": 180,
  "dropped_noise": 13,
  "items": [
+  {
+   "published": "2026-12-31T12:46+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Mayoritas Bursa Asia Melemah - Harga Minyak dan Batu Bara Menguat",
+   "link": "https://www.cnbcindonesia.com/market/20261231122838-19-798765/video-mayoritas-bursa-asia-melemah--harga-minyak-batu-bara-menguat",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T12:19+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Video: Ekonom Ungkap Efek Kenaikan Minyak- Rupiah Melemah ke APBN 2026",
+   "link": "https://www.cnbcindonesia.com/news/20261231114639-8-798747/video-ekonom-ungkap-efek-kenaikan-minyak-rupiah-melemah-ke-apbn-2026",
+   "score": 8,
+   "categories": [
+    "global",
+    "kurs",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T11:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-31T06:30+07:00",
    "source": "bloomberg_technoz",
@@ -113,6 +163,43 @@
    "also_in": []
   },
   {
+   "published": "2026-12-31T13:37+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T09:10+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah",
+   "score": 7,
+   "categories": [
+    "kebijakan"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
+   ]
+  },
+  {
    "published": "2026-12-30T14:35+07:00",
    "source": "kontan_keuangan",
    "tier": 3,
@@ -142,6 +229,81 @@
     "kurs",
     "makro",
     "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T14:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
+   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T13:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Transaksi Derivatif BEI Melonjak 45% di 2026, Ada 3 Saham Asing Baru",
+   "link": "https://www.cnbcindonesia.com/market/20261231121023-17-798759/transaksi-derivatif-bei-melonjak-45-di-2026-ada-3-saham-asing-baru",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T12:25+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "MNC Sekuritas Kena Sanksi BEI, Apa Sebabnya?",
+   "link": "https://www.cnbcindonesia.com/market/20261231112634-17-798734/mnc-sekuritas-kena-sanksi-bei-apa-sebabnya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T10:30+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Denda Sinarmas Sekuritas Rp7 M, Bos Ikut Kena Sanksi, Ini Sebabnya",
+   "link": "https://www.cnbcindonesia.com/market/20261231101607-17-798692/ojk-denda-sinarmas-sekuritas-rp7-m-bos-ikut-kena-sanksi-ini-sebabnya",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T09:25+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261231085832-19-798648/video-bei-resmi-tutup-perdagangan-bursa-saham-ri-2026",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
@@ -246,159 +408,6 @@
    "score": 6,
    "categories": [
     "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T15:11+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Akhir Tahun 2026, IHSG Menguat Tipis dan Rupiah Makin Miris",
-   "link": "https://www.cnbcindonesia.com/market/20261230145216-19-798476/video-akhir-tahun-2026-ihsg-menguat-tipis-rupiah-makin-miris",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T14:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Periksa 49 Emiten dan 40 Manajer Investasi di 2026, Ada Apa?",
-   "link": "https://www.cnbcindonesia.com/market/20261230130424-17-798412/ojk-periksa-49-emiten-dan-40-manajer-investasi-di-2026-ada-apa",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T13:15+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Menkeu Tetapkan Aturan Baru Tarif PNBP Tes Masuk PTN, Bisa Gratis!",
-   "link": "https://www.cnbcindonesia.com/news/20261230111726-4-798368/menkeu-tetapkan-aturan-baru-tarif-pnbp-tes-masuk-ptn-bisa-gratis",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T13:11+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Bos BEI Ungkap Reformasi Bursa 2027 Termasuk Transparansi Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261230123402-19-798395/video-bos-bei-ungkap-reformasi-bursa-2027-termasuk-transparansi-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T12:04+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Perdagangan Akhir 2026, IHSG Labil dan Rupiah Dekati Rp18.500/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261230111313-19-798365/video-perdagangan-akhir-2026-ihsg-labil-rupiah-dekati-rp18500-usd",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T10:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Aturan Baru PNBP: Menkeu Bisa Atur Tarif hingga Blokir Layanan",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131925/aturan-baru-pnbp-menkeu-bisa-atur-tarif-hingga-blokir-layanan",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T10:15+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Belum Beres Urusan Lapkeu, 2 Saham Kena Gembok BEI",
-   "link": "https://www.cnbcindonesia.com/market/20261230093619-17-798315/belum-beres-urusan-lapkeu-2-saham-kena-gembok-bei",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T09:40+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Tarif Sudah Diatur PP, Legalitas Aturan Baru PNBP Tambahan Disoal",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131928/tarif-sudah-diatur-pp-legalitas-aturan-baru-pnbp-tambahan-disoal",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T07:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Antam Hari Ini Turun Rp10.000, Buyback Lebih Tajam",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131914/harga-emas-antam-hari-ini-turun-rp10-000-buyback-lebih-tajam",
-   "score": 6,
-   "categories": [
-    "korporasi",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "ANTM"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T05:25+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "S&P 500 Sinyalkan ‘Death Cross’ di Tengah Aksi Jual Saham AI",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131905/s-p-500-sinyalkan-death-cross-di-tengah-aksi-jual-saham-ai",
-   "score": 6,
-   "categories": [
-    "global",
     "pasar"
    ],
    "tickers": [],
