@@ -1,12 +1,44 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-31T14:50+07:00",
+ "generated_for": "2026-12-31T22:10+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 506,
- "kept": 180,
- "dropped_noise": 13,
+ "scanned": 573,
+ "kept": 179,
+ "dropped_noise": 12,
  "items": [
+  {
+   "published": "2026-12-31T17:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T21:06+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
   {
    "published": "2026-12-31T12:46+07:00",
    "source": "cnbc_indonesia_market",
@@ -147,22 +179,6 @@
    ]
   },
   {
-   "published": "2026-12-30T09:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Aturan Baru PNBP Bisa Tekan Laba Emiten Lebih dari 40%",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131926/aturan-baru-pnbp-bisa-tekan-laba-emiten-lebih-dari-40",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "korporasi"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-31T13:37+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -229,6 +245,36 @@
     "kurs",
     "makro",
     "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T21:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T18:52+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
    ],
    "tickers": [],
    "flags": [],
@@ -360,51 +406,6 @@
    "tier": 3,
    "title": "OJK Sebut Presiden Absen di Pembukaan Perdagangan Bursa 2027",
    "link": "https://www.bloombergtechnoz.com/detail-news/132009/ojk-sebut-presiden-absen-di-pembukaan-perdagangan-bursa-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T17:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261230170425-19-798524/video-bei-resmi-tutup-perdagangan-bursa-saham-ri-2026",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T15:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Investasi Saham Dikurangi, OJK Minta Asuransi Uji Ketahanan",
-   "link": "https://www.cnbcindonesia.com/market/20261230132954-19-798432/video-investasi-saham-dikurangi-ojk-minta-asuransi-uji-ketahanan",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T15:15+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Kasus Minna Padi, Insider Trading hingga Jual Saham yang Suspensi",
-   "link": "https://www.bloombergtechnoz.com/detail-news/131982/kasus-minna-padi-insider-trading-hingga-jual-saham-yang-suspensi",
    "score": 6,
    "categories": [
     "kebijakan",
