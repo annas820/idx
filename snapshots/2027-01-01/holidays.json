@@ -1,0 +1,140 @@
+{
+  "schema": "idx.holidays.v1",
+  "provider": "bundled",
+  "fetched_at": "2026-12-31T17:58:54Z",
+  "cached": false,
+  "stale": false,
+  "data": {
+    "year": 2027,
+    "years_covered": [
+      2026,
+      2027
+    ],
+    "trading_days": 241,
+    "today": "2027-01-01",
+    "today_is_trading_day": false,
+    "next_trading_day": "2027-01-04",
+    "holidays": [
+      {
+        "date": "2027-01-01",
+        "weekday": "Friday",
+        "name": "Tahun Baru 2027 Masehi",
+        "name_en": "New Year 2027"
+      },
+      {
+        "date": "2027-01-05",
+        "weekday": "Tuesday",
+        "name": "Isra Mikraj Nabi Muhammad S.A.W. 1448 Hijriah",
+        "name_en": "Isra Mikraj of Prophet Muhammad S.A.W. 1448 Hijriah"
+      },
+      {
+        "date": "2027-02-05",
+        "weekday": "Friday",
+        "name": "Cuti Bersama Tahun Baru Imlek 2578 Kongzili",
+        "name_en": "Commemoration of Chinese New Year 2578 Kongzili"
+      },
+      {
+        "date": "2027-03-08",
+        "weekday": "Monday",
+        "name": "Hari Suci Nyepi (Tahun Baru Saka 1949)",
+        "name_en": "Hindu Saka New Year 1949"
+      },
+      {
+        "date": "2027-03-09",
+        "weekday": "Tuesday",
+        "name": "Cuti Bersama Idul Fitri 1448 Hijriah",
+        "name_en": "Commemoration of Eid al-Fitr 1448 Hijriah"
+      },
+      {
+        "date": "2027-03-10",
+        "weekday": "Wednesday",
+        "name": "Idul Fitri 1448 Hijriah",
+        "name_en": "Eid al-Fitr 1448 Hijriah"
+      },
+      {
+        "date": "2027-03-11",
+        "weekday": "Thursday",
+        "name": "Idul Fitri 1448 Hijriah",
+        "name_en": "Eid al-Fitr 1448 Hijriah"
+      },
+      {
+        "date": "2027-03-12",
+        "weekday": "Friday",
+        "name": "Cuti Bersama Idul Fitri 1448 Hijriah",
+        "name_en": "Commemoration of Eid al-Fitr 1448 Hijriah"
+      },
+      {
+        "date": "2027-03-15",
+        "weekday": "Monday",
+        "name": "Cuti Bersama Idul Fitri 1448 Hijriah",
+        "name_en": "Commemoration of Eid al-Fitr 1448 Hijriah"
+      },
+      {
+        "date": "2027-03-25",
+        "weekday": "Thursday",
+        "name": "Cuti Bersama Wafat Yesus Kristus",
+        "name_en": "Commemoration of Good Friday"
+      },
+      {
+        "date": "2027-03-26",
+        "weekday": "Friday",
+        "name": "Wafat Yesus Kristus",
+        "name_en": "Good Friday"
+      },
+      {
+        "date": "2027-05-06",
+        "weekday": "Thursday",
+        "name": "Kenaikan Yesus Kristus",
+        "name_en": "Ascension Day of Jesus Christ"
+      },
+      {
+        "date": "2027-05-17",
+        "weekday": "Monday",
+        "name": "Idul Adha 1448 Hijriah",
+        "name_en": "Eid al-Adha 1448 Hijriah"
+      },
+      {
+        "date": "2027-05-18",
+        "weekday": "Tuesday",
+        "name": "Cuti Bersama Idul Adha 1448 Hijriah",
+        "name_en": "Commemoration of Eid al-Adha 1448 Hijriah"
+      },
+      {
+        "date": "2027-05-19",
+        "weekday": "Wednesday",
+        "name": "Cuti Bersama Hari Raya Waisak 2571 BE",
+        "name_en": "Commemoration of Vesak Day 2571 BE"
+      },
+      {
+        "date": "2027-05-20",
+        "weekday": "Thursday",
+        "name": "Hari Raya Waisak 2571 BE",
+        "name_en": "Vesak Day 2571 BE"
+      },
+      {
+        "date": "2027-06-01",
+        "weekday": "Tuesday",
+        "name": "Hari Lahir Pancasila",
+        "name_en": "Pancasila Day"
+      },
+      {
+        "date": "2027-08-17",
+        "weekday": "Tuesday",
+        "name": "Proklamasi Kemerdekaan",
+        "name_en": "Independence Day of Indonesia"
+      },
+      {
+        "date": "2027-12-24",
+        "weekday": "Friday",
+        "name": "Cuti Bersama Kelahiran Yesus Kristus",
+        "name_en": "Commemoration of Christmas Day"
+      },
+      {
+        "date": "2027-12-31",
+        "weekday": "Friday",
+        "name": "Libur Bursa",
+        "name_en": "Trading Holiday"
+      }
+    ]
+  }
+}

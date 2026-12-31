@@ -1,0 +1,281 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2026-12-31T17:58:56Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 225,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "BTN Siapkan Pembiayaan Rumah Subsidi 2027, FLPP dan Tapera Berlanjut",
+        "url": "https://www.cnbcindonesia.com/market/20261231205536-17-798973/btn-siapkan-pembiayaan-rumah-subsidi-2027-flpp-dan-tapera-berlanjut",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T21:05:36+07:00",
+        "summary": "PT Bank Tabungan Negara (BTN) memperkuat komitmen pembiayaan perumahan rakyat 2027 dengan kerja sama FLPP dan Tapera, memperluas akses bagi MBR dan MBT.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "AMRO Wanti-Wanti Harga Barang di RI Kian Mahal",
+        "url": "https://www.cnbcindonesia.com/market/20261231134830-17-798817/amro-wanti-wanti-harga-barang-di-ri-kian-mahal",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T20:50:00+07:00",
+        "summary": "AMRO memproyeksikan inflasi Indonesia mencapai 3,4% pada 2026, dipicu harga minyak dan pangan. Risiko inflasi tetap tinggi.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Makan 12 Anggur di Bawah Meja Saat Tahun Baru, Ampuh Buat Cari Jodoh?",
+        "url": "https://www.cnbcindonesia.com/research/20261231163703-128-798904/makan-12-anggur-di-bawah-meja-saat-tahun-baru-ampuh-buat-cari-jodoh",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-31T20:30:02+07:00",
+        "summary": "Menjelang pergantian tahun, tradisi makan 12 anggur kembali ramai di media sosial.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "13 Kejadian, Bank-Bank Asia Siaga Jelang Tahun Baru",
+        "url": "https://www.cnbcindonesia.com/market/20261231150956-17-798851/13-kejadian-bank-bank-asia-siaga-jelang-tahun-baru",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T19:30:00+07:00",
+        "summary": "Gelombang serangan siber melanda sektor keuangan Asia menjelang akhir tahun, mengganggu layanan dan memicu kebocoran data. Bank memperketat pengamanan.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
+        "url": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T18:52:50+07:00",
+        "summary": "OJK menjatuhkan sanksi administratif kepada lima sekuritas, termasuk denda total Rp20,88 miliar.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "denda",
+          "sanksi"
+        ]
+      },
+      {
+        "title": "OJK Kenakan Denda BCA Sekuritas Rp 2,2 Miliar, Ini Daftar Pelanggarannya",
+        "url": "https://keuangan.kontan.co.id/news/ojk-kenakan-denda-bca-sekuritas-rp-22-miliar-ini-daftar-pelanggarannya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-31T18:42:56+07:00",
+        "summary": "OJK mendenda BCA Sekuritas Rp 2,2 miliar akibat pelanggaran identifikasi nasabah dan pencatatan transaksi, serta menjatuhkan sanksi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "denda",
+          "sanksi"
+        ]
+      },
+      {
+        "title": "Awal Mula Perayaan Tahun Baru 1 Januari, Negara Mana yang Memulai?",
+        "url": "https://www.cnbcindonesia.com/research/20261231161608-128-798885/awal-mula-perayaan-tahun-baru-1-januari-negara-mana-yang-memulai",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-31T18:30:08+07:00",
+        "summary": "Setiap 1 Januari, masyarakat di berbagai belahan dunia merayakan pergantian tahun berdasarkan kalender Gregorian",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Mengejutkan! Jumlah Investor Pasar Modal Meroket 158% di Provinsi Ini",
+        "url": "https://www.cnbcindonesia.com/market/20261231170345-17-798916/mengejutkan-jumlah-investor-pasar-modal-meroket-158-di-provinsi-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T18:18:45+07:00",
+        "summary": "Jumlah single investor identification (SID) di Indonesia mencapai 35,97 juta pada 2026, meningkat 77%.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "meroket"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Indonesia Re Kedepankan Disiplin Underwriting dan Kualitas Portofolio",
+        "url": "https://keuangan.kontan.co.id/news/indonesia-re-kedepankan-disiplin-underwriting-dan-kualitas-portofolio",
+        "source": "kontan/keuangan",
+        "published": "2026-12-31T17:36:04+07:00",
+        "summary": "Peningkatan kapasitas pasar dan tekanan kompetisi mendorong harga reasuransi pada sejumlah lini menjadi lebih moderat.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dunia Tak Baik-Baik Saja! 8 Hal Ini Bongkar Kegilaan Pasar Global 2026",
+        "url": "https://www.cnbcindonesia.com/research/20261230115504-128-798383/dunia-tak-baik-baik-saja-8-hal-ini-bongkar-kegilaan-pasar-global-2026",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-31T17:35:05+07:00",
+        "summary": "Perang, AI, dan serangan siber mempengaruhi pasar global 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Koordinasi Lintas Instansi Bahas Aturan Dana Cadangan Pesangon",
+        "url": "https://www.cnbcindonesia.com/market/20261231160631-17-798894/ojk-koordinasi-lintas-instansi-bahas-aturan-dana-cadangan-pesangon",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T17:15:52+07:00",
+        "summary": "OJK akan koordinasi dengan pemangku kepentingan untuk pengelolaan Dana Cadangan Pesangon, sesuai UU Nomor 27 Tahun 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Gara-Gara Ini, Pekerja Informal Ojol-UMKM Susah Nabung Buat Pensiun",
+        "url": "https://www.cnbcindonesia.com/market/20261231135356-17-798821/gara-gara-ini-pekerja-informal-ojol-umkm-susah-nabung-buat-pensiun",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T17:15:46+07:00",
+        "summary": "OJK mengungkap tantangan dalam memperluas kepesertaan dana pensiun di sektor informal, termasuk pengemudi ojol dan UMKM.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
+        "url": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T17:10:54+07:00",
+        "summary": "Kilas Balik 2026: Isu MSCI, Suku Bunga Tinggi - Dolar AS Menguat Hantam IHSG dan Rupiah",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "menguat"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Laba Bank Jago (ARTO) Melonjak 45% Tapi Dibayangi Biaya Kredit, Simak Rekomendasinya",
+        "url": "https://keuangan.kontan.co.id/news/laba-bank-jago-arto-melonjak-45-tapi-dibayangi-biaya-kredit-simak-rekomendasinya",
+        "source": "kontan/keuangan",
+        "published": "2026-12-31T16:55:43+07:00",
+        "summary": "Laba Bank Jago (ARTO) tumbuh 45% hingga November 2026, tetapi lonjakan biaya kredit membayangi kinerja dan prospek laba sepanjang 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "melonjak",
+          "laba",
+          "tumbuh"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Pacu Pembiayaan, Budi Gadai Perluas Jaringan Cabang",
+        "url": "https://keuangan.kontan.co.id/news/pacu-pembiayaan-budi-gadai-perluas-jaringan-cabang",
+        "source": "kontan/keuangan",
+        "published": "2026-12-31T16:55:03+07:00",
+        "summary": "PT Budi Gadai berencana memperluas jaringan cabang ke berbagai daerah guna meningkatkan akses pembiayaan bagi masyarakat",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bukan Jepang! Negara Ini Paling Lama Kerja, Jerman Paling Santai",
+        "url": "https://www.cnbcindonesia.com/research/20261231143858-128-798879/bukan-jepang-negara-ini-paling-lama-kerja-jerman-paling-santai",
+        "source": "cnbcindonesia/research",
+        "published": "2026-12-31T16:50:02+07:00",
+        "summary": "Waktu yang dihabiskan untuk bekerja ternyata bisa sangat berbeda di tiap negara.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Induk Umumkan Transaksi Ilegal Rp19 M di RI, Bank KEB Hana Buka Suara",
+        "url": "https://www.cnbcindonesia.com/market/20261231150710-17-798849/induk-umumkan-transaksi-ilegal-rp19-m-di-ri-bank-keb-hana-buka-suara",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T16:27:39+07:00",
+        "summary": "Hana Bank Korea Selatan melaporkan transaksi tidak sah sebesar 1,4 miliar won di entitas usaha yang berada di Indonesia.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Direktur WOM Finance Cincin Lisa Hadi Ajukan Pengunduran Diri",
+        "url": "https://keuangan.kontan.co.id/news/direktur-wom-finance-cincin-lisa-hadi-ajukan-pengunduran-diri",
+        "source": "kontan/keuangan",
+        "published": "2026-12-31T16:12:34+07:00",
+        "summary": "Cincin Lisa Hadi mengajukan pengunduran diri dari jabatannya sebagai Direktur dan Sekretaris Perusahaan WOM Finance",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Mengintip Deretan Kasus Pasar Modal yang 'Disikat' Bareskrim di 2026",
+        "url": "https://www.cnbcindonesia.com/market/20261231151918-17-798855/mengintip-deretan-kasus-pasar-modal-yang-disikat-bareskrim-di-2026",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T16:00:54+07:00",
+        "summary": "Polri dan OJK intensif menindak pelanggaran pasar modal, termasuk kasus insider trading dan manipulasi saham.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "OJK Petakan 26 Konglomerasi Keuangan di RI, 2 Belum Tetapkan Induk",
+        "url": "https://www.cnbcindonesia.com/market/20261231134148-17-798814/ojk-petakan-26-konglomerasi-keuangan-di-ri-2-belum-tetapkan-induk",
+        "source": "cnbcindonesia/market",
+        "published": "2026-12-31T15:45:48+07:00",
+        "summary": "OJK mengungkap 26 konglomerasi keuangan wajib bentuk Perusahaan Induk Konglomerasi Keuangan. 15 PIKK operasional ditetapkan untuk pengawasan yang lebih efektif.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
  "schema": "clo.health.v1",
- "snapshot_date": "2026-12-31",
- "run_at": "run at 2026-12-30 22:44:03 UTC",
+ "snapshot_date": "2027-01-01",
+ "run_at": "run at 2026-12-31 17:59:59 UTC",
  "pillars": {
   "harga": "ok",
   "kalender": "ok",
@@ -40,12 +40,12 @@
  },
  "status_md": {
   "date": "2026-12-09",
-  "age_days": 22,
+  "age_days": 23,
   "stale": true
  },
  "entries_allowed": false,
  "reasons": [
   "data broker tidak tersedia dan data asing manual belum terbarui: tidak ada sinyal yang bisa dihitung",
-  "data harga basi (as_of 2026-12-30 != 2026-12-31)"
+  "data harga basi (as_of 2026-12-30 != 2027-01-01)"
  ]
 }

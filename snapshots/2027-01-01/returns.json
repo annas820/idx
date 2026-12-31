@@ -1,0 +1,1145 @@
+{
+  "schema": "idx.returns.v1",
+  "provider": "yahoo",
+  "fetched_at": "2026-12-31T17:58:54Z",
+  "cached": false,
+  "stale": false,
+  "data": [
+    {
+      "symbol": "AADI",
+      "name": "PT Adaro Andalan Indonesia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 8600.0,
+      "start": "2024-12-05",
+      "candles_used": 491,
+      "returns": {
+        "1w": -4.97,
+        "1m": -18.48,
+        "3m": -21.46,
+        "6m": 10.61,
+        "ytd": 23.3,
+        "1y": 23.3,
+        "3y": null,
+        "5y": null
+      },
+      "cagr_3y_pct": null,
+      "cagr_5y_pct": null,
+      "volatility_1y_pct": 49.26,
+      "max_drawdown_1y": {
+        "pct": -36.19,
+        "peak_date": "2026-03-30",
+        "trough_date": "2026-06-08",
+        "recovered": true
+      },
+      "max_drawdown_all": {
+        "pct": -44.04,
+        "peak_date": "2024-12-10",
+        "trough_date": "2025-04-08",
+        "recovered": true
+      },
+      "best_day_1y": {
+        "date": "2026-03-30",
+        "pct": 8.86
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -12.39
+      },
+      "high_52w": 12450.0,
+      "low_52w": 7025.0,
+      "pct_from_52w_high": -30.92,
+      "pct_from_52w_low": 22.42,
+      "days_since_52w_high": 112,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -4.24,
+          "1m": -13.98,
+          "3m": -6.31,
+          "6m": 19.32,
+          "ytd": 63.72,
+          "1y": 63.72,
+          "3y": null,
+          "5y": null
+        }
+      }
+    },
+    {
+      "symbol": "INCO",
+      "name": "PT Vale Indonesia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 3540.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -1.12,
+        "1m": -4.32,
+        "3m": -16.11,
+        "6m": -14.08,
+        "ytd": -31.59,
+        "1y": -31.59,
+        "3y": -17.87,
+        "5y": -24.36
+      },
+      "cagr_3y_pct": -6.34,
+      "cagr_5y_pct": -5.43,
+      "volatility_1y_pct": 69.07,
+      "max_drawdown_1y": {
+        "pct": -61.14,
+        "peak_date": "2026-02-27",
+        "trough_date": "2026-11-04",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -78.79,
+        "peak_date": "2022-04-19",
+        "trough_date": "2025-04-09",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-05-22",
+        "pct": 18.84
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.81
+      },
+      "high_52w": 7900.0,
+      "low_52w": 3070.0,
+      "pct_from_52w_high": -55.19,
+      "pct_from_52w_low": 15.31,
+      "days_since_52w_high": 306,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -0.39,
+          "1m": 0.18,
+          "3m": -0.96,
+          "6m": -5.37,
+          "ytd": 8.83,
+          "1y": 8.83,
+          "3y": 11.3,
+          "5y": -2.63
+        }
+      }
+    },
+    {
+      "symbol": "INDF",
+      "name": "PT Indofood Sukses Makmur Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 7275.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 0.34,
+        "1m": 1.04,
+        "3m": 8.18,
+        "6m": 8.99,
+        "ytd": 7.38,
+        "1y": 7.38,
+        "3y": 12.79,
+        "5y": 15.02
+      },
+      "cagr_3y_pct": 4.09,
+      "cagr_5y_pct": 2.84,
+      "volatility_1y_pct": 27.3,
+      "max_drawdown_1y": {
+        "pct": -18.06,
+        "peak_date": "2026-02-03",
+        "trough_date": "2026-03-13",
+        "recovered": true
+      },
+      "max_drawdown_all": {
+        "pct": -30.79,
+        "peak_date": "2025-07-31",
+        "trough_date": "2026-03-13",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-03-31",
+        "pct": 6.72
+      },
+      "worst_day_1y": {
+        "date": "2026-06-02",
+        "pct": -5.05
+      },
+      "high_52w": 7600.0,
+      "low_52w": 5900.0,
+      "pct_from_52w_high": -4.28,
+      "pct_from_52w_low": 23.31,
+      "days_since_52w_high": 20,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 1.07,
+          "1m": 5.54,
+          "3m": 23.33,
+          "6m": 17.7,
+          "ytd": 47.8,
+          "1y": 47.8,
+          "3y": 41.96,
+          "5y": 36.75
+        }
+      }
+    },
+    {
+      "symbol": "ASII",
+      "name": "PT Astra International Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 5525.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -2.21,
+        "1m": -3.91,
+        "3m": 20.11,
+        "6m": 22.23,
+        "ytd": -17.54,
+        "1y": -17.54,
+        "3y": -2.21,
+        "5y": -3.07
+      },
+      "cagr_3y_pct": -0.74,
+      "cagr_5y_pct": -0.62,
+      "volatility_1y_pct": 45.55,
+      "max_drawdown_1y": {
+        "pct": -44.19,
+        "peak_date": "2026-01-19",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -45.48,
+        "peak_date": "2022-04-28",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-03-25",
+        "pct": 13.79
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -12.34
+      },
+      "high_52w": 7400.0,
+      "low_52w": 4130.0,
+      "pct_from_52w_high": -25.34,
+      "pct_from_52w_low": 33.78,
+      "days_since_52w_high": 345,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -1.48,
+          "1m": 0.59,
+          "3m": 35.26,
+          "6m": 30.94,
+          "ytd": 22.88,
+          "1y": 22.88,
+          "3y": 26.96,
+          "5y": 18.66
+        }
+      }
+    },
+    {
+      "symbol": "BBCA",
+      "name": "PT Bank Central Asia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 6050.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 1.68,
+        "1m": 1.68,
+        "3m": -0.41,
+        "6m": 9.01,
+        "ytd": -25.08,
+        "1y": -25.08,
+        "3y": -35.64,
+        "5y": -17.12
+      },
+      "cagr_3y_pct": -13.65,
+      "cagr_5y_pct": -3.69,
+      "volatility_1y_pct": 41.16,
+      "max_drawdown_1y": {
+        "pct": -41.04,
+        "peak_date": "2026-01-06",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -55.98,
+        "peak_date": "2024-09-23",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-06-10",
+        "pct": 9.71
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.81
+      },
+      "high_52w": 8175.0,
+      "low_52w": 4820.0,
+      "pct_from_52w_high": -25.99,
+      "pct_from_52w_low": 25.52,
+      "days_since_52w_high": 358,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 2.41,
+          "1m": 6.18,
+          "3m": 14.74,
+          "6m": 17.72,
+          "ytd": 15.34,
+          "1y": 15.34,
+          "3y": -6.47,
+          "5y": 4.61
+        }
+      }
+    },
+    {
+      "symbol": "BBRI",
+      "name": "PT Bank Rakyat Indonesia (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 3060.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 2.34,
+        "1m": -0.33,
+        "3m": -2.55,
+        "6m": 12.09,
+        "ytd": -16.39,
+        "1y": -16.39,
+        "3y": -46.55,
+        "5y": -25.55
+      },
+      "cagr_3y_pct": -18.83,
+      "cagr_5y_pct": -5.73,
+      "volatility_1y_pct": 37.71,
+      "max_drawdown_1y": {
+        "pct": -36.02,
+        "peak_date": "2026-02-25",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -60.31,
+        "peak_date": "2024-03-13",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-10-20",
+        "pct": 9.84
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.84
+      },
+      "high_52w": 3970.0,
+      "low_52w": 2540.0,
+      "pct_from_52w_high": -22.92,
+      "pct_from_52w_low": 20.47,
+      "days_since_52w_high": 308,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 3.07,
+          "1m": 4.17,
+          "3m": 12.6,
+          "6m": 20.8,
+          "ytd": 24.03,
+          "1y": 24.03,
+          "3y": -17.38,
+          "5y": -3.82
+        }
+      }
+    },
+    {
+      "symbol": "BMRI",
+      "name": "PT Bank Mandiri (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 4040.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 2.28,
+        "1m": -2.18,
+        "3m": 0.75,
+        "6m": 4.94,
+        "ytd": -20.78,
+        "1y": -20.78,
+        "3y": -33.22,
+        "5y": 15.02
+      },
+      "cagr_3y_pct": -12.58,
+      "cagr_5y_pct": 2.84,
+      "volatility_1y_pct": 37.56,
+      "max_drawdown_1y": {
+        "pct": -37.49,
+        "peak_date": "2026-02-24",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -54.9,
+        "peak_date": "2024-09-23",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-06-09",
+        "pct": 10.24
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.82
+      },
+      "high_52w": 5375.0,
+      "low_52w": 3360.0,
+      "pct_from_52w_high": -24.84,
+      "pct_from_52w_low": 20.24,
+      "days_since_52w_high": 309,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 3.01,
+          "1m": 2.32,
+          "3m": 15.9,
+          "6m": 13.65,
+          "ytd": 19.64,
+          "1y": 19.64,
+          "3y": -4.05,
+          "5y": 36.75
+        }
+      }
+    },
+    {
+      "symbol": "BBNI",
+      "name": "PT Bank Negara Indonesia (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 3300.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 0.3,
+        "1m": -10.08,
+        "3m": -2.65,
+        "6m": 4.43,
+        "ytd": -24.49,
+        "1y": -24.49,
+        "3y": -38.6,
+        "5y": -2.22
+      },
+      "cagr_3y_pct": -14.99,
+      "cagr_5y_pct": -0.45,
+      "volatility_1y_pct": 37.76,
+      "max_drawdown_1y": {
+        "pct": -36.07,
+        "peak_date": "2026-02-04",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -52.45,
+        "peak_date": "2024-03-13",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-10-20",
+        "pct": 8.78
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -12.9
+      },
+      "high_52w": 4630.0,
+      "low_52w": 2960.0,
+      "pct_from_52w_high": -28.73,
+      "pct_from_52w_low": 11.49,
+      "days_since_52w_high": 329,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 1.03,
+          "1m": -5.58,
+          "3m": 12.5,
+          "6m": 13.14,
+          "ytd": 15.93,
+          "1y": 15.93,
+          "3y": -9.43,
+          "5y": 19.51
+        }
+      }
+    },
+    {
+      "symbol": "TLKM",
+      "name": "Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 2170.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -0.46,
+        "1m": 4.33,
+        "3m": -5.24,
+        "6m": -7.66,
+        "ytd": -37.64,
+        "1y": -37.64,
+        "3y": -45.06,
+        "5y": -46.29
+      },
+      "cagr_3y_pct": -18.08,
+      "cagr_5y_pct": -11.69,
+      "volatility_1y_pct": 49.57,
+      "max_drawdown_1y": {
+        "pct": -55.08,
+        "peak_date": "2026-01-27",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -62.89,
+        "peak_date": "2022-04-27",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-10-20",
+        "pct": 16.38
+      },
+      "worst_day_1y": {
+        "date": "2026-06-08",
+        "pct": -14.86
+      },
+      "high_52w": 3940.0,
+      "low_52w": 1770.0,
+      "pct_from_52w_high": -44.92,
+      "pct_from_52w_low": 22.6,
+      "days_since_52w_high": 337,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 0.27,
+          "1m": 8.83,
+          "3m": 9.91,
+          "6m": 1.05,
+          "ytd": 2.78,
+          "1y": 2.78,
+          "3y": -15.89,
+          "5y": -24.56
+        }
+      }
+    },
+    {
+      "symbol": "ANTM",
+      "name": "PT Antam (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 2500.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -1.19,
+        "1m": -8.42,
+        "3m": -21.88,
+        "6m": -3.47,
+        "ytd": -20.63,
+        "1y": -20.63,
+        "3y": 46.63,
+        "5y": 11.11
+      },
+      "cagr_3y_pct": 13.59,
+      "cagr_5y_pct": 2.13,
+      "volatility_1y_pct": 58.11,
+      "max_drawdown_1y": {
+        "pct": -49.58,
+        "peak_date": "2026-01-26",
+        "trough_date": "2026-11-03",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -58.28,
+        "peak_date": "2022-04-18",
+        "trough_date": "2024-06-14",
+        "recovered": true
+      },
+      "best_day_1y": {
+        "date": "2026-06-09",
+        "pct": 13.83
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.72
+      },
+      "high_52w": 4760.0,
+      "low_52w": 2400.0,
+      "pct_from_52w_high": -47.48,
+      "pct_from_52w_low": 4.17,
+      "days_since_52w_high": 338,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -0.46,
+          "1m": -3.92,
+          "3m": -6.73,
+          "6m": 5.24,
+          "ytd": 19.79,
+          "1y": 19.79,
+          "3y": 75.8,
+          "5y": 32.84
+        }
+      }
+    },
+    {
+      "symbol": "PTBA",
+      "name": "PT Bukit Asam (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 2780.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -3.81,
+        "1m": -9.15,
+        "3m": -10.9,
+        "6m": 21.4,
+        "ytd": 20.35,
+        "1y": 20.35,
+        "3y": 13.93,
+        "5y": 2.58
+      },
+      "cagr_3y_pct": 4.44,
+      "cagr_5y_pct": 0.51,
+      "volatility_1y_pct": 38.19,
+      "max_drawdown_1y": {
+        "pct": -28.62,
+        "peak_date": "2026-03-31",
+        "trough_date": "2026-07-02",
+        "recovered": true
+      },
+      "max_drawdown_all": {
+        "pct": -53.13,
+        "peak_date": "2022-06-03",
+        "trough_date": "2025-10-15",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-03-25",
+        "pct": 8.59
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -12.77
+      },
+      "high_52w": 3400.0,
+      "low_52w": 2270.0,
+      "pct_from_52w_high": -18.24,
+      "pct_from_52w_low": 22.47,
+      "days_since_52w_high": 85,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -3.08,
+          "1m": -4.65,
+          "3m": 4.25,
+          "6m": 30.11,
+          "ytd": 60.77,
+          "1y": 60.77,
+          "3y": 43.1,
+          "5y": 24.31
+        }
+      }
+    },
+    {
+      "symbol": "ADRO",
+      "name": "PT Alamtri Resources Indonesia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 2260.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -4.64,
+        "1m": -8.5,
+        "3m": -7.0,
+        "6m": 0.0,
+        "ytd": 24.86,
+        "1y": 24.86,
+        "3y": -5.04,
+        "5y": 0.44
+      },
+      "cagr_3y_pct": -1.71,
+      "cagr_5y_pct": 0.09,
+      "volatility_1y_pct": 39.41,
+      "max_drawdown_1y": {
+        "pct": -22.18,
+        "peak_date": "2026-08-31",
+        "trough_date": "2026-10-16",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -60.39,
+        "peak_date": "2022-10-07",
+        "trough_date": "2025-09-18",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-10-20",
+        "pct": 8.6
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -10.16
+      },
+      "high_52w": 2840.0,
+      "low_52w": 1820.0,
+      "pct_from_52w_high": -20.42,
+      "pct_from_52w_low": 24.18,
+      "days_since_52w_high": 121,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": -3.91,
+          "1m": -4.0,
+          "3m": 8.15,
+          "6m": 8.71,
+          "ytd": 65.28,
+          "1y": 65.28,
+          "3y": 24.13,
+          "5y": 22.17
+        }
+      }
+    },
+    {
+      "symbol": "UNVR",
+      "name": "PT Unilever Indonesia Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 1410.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 2.17,
+        "1m": -16.57,
+        "3m": -12.96,
+        "6m": -21.88,
+        "ytd": -45.77,
+        "1y": -45.77,
+        "3y": -60.06,
+        "5y": -65.69
+      },
+      "cagr_3y_pct": -26.33,
+      "cagr_5y_pct": -19.26,
+      "volatility_1y_pct": 41.03,
+      "max_drawdown_1y": {
+        "pct": -49.43,
+        "peak_date": "2026-01-02",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -81.2,
+        "peak_date": "2022-10-20",
+        "trough_date": "2025-02-28",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-05-06",
+        "pct": 10.06
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -12.58
+      },
+      "high_52w": 2620.0,
+      "low_52w": 1325.0,
+      "pct_from_52w_high": -46.18,
+      "pct_from_52w_low": 6.42,
+      "days_since_52w_high": 355,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 2.9,
+          "1m": -12.07,
+          "3m": 2.19,
+          "6m": -13.17,
+          "ytd": -5.35,
+          "1y": -5.35,
+          "3y": -30.89,
+          "5y": -43.96
+        }
+      }
+    },
+    {
+      "symbol": "ICBP",
+      "name": "PT Indofood CBP Sukses Makmur Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 6975.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 0.72,
+        "1m": -2.45,
+        "3m": 4.49,
+        "6m": 2.57,
+        "ytd": -14.94,
+        "1y": -14.94,
+        "3y": -34.04,
+        "5y": -19.83
+      },
+      "cagr_3y_pct": -12.94,
+      "cagr_5y_pct": -4.32,
+      "volatility_1y_pct": 34.16,
+      "max_drawdown_1y": {
+        "pct": -36.15,
+        "peak_date": "2026-02-03",
+        "trough_date": "2026-10-30",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -57.23,
+        "peak_date": "2024-10-18",
+        "trough_date": "2026-10-30",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-05-07",
+        "pct": 5.51
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -9.35
+      },
+      "high_52w": 8575.0,
+      "low_52w": 5475.0,
+      "pct_from_52w_high": -18.66,
+      "pct_from_52w_low": 27.4,
+      "days_since_52w_high": 330,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 1.45,
+          "1m": 2.05,
+          "3m": 19.64,
+          "6m": 11.28,
+          "ytd": 25.48,
+          "1y": 25.48,
+          "3y": -4.87,
+          "5y": 1.9
+        }
+      }
+    },
+    {
+      "symbol": "AKRA",
+      "name": "PT AKR Corporindo Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 1260.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": 5.0,
+        "1m": -1.95,
+        "3m": -13.1,
+        "6m": 4.13,
+        "ytd": 0.0,
+        "1y": 0.0,
+        "3y": -14.58,
+        "5y": 53.28
+      },
+      "cagr_3y_pct": -5.11,
+      "cagr_5y_pct": 8.92,
+      "volatility_1y_pct": 42.24,
+      "max_drawdown_1y": {
+        "pct": -26.27,
+        "peak_date": "2026-04-30",
+        "trough_date": "2026-06-08",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -51.35,
+        "peak_date": "2024-04-18",
+        "trough_date": "2025-04-09",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-10-21",
+        "pct": 7.02
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.97
+      },
+      "high_52w": 1580.0,
+      "low_52w": 1165.0,
+      "pct_from_52w_high": -20.25,
+      "pct_from_52w_low": 8.15,
+      "days_since_52w_high": 244,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 5.73,
+          "1m": 2.55,
+          "3m": 2.05,
+          "6m": 12.84,
+          "ytd": 40.42,
+          "1y": 40.42,
+          "3y": 14.59,
+          "5y": 75.01
+        }
+      }
+    },
+    {
+      "symbol": "BBTN",
+      "name": "PT Bank Tabungan Negara (Persero) Tbk",
+      "currency": "IDR",
+      "as_of": "2026-12-30",
+      "price": 900.0,
+      "start": "2021-12-30",
+      "candles_used": 1198,
+      "returns": {
+        "1w": -0.55,
+        "1m": -15.49,
+        "3m": -15.89,
+        "6m": -18.18,
+        "ytd": -23.4,
+        "1y": -23.4,
+        "3y": -28.0,
+        "5y": -41.44
+      },
+      "cagr_3y_pct": -10.36,
+      "cagr_5y_pct": -10.15,
+      "volatility_1y_pct": 44.22,
+      "max_drawdown_1y": {
+        "pct": -42.95,
+        "peak_date": "2026-04-23",
+        "trough_date": "2026-10-19",
+        "recovered": false
+      },
+      "max_drawdown_all": {
+        "pct": -53.53,
+        "peak_date": "2022-04-25",
+        "trough_date": "2025-03-21",
+        "recovered": false
+      },
+      "best_day_1y": {
+        "date": "2026-06-09",
+        "pct": 11.9
+      },
+      "worst_day_1y": {
+        "date": "2026-10-16",
+        "pct": -14.49
+      },
+      "high_52w": 1490.0,
+      "low_52w": 850.0,
+      "pct_from_52w_high": -39.6,
+      "pct_from_52w_low": 5.88,
+      "days_since_52w_high": 251,
+      "benchmark": {
+        "symbol": "^JKSE",
+        "name": "IDX COMPOSITE",
+        "returns": {
+          "1w": -0.73,
+          "1m": -4.5,
+          "3m": -15.15,
+          "6m": -8.71,
+          "ytd": -40.42,
+          "1y": -40.42,
+          "3y": -29.17,
+          "5y": -21.73
+        },
+        "excess": {
+          "1w": 0.18,
+          "1m": -10.99,
+          "3m": -0.74,
+          "6m": -9.47,
+          "ytd": 17.02,
+          "1y": 17.02,
+          "3y": 1.17,
+          "5y": -19.71
+        }
+      }
+    }
+  ]
+}
