@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2026-12-31T22:10+07:00",
+ "generated_for": "2027-01-01T04:57+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 573,
- "kept": 179,
- "dropped_noise": 12,
+ "scanned": 713,
+ "kept": 240,
+ "dropped_noise": 8,
  "items": [
   {
    "published": "2026-12-31T17:10+07:00",
@@ -24,6 +24,43 @@
    "also_in": []
   },
   {
+   "published": "2026-12-31T17:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
+   "score": 9,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T15:39+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham",
+   "link": "https://investasi.kontan.co.id/news/realisasi-buyback-indofood-sukses-makmur-indf-sudah-mencapai-216-juta-saham",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "ICBP",
+    "INDF"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
    "published": "2026-12-31T21:06+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -33,6 +70,38 @@
    "categories": [
     "kebijakan",
     "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T21:06+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T12:46+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Mayoritas Bursa Asia Melemah - Harga Minyak dan Batu Bara Menguat",
+   "link": "https://www.cnbcindonesia.com/market/20261231122838-19-798765/video-mayoritas-bursa-asia-melemah--harga-minyak-batu-bara-menguat",
+   "score": 8,
+   "categories": [
+    "global",
+    "pasar",
     "komoditas"
    ],
    "tickers": [],
@@ -90,6 +159,40 @@
    "also_in": []
   },
   {
+   "published": "2026-12-31T11:50+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "DSSA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T06:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga",
+   "score": 8,
+   "categories": [
+    "kebijakan",
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
    "published": "2026-12-31T06:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -124,11 +227,11 @@
    "also_in": []
   },
   {
-   "published": "2026-12-30T16:44+07:00",
+   "published": "2026-12-30T19:15+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "Sempat Masuk Indeks MSCI, Asing Protes Usai Saham DSSA Rontok",
-   "link": "https://www.cnbcindonesia.com/market/20261230164053-17-798521/sempat-masuk-indeks-msci-asing-protes-usai-saham-dssa-rontok",
+   "title": "OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa",
    "score": 8,
    "categories": [
     "kebijakan",
@@ -142,41 +245,43 @@
    "also_in": []
   },
   {
-   "published": "2026-12-30T15:04+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-31T19:20+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "Bareskrim dan OJK Ungkap Modus Kejahatan Manipulasi Saham DSSA",
-   "link": "https://www.cnbcindonesia.com/market/20261230144625-17-798465/bareskrim-ojk-ungkap-modus-kejahatan-manipulasi-saham-dssa",
-   "score": 8,
+   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Total Rp 10,27 Triliun",
+   "link": "https://investasi.kontan.co.id/news/wika-capai-100-persetujuan-restrukturisasi-surat-utang-total-rp-1027-triliun",
+   "score": 7,
    "categories": [
-    "kebijakan",
-    "pasar",
+    "kurs",
     "emiten"
    ],
    "tickers": [
-    "DSSA"
+    "WIKA"
    ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T11:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Awasi Ketat MNC Bank, Minta Ini ke Manajemen dan Pemegang Saham",
-   "link": "https://www.cnbcindonesia.com/market/20261230110159-17-798360/ojk-awasi-ketat-mnc-bank-minta-ini-ke-manajemen-pemegang-saham",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
-    "kontan_keuangan"
+    "cnbc_indonesia_market"
    ]
+  },
+  {
+   "published": "2026-12-31T15:04+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan",
+   "link": "https://investasi.kontan.co.id/news/icbp-tuntaskan-buyback-858000-saham-sahamnya-telah-menguat-489-dalam-tiga-bulan",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "ICBP"
+   ],
+   "flags": [],
+   "also_in": []
   },
   {
    "published": "2026-12-31T13:37+07:00",
@@ -195,6 +300,66 @@
    ],
    "flags": [],
    "also_in": []
+  },
+  {
+   "published": "2026-12-31T13:37+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca",
+   "score": 7,
+   "categories": [
+    "pasar",
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "BBCA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T13:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T",
+   "link": "https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t",
+   "score": 7,
+   "categories": [
+    "kurs",
+    "emiten"
+   ],
+   "tickers": [
+    "WIKA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
+  },
+  {
+   "published": "2026-12-31T13:35+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T",
+   "link": "https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t",
+   "score": 7,
+   "categories": [
+    "kurs",
+    "emiten"
+   ],
+   "tickers": [
+    "WIKA"
+   ],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "kontan_investasi"
+   ]
   },
   {
    "published": "2026-12-31T09:10+07:00",
@@ -216,35 +381,34 @@
    ]
   },
   {
-   "published": "2026-12-30T14:35+07:00",
-   "source": "kontan_keuangan",
+   "published": "2026-12-31T09:10+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "OJK Awasi Ketat Likuiditas MNC Bank, Minta Manajemen Perkuat Pendanaan",
-   "link": "https://keuangan.kontan.co.id/news/ojk-awasi-ketat-likuiditas-mnc-bank-minta-manajemen-perkuat-pendanaan",
+   "title": "OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah",
    "score": 7,
    "categories": [
-    "kebijakan",
-    "makro"
+    "kebijakan"
    ],
    "tickers": [],
    "flags": [
     "terkonfirmasi"
    ],
    "also_in": [
-    "cnbc_indonesia_market"
+    "cnbc_indonesia_market",
+    "kontan_keuangan"
    ]
   },
   {
-   "published": "2026-12-30T12:45+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2026-12-31T21:00+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "Airlangga Beberkan Impor Migas Defisit US$27,76 M Jadi Beban Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261230111242-17-798364/airlangga-beberkan-impor-migas-defisit-us-2776-m-jadi-beban-rupiah",
-   "score": 7,
+   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
+   "score": 6,
    "categories": [
-    "kurs",
-    "makro",
-    "komoditas"
+    "kebijakan",
+    "global"
    ],
    "tickers": [],
    "flags": [],
@@ -279,142 +443,47 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-31T14:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
-   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
-   "score": 6,
-   "categories": [
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T13:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Transaksi Derivatif BEI Melonjak 45% di 2026, Ada 3 Saham Asing Baru",
-   "link": "https://www.cnbcindonesia.com/market/20261231121023-17-798759/transaksi-derivatif-bei-melonjak-45-di-2026-ada-3-saham-asing-baru",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T12:25+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "MNC Sekuritas Kena Sanksi BEI, Apa Sebabnya?",
-   "link": "https://www.cnbcindonesia.com/market/20261231112634-17-798734/mnc-sekuritas-kena-sanksi-bei-apa-sebabnya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T10:30+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Denda Sinarmas Sekuritas Rp7 M, Bos Ikut Kena Sanksi, Ini Sebabnya",
-   "link": "https://www.cnbcindonesia.com/market/20261231101607-17-798692/ojk-denda-sinarmas-sekuritas-rp7-m-bos-ikut-kena-sanksi-ini-sebabnya",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T09:25+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: BEI Resmi Tutup Perdagangan Bursa Saham RI 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261231085832-19-798648/video-bei-resmi-tutup-perdagangan-bursa-saham-ri-2026",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T06:45+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Bursa Asia Diprediksi Melemah usai Risalah Hawkish The Fed",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132027/bursa-asia-diprediksi-melemah-usai-risalah-hawkish-the-fed",
-   "score": 6,
-   "categories": [
-    "global",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T06:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Risalah The Fed: Kenaikan Suku Bunga Lanjutan Dinilai Masih Perlu",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132024/risalah-the-fed-kenaikan-suku-bunga-lanjutan-dinilai-masih-perlu",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T19:20+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Beber Mekanisme Pengembalian Dana Korban Manipulasi Saham",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132011/ojk-beber-mekanisme-pengembalian-dana-korban-manipulasi-saham",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-30T19:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sebut Presiden Absen di Pembukaan Perdagangan Bursa 2027",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132009/ojk-sebut-presiden-absen-di-pembukaan-perdagangan-bursa-2027",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "pasar"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
   }
  ],
- "watchlist_hits": []
+ "watchlist_hits": [
+  {
+   "published": "2026-12-31T15:39+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham",
+   "link": "https://investasi.kontan.co.id/news/realisasi-buyback-indofood-sukses-makmur-indf-sudah-mencapai-216-juta-saham",
+   "score": 9,
+   "categories": [
+    "pasar",
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "ICBP",
+    "INDF"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T19:00+07:00",
+   "source": "kontan_industri",
+   "tier": 3,
+   "title": "Isuzu Astra Motor Indonesia Sebut Pasar Kendaraan Niaga Masih Tumbuh di 2027",
+   "link": "https://industri.kontan.co.id/news/isuzu-astra-motor-indonesia-sebut-pasar-kendaraan-niaga-masih-tumbuh-di-2027",
+   "score": 4,
+   "categories": [
+    "emiten"
+   ],
+   "tickers": [
+    "ASII"
+   ],
+   "flags": [
+    "watchlist"
+   ],
+   "also_in": []
+  }
+ ]
 }
