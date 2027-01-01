@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2027-01-01T19:30+07:00",
+ "generated_for": "2027-01-01T22:00+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 655,
- "kept": 200,
- "dropped_noise": 9,
+ "scanned": 607,
+ "kept": 181,
+ "dropped_noise": 7,
  "items": [
   {
    "published": "2026-12-31T17:10+07:00",
@@ -294,44 +294,6 @@
    ]
   },
   {
-   "published": "2026-12-31T09:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
-   "published": "2026-12-31T09:10+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah",
-   "score": 7,
-   "categories": [
-    "kebijakan"
-   ],
-   "tickers": [],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market",
-    "kontan_keuangan"
-   ]
-  },
-  {
    "published": "2027-01-01T13:00+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
@@ -435,6 +397,36 @@
    "categories": [
     "kebijakan",
     "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T14:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
+   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T14:10+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
+   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
+   "score": 6,
+   "categories": [
+    "pasar",
+    "kurs"
    ],
    "tickers": [],
    "flags": [],

@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2027-01-01T19:30+07:00 WIB | jendela 36 jam | dipindai 655, lolos 200, dibuang sebagai noise 9.
+Berita terbaru: 2027-01-01T22:00+07:00 WIB | jendela 36 jam | dipindai 607, lolos 181, dibuang sebagai noise 7.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -24,8 +24,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-31 13:37 bloomberg_technoz: Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA [BBCA] (pasar/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca>
 - **7** T3 12-31 13:35 cnbc_indonesia_market: WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T [WIKA] (kurs/emiten; terkonfirmasi, juga di kontan_investasi) <https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t>
 - **7** T3 12-31 13:35 cnbc_indonesia_market: WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T [WIKA] (kurs/emiten; terkonfirmasi, juga di kontan_investasi) <https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t>
-- **7** T3 12-31 09:10 bloomberg_technoz: OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market/kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah>
-- **7** T3 12-31 09:10 bloomberg_technoz: OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market/kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah>
 - **6** T3 01-01 13:00 cnbc_indonesia_market: Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027>
 - **6** T3 01-01 12:45 cnbc_indonesia_market: Ekspor Satu Pintu via NADI Resmi Berlaku, DSI Cek 58.000 Ton Batu Bara (komoditas; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_news) <https://www.cnbcindonesia.com/market/20270101121203-17-799063/ekspor-satu-pintu-via-nadi-resmi-berlaku-dsi-cek-58000-ton-batu-bara>
 - **6** T3 01-01 12:30 bloomberg_technoz: OJK Sanksi 17 Nama dari 5 Sekuritas, Denda Rp20,88 M (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132116/ojk-sanksi-17-nama-dari-5-sekuritas-denda-rp20-88-m>
@@ -33,3 +31,5 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
 - **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
+- **6** T3 12-31 14:10 cnbc_indonesia_market: Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri>
+- **6** T3 12-31 14:10 cnbc_indonesia_market: Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri>
