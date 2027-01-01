@@ -1,11 +1,11 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2027-01-01T10:30+07:00",
+ "generated_for": "2027-01-01T19:30+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 608,
- "kept": 194,
- "dropped_noise": 7,
+ "scanned": 655,
+ "kept": 200,
+ "dropped_noise": 9,
  "items": [
   {
    "published": "2026-12-31T17:10+07:00",
@@ -177,38 +177,6 @@
    "also_in": []
   },
   {
-   "published": "2026-12-31T06:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T06:30+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
    "published": "2026-12-31T19:20+07:00",
    "source": "kontan_investasi",
    "tier": 3,
@@ -364,75 +332,109 @@
    ]
   },
   {
-   "published": "2026-12-31T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T18:52+07:00",
+   "published": "2027-01-01T13:00+07:00",
    "source": "cnbc_indonesia_market",
    "tier": 3,
-   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T18:52+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T14:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
-   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
+   "title": "Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027",
    "score": 6,
    "categories": [
     "pasar",
     "kurs"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T12:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Ekspor Satu Pintu via NADI Resmi Berlaku, DSI Cek 58.000 Ton Batu Bara",
+   "link": "https://www.cnbcindonesia.com/market/20270101121203-17-799063/ekspor-satu-pintu-via-nadi-resmi-berlaku-dsi-cek-58000-ton-batu-bara",
+   "score": 6,
+   "categories": [
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "bloomberg_technoz",
+    "cnbc_indonesia_news"
+   ]
+  },
+  {
+   "published": "2027-01-01T12:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Sanksi 17 Nama dari 5 Sekuritas, Denda Rp20,88 M",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132116/ojk-sanksi-17-nama-dari-5-sekuritas-denda-rp20-88-m",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T21:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T21:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T18:52+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2026-12-31T18:52+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
+   "score": 6,
+   "categories": [
+    "kebijakan",
+    "global"
    ],
    "tickers": [],
    "flags": [],

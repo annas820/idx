@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2027-01-01T10:30+07:00 WIB | jendela 36 jam | dipindai 608, lolos 194, dibuang sebagai noise 7.
+Berita terbaru: 2027-01-01T19:30+07:00 WIB | jendela 36 jam | dipindai 655, lolos 200, dibuang sebagai noise 9.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -18,8 +18,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **8** T3 12-31 12:19 cnbc_indonesia_news: Video: Ekonom Ungkap Efek Kenaikan Minyak- Rupiah Melemah ke APBN 2026 (global/kurs/makro) <https://www.cnbcindonesia.com/news/20261231114639-8-798747/video-ekonom-ungkap-efek-kenaikan-minyak-rupiah-melemah-ke-apbn-2026>
 - **8** T3 12-31 11:50 cnbc_indonesia_market: Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun>
 - **8** T3 12-31 11:50 cnbc_indonesia_market: Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun>
-- **8** T3 12-31 06:30 bloomberg_technoz: Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga>
-- **8** T3 12-31 06:30 bloomberg_technoz: Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga>
 - **7** T3 12-31 19:20 kontan_investasi: WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Total Rp 10,27 Triliun [WIKA] (kurs/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://investasi.kontan.co.id/news/wika-capai-100-persetujuan-restrukturisasi-surat-utang-total-rp-1027-triliun>
 - **7** T3 12-31 15:04 kontan_investasi: ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan [ICBP] (pasar/korporasi/emiten) <https://investasi.kontan.co.id/news/icbp-tuntaskan-buyback-858000-saham-sahamnya-telah-menguat-489-dalam-tiga-bulan>
 - **7** T3 12-31 13:37 bloomberg_technoz: Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA [BBCA] (pasar/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca>
@@ -28,8 +26,10 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **7** T3 12-31 13:35 cnbc_indonesia_market: WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T [WIKA] (kurs/emiten; terkonfirmasi, juga di kontan_investasi) <https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t>
 - **7** T3 12-31 09:10 bloomberg_technoz: OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market/kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah>
 - **7** T3 12-31 09:10 bloomberg_technoz: OJK Beri Izin Usaha Asuransi Jiwa Generali Indonesia Syariah (kebijakan; terkonfirmasi, juga di cnbc_indonesia_market/kontan_keuangan) <https://www.bloombergtechnoz.com/detail-news/132037/ojk-beri-izin-usaha-asuransi-jiwa-generali-indonesia-syariah>
+- **6** T3 01-01 13:00 cnbc_indonesia_market: Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027>
+- **6** T3 01-01 12:45 cnbc_indonesia_market: Ekspor Satu Pintu via NADI Resmi Berlaku, DSI Cek 58.000 Ton Batu Bara (komoditas; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_news) <https://www.cnbcindonesia.com/market/20270101121203-17-799063/ekspor-satu-pintu-via-nadi-resmi-berlaku-dsi-cek-58000-ton-batu-bara>
+- **6** T3 01-01 12:30 bloomberg_technoz: OJK Sanksi 17 Nama dari 5 Sekuritas, Denda Rp20,88 M (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132116/ojk-sanksi-17-nama-dari-5-sekuritas-denda-rp20-88-m>
 - **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
 - **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
-- **6** T3 12-31 14:10 cnbc_indonesia_market: Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri>
