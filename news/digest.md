@@ -1,6 +1,6 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2027-01-01T04:57+07:00 WIB | jendela 36 jam | dipindai 713, lolos 240, dibuang sebagai noise 8.
+Berita terbaru: 2027-01-01T10:30+07:00 WIB | jendela 36 jam | dipindai 608, lolos 194, dibuang sebagai noise 7.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Menyentuh watchlist
@@ -20,8 +20,6 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **8** T3 12-31 11:50 cnbc_indonesia_market: Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun>
 - **8** T3 12-31 06:30 bloomberg_technoz: Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga>
 - **8** T3 12-31 06:30 bloomberg_technoz: Harga Emas Turun Usai The Fed Sinyalkan Kenaikan Suku Bunga (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132026/harga-emas-turun-usai-the-fed-sinyalkan-kenaikan-suku-bunga>
-- **8** T3 12-30 19:15 cnbc_indonesia_market: OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa>
-- **8** T3 12-30 19:15 cnbc_indonesia_market: OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA [DSSA] (kebijakan/pasar/emiten) <https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa>
 - **7** T3 12-31 19:20 kontan_investasi: WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Total Rp 10,27 Triliun [WIKA] (kurs/emiten; terkonfirmasi, juga di cnbc_indonesia_market) <https://investasi.kontan.co.id/news/wika-capai-100-persetujuan-restrukturisasi-surat-utang-total-rp-1027-triliun>
 - **7** T3 12-31 15:04 kontan_investasi: ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan [ICBP] (pasar/korporasi/emiten) <https://investasi.kontan.co.id/news/icbp-tuntaskan-buyback-858000-saham-sahamnya-telah-menguat-489-dalam-tiga-bulan>
 - **7** T3 12-31 13:37 bloomberg_technoz: Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA [BBCA] (pasar/komoditas/emiten) <https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca>
@@ -33,3 +31,5 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
+- **6** T3 12-31 18:52 cnbc_indonesia_market: OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi (kebijakan/global) <https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi>
+- **6** T3 12-31 14:10 cnbc_indonesia_market: Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri>
