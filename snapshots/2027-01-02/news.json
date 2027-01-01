@@ -1,0 +1,282 @@
+{
+  "schema": "idx.news.v1",
+  "provider": "news",
+  "fetched_at": "2027-01-01T18:21:26Z",
+  "cached": false,
+  "stale": false,
+  "warnings": [
+    "kontan/investasi: HTTP 403",
+    "kontan/industri: HTTP 403"
+  ],
+  "data": {
+    "symbol": null,
+    "matched_name": null,
+    "sources": [
+      "kontan/investasi",
+      "kontan/keuangan",
+      "kontan/industri",
+      "cnbcindonesia/market",
+      "cnbcindonesia/research"
+    ],
+    "scanned": 218,
+    "company_matches": 0,
+    "company_only": false,
+    "items": [
+      {
+        "title": "RoI Dana Pensiun Turun pada Oktober 2026, Ini Penjelasan ADPI",
+        "url": "https://keuangan.kontan.co.id/news/roi-dana-pensiun-turun-pada-oktober-2026-ini-penjelasan-adpi",
+        "source": "kontan/keuangan",
+        "published": "2027-01-01T22:00:56+07:00",
+        "summary": "RoI dana pensiun turun menjadi 1,33% pada Oktober 2026. ADPI mengungkap dampak suku bunga tinggi dan peluang investasi pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "turun"
+        ]
+      },
+      {
+        "title": "Binance Wallet Stop Sementara Pengirimin Kripto Pasca Insiden Relay",
+        "url": "https://www.cnbcindonesia.com/market/20270101203356-17-799126/binance-wallet-stop-sementara-pengirimin-kripto-pasca-insiden-relay",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T21:45:57+07:00",
+        "summary": "Binance Wallet telah menghentikan sementara jalur jembatan lintas rantai yang didukung Relay pada Jumat (1/1/2027).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Telkom Indonesia (TLKM) Merger Dua Anak Usahanya Ini",
+        "url": "https://www.cnbcindonesia.com/market/20270101184903-17-799118/telkom-indonesia--tlkm--merger-dua-anak-usahanya-ini",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T21:15:04+07:00",
+        "summary": "PT Telkom Indonesia (Persero) Tbk. (TLKM) menggabungkan dua anak usahanya, yakni PT Telkom Akses dan PT Infrastruktur Telekomunikasi Indonesia (Telkominfra).",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Ngeri! 7 Alutsista Supercanggih Dunia Debut di 2027-Ada Jet Pesanan RI",
+        "url": "https://www.cnbcindonesia.com/research/20261215151054-128-794427/ngeri-7-alutsista-supercanggih-dunia-debut-di-2027-ada-jet-pesanan-ri",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T20:15:11+07:00",
+        "summary": "Tahun 2027 tampaknya bakal menjadi tahun yang menarik bagi para pencinta dunia militer.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Dirut PTBA Blak-blakan Soal Ekspor Batu Bara Perdana Diawasi DSI",
+        "url": "https://www.cnbcindonesia.com/market/20270101172439-17-799106/dirut-ptba-blak-blakan-soal-ekspor-batu-bara-perdana-diawasi-dsi",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T19:45:05+07:00",
+        "summary": "PT Bukit Asam (Persero) Tbk (PTBA) menjadi peserta pertama implementasi sistem NADI yang diawasi langsung oleh DSI.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kalahkan Kerupuk, Parfum Jadi Produk Terlaris FMCG! Laku Jutaan Botol",
+        "url": "https://www.cnbcindonesia.com/research/20270101144341-128-799089/kalahkan-kerupuk-parfum-jadi-produk-terlaris-fmcg-laku-jutaan-botol",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T19:15:40+07:00",
+        "summary": "Produk kecantikan dan kebutuhan FMCG menjadi salah satu kategori yang ramai diburu konsumen",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Komoditas Dunia Jungkir Balik! Pengusaha Sawit Tertawa-Siapa Menangis?",
+        "url": "https://www.cnbcindonesia.com/research/20270101134942-128-799080/komoditas-dunia-jungkir-balik-pengusaha-sawit-tertawa-siapa-menangis",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T18:15:30+07:00",
+        "summary": "Pasar komoditas global mengalami gejolak besar sepanjang 2026.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Sedih! Daftar Hewan Dunia yang Punah pada 2026, Ada dari Indonesia!",
+        "url": "https://www.cnbcindonesia.com/research/20261231142031-128-798834/sedih-daftar-hewan-dunia-yang-punah-pada-2026-ada-dari-indonesia",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T17:15:04+07:00",
+        "summary": "Kepunahan satu spesies bukan sekadar hilangnya satu jenis hewan dari muka bumi",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Gawat! Bank-Bank Dibobol Maling Digital, Duit Nasabah Rp367M Raib",
+        "url": "https://www.cnbcindonesia.com/market/20270101150743-17-799099/gawat-bank-bank-dibobol-maling-digital-duit-nasabah-rp367m-raib",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T16:45:41+07:00",
+        "summary": "Serangan siber di Asia menyebabkan kerugian hingga US$20 juta dari rekening nasabah.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": -1.0,
+        "positive_terms": [],
+        "negative_terms": [
+          "kerugian"
+        ]
+      },
+      {
+        "title": "Deretan 10 Orang Terkaya di Dunia Awal 2027, Hartanya Bikin Melongo",
+        "url": "https://www.cnbcindonesia.com/market/20270101144325-17-799088/deretan-10-orang-terkaya-di-dunia-awal-2027-hartanya-bikin-melongo",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T16:30:25+07:00",
+        "summary": "Elon Musk tetap sebagai orang terkaya di dunia dengan kekayaan US$953,2 miliar. Jeff Bezos dan Mark Zuckerberg mengikuti di posisi kedua dan ketiga.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "2027 Jadi Penentuan! 6 Tren Besar Ini Bakal Guncang Pasar Energi Dunia",
+        "url": "https://www.cnbcindonesia.com/research/20261230123629-128-798396/2027-jadi-penentuan-6-tren-besar-ini-bakal-guncang-pasar-energi-dunia",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T16:15:35+07:00",
+        "summary": "Surplus minyak, pelemahan OPEC, cadangan minyak China, prospek batu bara, mahalnya listrik Eropa, dan ledakan AI akan mewarnai pasar energi global pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "surplus"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Terbaru! Ini Aturan Saldo Minimum Bank Mandiri-BRI-BNI Januari 2027",
+        "url": "https://www.cnbcindonesia.com/market/20270101143754-17-799087/terbaru-ini-aturan-saldo-minimum-bank-mandiri-bri-bni-januari-2027",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T15:55:54+07:00",
+        "summary": "Ketahui batas minimum saldo mengendap di berbagai bank untuk menjaga rekening aktif dan menutup biaya administrasi. Temukan rinciannya di sini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "CNAF Optimis Bisnis Pembiayaan Kendaraan Tetap Baik pada Tahun 2027",
+        "url": "https://keuangan.kontan.co.id/news/cnaf-optimis-bisnis-pembiayaan-kendaraan-tetap-baik-pada-tahun-2027",
+        "source": "kontan/keuangan",
+        "published": "2027-01-01T15:05:50+07:00",
+        "summary": "CIMB Niaga Auto Finance (CNAF) melihat peluang bisnis pembiayaan kendaraan masih terbuka pada tahun ini.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "optimis"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Daftar Harga Pangan Naik Paling Brutal di 2026, Cabai Rawit Mengamuk",
+        "url": "https://www.cnbcindonesia.com/research/20270101113035-128-799059/daftar-harga-pangan-naik-paling-brutal-di-2026-cabai-rawit-mengamuk",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T15:00:14+07:00",
+        "summary": "Harga sejumlah bahan pangan mengalami kenaikan sepanjang 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "naik",
+          "kenaikan"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Puluhan Bank Tutup di 2026, Jawa Barat Sumbang Paling Banyak",
+        "url": "https://www.cnbcindonesia.com/market/20270101132931-17-799066/puluhan-bank-tutup-di-2026-jawa-barat-sumbang-paling-banyak",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T14:45:04+07:00",
+        "summary": "OJK mencabut izin usaha 20 bank perekonomian rakyat sepanjang 2026, akibat lemahnya tata kelola.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Bank Nobu Perkuat Sinergi Dukung Program 3 Juta Rumah",
+        "url": "https://keuangan.kontan.co.id/news/bank-nobu-perkuat-sinergi-dukung-program-3-juta-rumah",
+        "source": "kontan/keuangan",
+        "published": "2027-01-01T14:36:56+07:00",
+        "summary": "Bank Nobu memperkuat kolaborasi pembiayaan untuk mempercepat akses masyarakat terhadap hunian layak dan terjangkau",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "BTN, BRI hingga BCA Beberkan Kekuatan Modal untuk Ekspansi Tahun 2027",
+        "url": "https://keuangan.kontan.co.id/news/btn-bri-hingga-bca-beberkan-kekuatan-modal-untuk-ekspansi-tahun-2027",
+        "source": "kontan/keuangan",
+        "published": "2027-01-01T14:24:12+07:00",
+        "summary": "BTN, BRI, CIMB Niaga, dan BCA menyiapkan permodalan untuk mendukung ekspansi bisnis dan penugasan pemerintah pada 2027.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "ekspansi"
+        ],
+        "negative_terms": []
+      },
+      {
+        "title": "Fantastis! Tutup 2026, Harta Elon Musk Salip Nilai PDB Belgia-Samsung",
+        "url": "https://www.cnbcindonesia.com/market/20270101124224-17-799064/fantastis-tutup-2026-harta-elon-musk-salip-nilai-pdb-belgia-samsung",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T14:00:43+07:00",
+        "summary": "Elon Musk menutup 2026 sebagai orang terkaya dunia dengan kekayaan US$953,2 miliar, lebih tinggi dari PDB Belgia dan Argentina.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Kapan Perdagangan Bursa Pertama di 2027? Cek Jadwalnya",
+        "url": "https://www.cnbcindonesia.com/market/20270101120409-17-799061/kapan-perdagangan-bursa-pertama-di-2027-cek-jadwalnya",
+        "source": "cnbcindonesia/market",
+        "published": "2027-01-01T13:45:09+07:00",
+        "summary": "Perdagangan saham di BEI libur pada 1 Januari 2027. Bursa dibuka kembali pada 4 Januari dan akan tutup pada 5 Januari untuk Isra Mikraj.",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 0.0,
+        "positive_terms": [],
+        "negative_terms": []
+      },
+      {
+        "title": "Rekor Terburuk! Hacker Menggila, Pencurian Kripto Tembus Rp184 Triliun",
+        "url": "https://www.cnbcindonesia.com/research/20270101102841-128-799056/rekor-terburuk-hacker-menggila-pencurian-kripto-tembus-rp184-triliun",
+        "source": "cnbcindonesia/research",
+        "published": "2027-01-01T13:15:34+07:00",
+        "summary": "Industri mata uang kripto menghadapi gelombang serangan siber sepanjang 2026",
+        "matched_by": "all",
+        "scope": "market",
+        "sentiment": 1.0,
+        "positive_terms": [
+          "rekor"
+        ],
+        "negative_terms": []
+      }
+    ]
+  }
+}
