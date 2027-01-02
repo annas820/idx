@@ -1,66 +1,13 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2027-01-01T22:00+07:00",
+ "generated_for": "2027-01-02T08:45+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 607,
- "kept": 181,
- "dropped_noise": 7,
+ "scanned": 161,
+ "kept": 49,
+ "dropped_noise": 3,
  "items": [
   {
-   "published": "2026-12-31T17:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T17:10+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
-   "score": 9,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "kurs"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T15:39+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham",
-   "link": "https://investasi.kontan.co.id/news/realisasi-buyback-indofood-sukses-makmur-indf-sudah-mencapai-216-juta-saham",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "ICBP",
-    "INDF"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
    "published": "2026-12-31T21:06+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
@@ -91,207 +38,6 @@
    "tickers": [],
    "flags": [],
    "also_in": []
-  },
-  {
-   "published": "2026-12-31T12:46+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Mayoritas Bursa Asia Melemah - Harga Minyak dan Batu Bara Menguat",
-   "link": "https://www.cnbcindonesia.com/market/20261231122838-19-798765/video-mayoritas-bursa-asia-melemah--harga-minyak-batu-bara-menguat",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T12:46+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Mayoritas Bursa Asia Melemah - Harga Minyak dan Batu Bara Menguat",
-   "link": "https://www.cnbcindonesia.com/market/20261231122838-19-798765/video-mayoritas-bursa-asia-melemah--harga-minyak-batu-bara-menguat",
-   "score": 8,
-   "categories": [
-    "global",
-    "pasar",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T12:19+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Video: Ekonom Ungkap Efek Kenaikan Minyak- Rupiah Melemah ke APBN 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261231114639-8-798747/video-ekonom-ungkap-efek-kenaikan-minyak-rupiah-melemah-ke-apbn-2026",
-   "score": 8,
-   "categories": [
-    "global",
-    "kurs",
-    "makro"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T11:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T11:50+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "pasar",
-    "emiten"
-   ],
-   "tickers": [
-    "DSSA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T19:20+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Total Rp 10,27 Triliun",
-   "link": "https://investasi.kontan.co.id/news/wika-capai-100-persetujuan-restrukturisasi-surat-utang-total-rp-1027-triliun",
-   "score": 7,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "cnbc_indonesia_market"
-   ]
-  },
-  {
-   "published": "2026-12-31T15:04+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan",
-   "link": "https://investasi.kontan.co.id/news/icbp-tuntaskan-buyback-858000-saham-sahamnya-telah-menguat-489-dalam-tiga-bulan",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "ICBP"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T13:37+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T13:37+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Korban Keganasan 2026: Emas, Bitcoin, Sampai Saham BBCA",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132067/korban-keganasan-2026-emas-bitcoin-sampai-saham-bbca",
-   "score": 7,
-   "categories": [
-    "pasar",
-    "komoditas",
-    "emiten"
-   ],
-   "tickers": [
-    "BBCA"
-   ],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T13:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T",
-   "link": "https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t",
-   "score": 7,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
-  },
-  {
-   "published": "2026-12-31T13:35+07:00",
-   "source": "cnbc_indonesia_market",
-   "tier": 3,
-   "title": "WIKA Capai 100% Persetujuan Restrukturisasi Surat Utang Rp10,27 T",
-   "link": "https://www.cnbcindonesia.com/market/20261231132958-17-798805/wika-capai-100-persetujuan-restrukturisasi-surat-utang-rp1027-t",
-   "score": 7,
-   "categories": [
-    "kurs",
-    "emiten"
-   ],
-   "tickers": [
-    "WIKA"
-   ],
-   "flags": [
-    "terkonfirmasi"
-   ],
-   "also_in": [
-    "kontan_investasi"
-   ]
   },
   {
    "published": "2027-01-01T13:00+07:00",
@@ -373,14 +119,246 @@
    "also_in": []
   },
   {
-   "published": "2026-12-31T18:52+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2027-01-01T14:45+07:00",
+   "source": "kontan_investasi",
    "tier": 3,
-   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
-   "score": 6,
+   "title": "Prospek Saham Petrokimia 2027: TPIA dan FPNI Berpeluang Bangkit?",
+   "link": "https://investasi.kontan.co.id/news/prospek-saham-petrokimia-2027-tpia-dan-fpni-berpeluang-bangkit",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "FPNI",
+    "TPIA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T14:39+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Begini Prospek Investasi Emas pada 2027 di Tengah Tingginya Suku Bunga",
+   "link": "https://investasi.kontan.co.id/news/begini-prospek-investasi-emas-pada-2027-di-tengah-tingginya-suku-bunga",
+   "score": 5,
    "categories": [
     "kebijakan",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T13:00+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Pengadilan China Nyatakan Unit Utama Evergrande Pailit",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132118/pengadilan-china-nyatakan-unit-utama-evergrande-pailit",
+   "score": 5,
+   "categories": [
+    "kredit",
+    "korporasi"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T11:25+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Trump Bikin Gebrakan di Awal 2027, Tarif Tembaga AS Naik 15%",
+   "link": "https://www.cnbcindonesia.com/news/20270101092324-4-799051/trump-bikin-gebrakan-di-awal-2027-tarif-tembaga-as-naik-15",
+   "score": 5,
+   "categories": [
+    "global",
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T08:47+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Daftar Saham LQ45 dengan PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45%",
+   "link": "https://investasi.kontan.co.id/news/daftar-saham-lq45-dengan-per-terendah-tertinggi-30-desember-2026-bumi-naik-345",
+   "score": 5,
+   "categories": [
+    "pasar",
+    "emiten"
+   ],
+   "tickers": [
+    "BUMI"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T08:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Menkeu Suahasil Tulis Surat Buat Semua Pegawai, Ungkit APBN 2026",
+   "link": "https://www.cnbcindonesia.com/news/20270101065810-4-799015/menkeu-suahasil-tulis-surat-buat-semua-pegawai-ungkit-apbn-2026",
+   "score": 5,
+   "categories": [
+    "kebijakan",
+    "makro"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T21:15+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Telkom Indonesia (TLKM) Merger Dua Anak Usahanya Ini",
+   "link": "https://www.cnbcindonesia.com/market/20270101184903-17-799118/telkom-indonesia--tlkm--merger-dua-anak-usahanya-ini",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "TLKM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T19:45+07:00",
+   "source": "cnbc_indonesia_market",
+   "tier": 3,
+   "title": "Dirut PTBA Blak-blakan Soal Ekspor Batu Bara Perdana Diawasi DSI",
+   "link": "https://www.cnbcindonesia.com/market/20270101172439-17-799106/dirut-ptba-blak-blakan-soal-ekspor-batu-bara-perdana-diawasi-dsi",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "PTBA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T19:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Laba TINS Meroket 584% Jadi Rp4,12 Triliun, Segini Setoran ke Negara",
+   "link": "https://www.cnbcindonesia.com/news/20270101170022-4-799105/laba-tins-meroket-584-jadi-rp412-triliun-segini-setoran-ke-negara",
+   "score": 4,
+   "categories": [
+    "korporasi",
+    "emiten"
+   ],
+   "tickers": [
+    "TINS"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T17:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "PTBA Catat Ekspor Batu Bara 15,6 Juta Ton per September 2026",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132126/ptba-catat-ekspor-batu-bara-15-6-juta-ton-per-september-2026",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "PTBA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T17:30+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Perdana Dikawal DSI, 58.000 Ton Batu Bara PTBA Diekspor ke Bangladesh",
+   "link": "https://www.cnbcindonesia.com/news/20270101154232-4-799101/perdana-dikawal-dsi-58000-ton-batu-bara-ptba-diekspor-ke-bangladesh",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "PTBA"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-01T13:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "NADI Resmi Beroperasi, Ekspor 58 Ribu Ton Batu Bara ke Bangladesh",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132119/nadi-resmi-beroperasi-ekspor-58-ribu-ton-batu-bara-ke-bangladesh",
+   "score": 4,
+   "categories": [
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2027-01-01T09:45+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Resmi! Ekspor Batu Bara, CPO-Ferroalloy Via DSI Berlaku 1 Januari 2027",
+   "link": "https://www.cnbcindonesia.com/news/20270101075824-4-799022/resmi-ekspor-batu-bara-cpo-ferroalloy-via-dsi-berlaku-1-januari-2027",
+   "score": 4,
+   "categories": [
+    "komoditas"
+   ],
+   "tickers": [],
+   "flags": [
+    "terkonfirmasi"
+   ],
+   "also_in": [
+    "cnbc_indonesia_market"
+   ]
+  },
+  {
+   "published": "2027-01-01T07:00+07:00",
+   "source": "kontan_investasi",
+   "tier": 3,
+   "title": "Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.427.000 Per Gram, Jumat (/1/1/2027)",
+   "link": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2427000-per-gram-jumat-112027",
+   "score": 4,
+   "categories": [
+    "komoditas",
+    "emiten"
+   ],
+   "tickers": [
+    "ANTM"
+   ],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-02T08:45+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Bunker Mojtaba Khamenei Kena Hantam dalam Serangan AS-Israel ke Iran",
+   "link": "https://www.cnbcindonesia.com/news/20270102083053-4-799155/bunker-mojtaba-khamenei-kena-hantam-dalam-serangan-as-israel-ke-iran",
+   "score": 3,
+   "categories": [
     "global"
    ],
    "tickers": [],
@@ -388,14 +366,13 @@
    "also_in": []
   },
   {
-   "published": "2026-12-31T18:52+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2027-01-02T08:30+07:00",
+   "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "OJK Denda 5 Sekuritas Rp20,8 Miliar, Direksi-Sales Ikut Kena Sanksi",
-   "link": "https://www.cnbcindonesia.com/market/20261231184759-17-798941/ojk-denda-5-sekuritas-rp208-miliar-direksi-sales-ikut-kena-sanksi",
-   "score": 6,
+   "title": "AS dan Israel Kembali Serang Iran",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132139/as-dan-israel-kembali-serang-iran",
+   "score": 3,
    "categories": [
-    "kebijakan",
     "global"
    ],
    "tickers": [],
@@ -403,75 +380,33 @@
    "also_in": []
   },
   {
-   "published": "2026-12-31T14:10+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2027-01-02T08:19+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
-   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
-   "score": 6,
+   "title": "Breaking! AS Serang Iran, Rudal Seliweran di Timteng: UEA-Yordania",
+   "link": "https://www.cnbcindonesia.com/news/20270102081736-4-799153/breaking-as-serang-iran-rudal-seliweran-di-timteng-uea-yordania",
+   "score": 3,
    "categories": [
-    "pasar",
-    "kurs"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   },
   {
-   "published": "2026-12-31T14:10+07:00",
-   "source": "cnbc_indonesia_market",
+   "published": "2027-01-02T07:20+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
-   "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
-   "score": 6,
+   "title": "Perang Iran Meledak Lagi! Trump \"Kesetanan\"-Krisis Baru di Depan Mata",
+   "link": "https://www.cnbcindonesia.com/news/20270102070533-4-799142/perang-iran-meledak-lagi-trump-kesetanan-krisis-baru-di-depan-mata",
+   "score": 3,
    "categories": [
-    "pasar",
-    "kurs"
+    "global"
    ],
    "tickers": [],
    "flags": [],
    "also_in": []
   }
  ],
- "watchlist_hits": [
-  {
-   "published": "2026-12-31T15:39+07:00",
-   "source": "kontan_investasi",
-   "tier": 3,
-   "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham",
-   "link": "https://investasi.kontan.co.id/news/realisasi-buyback-indofood-sukses-makmur-indf-sudah-mencapai-216-juta-saham",
-   "score": 9,
-   "categories": [
-    "pasar",
-    "korporasi",
-    "emiten"
-   ],
-   "tickers": [
-    "ICBP",
-    "INDF"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T19:00+07:00",
-   "source": "kontan_industri",
-   "tier": 3,
-   "title": "Isuzu Astra Motor Indonesia Sebut Pasar Kendaraan Niaga Masih Tumbuh di 2027",
-   "link": "https://industri.kontan.co.id/news/isuzu-astra-motor-indonesia-sebut-pasar-kendaraan-niaga-masih-tumbuh-di-2027",
-   "score": 4,
-   "categories": [
-    "emiten"
-   ],
-   "tickers": [
-    "ASII"
-   ],
-   "flags": [
-    "watchlist"
-   ],
-   "also_in": []
-  }
- ]
+ "watchlist_hits": []
 }
