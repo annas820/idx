@@ -1,39 +1,22 @@
 {
  "schema": "clo.news.digest.v1",
- "generated_for": "2027-01-02T08:45+07:00",
+ "generated_for": "2027-01-02T15:45+07:00",
  "window_hours": 36,
  "min_score": 3,
- "scanned": 161,
- "kept": 49,
- "dropped_noise": 3,
+ "scanned": 170,
+ "kept": 60,
+ "dropped_noise": 4,
  "items": [
   {
-   "published": "2026-12-31T21:06+07:00",
-   "source": "bloomberg_technoz",
+   "published": "2027-01-02T14:45+07:00",
+   "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023",
-   "score": 8,
+   "title": "Krisis Listrik di Negeri Kaya Minyak, Pasrah Menunggu Bantuan Asing",
+   "link": "https://www.cnbcindonesia.com/news/20270102132638-4-799190/krisis-listrik-di-negeri-kaya-minyak-pasrah-menunggu-bantuan-asing",
+   "score": 6,
    "categories": [
-    "kebijakan",
     "global",
-    "komoditas"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T21:06+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023",
-   "score": 8,
-   "categories": [
-    "kebijakan",
-    "global",
-    "komoditas"
+    "pasar"
    ],
    "tickers": [],
    "flags": [],
@@ -79,36 +62,6 @@
    "tier": 3,
    "title": "OJK Sanksi 17 Nama dari 5 Sekuritas, Denda Rp20,88 M",
    "link": "https://www.bloombergtechnoz.com/detail-news/132116/ojk-sanksi-17-nama-dari-5-sekuritas-denda-rp20-88-m",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
-   "score": 6,
-   "categories": [
-    "kebijakan",
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2026-12-31T21:00+07:00",
-   "source": "bloomberg_technoz",
-   "tier": 3,
-   "title": "OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang",
    "score": 6,
    "categories": [
     "kebijakan",
@@ -352,25 +305,11 @@
    "also_in": []
   },
   {
-   "published": "2027-01-02T08:45+07:00",
-   "source": "cnbc_indonesia_news",
-   "tier": 3,
-   "title": "Bunker Mojtaba Khamenei Kena Hantam dalam Serangan AS-Israel ke Iran",
-   "link": "https://www.cnbcindonesia.com/news/20270102083053-4-799155/bunker-mojtaba-khamenei-kena-hantam-dalam-serangan-as-israel-ke-iran",
-   "score": 3,
-   "categories": [
-    "global"
-   ],
-   "tickers": [],
-   "flags": [],
-   "also_in": []
-  },
-  {
-   "published": "2027-01-02T08:30+07:00",
+   "published": "2027-01-02T15:30+07:00",
    "source": "bloomberg_technoz",
    "tier": 3,
-   "title": "AS dan Israel Kembali Serang Iran",
-   "link": "https://www.bloombergtechnoz.com/detail-news/132139/as-dan-israel-kembali-serang-iran",
+   "title": "AS Tangguhkan Pengawalan Tanker yang Lintasi Selat Hormuz",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132154/as-tangguhkan-pengawalan-tanker-yang-lintasi-selat-hormuz",
    "score": 3,
    "categories": [
     "global"
@@ -380,11 +319,11 @@
    "also_in": []
   },
   {
-   "published": "2027-01-02T08:19+07:00",
+   "published": "2027-01-02T15:30+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Breaking! AS Serang Iran, Rudal Seliweran di Timteng: UEA-Yordania",
-   "link": "https://www.cnbcindonesia.com/news/20270102081736-4-799153/breaking-as-serang-iran-rudal-seliweran-di-timteng-uea-yordania",
+   "title": "Potret Perang Saudara di Tanah Arab, Warga Sipil Jadi Korban",
+   "link": "https://www.cnbcindonesia.com/news/20270102065041-7-799135/potret-perang-saudara-di-tanah-arab-warga-sipil-jadi-korban",
    "score": 3,
    "categories": [
     "global"
@@ -394,11 +333,67 @@
    "also_in": []
   },
   {
-   "published": "2027-01-02T07:20+07:00",
+   "published": "2027-01-02T14:37+07:00",
    "source": "cnbc_indonesia_news",
    "tier": 3,
-   "title": "Perang Iran Meledak Lagi! Trump \"Kesetanan\"-Krisis Baru di Depan Mata",
-   "link": "https://www.cnbcindonesia.com/news/20270102070533-4-799142/perang-iran-meledak-lagi-trump-kesetanan-krisis-baru-di-depan-mata",
+   "title": "Iran Murka, AS - Israel Lakukan Penyerangan Jelang Pertemuan 6 Negara",
+   "link": "https://www.cnbcindonesia.com/news/20270102141456-4-799196/iran-murka-as--israel-lakukan-penyerangan-jelang-pertemuan-6-negara",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-02T14:15+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Analis Dunia: Saham Asia Diprediksi Tertekan",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132150/analis-dunia-saham-asia-diprediksi-tertekan",
+   "score": 3,
+   "categories": [
+    "pasar"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-02T13:45+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "UEA Tutup Sebagian Wilayah Udara Usai Serangan AS ke Iran",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132149/uea-tutup-sebagian-wilayah-udara-usai-serangan-as-ke-iran",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-02T13:30+07:00",
+   "source": "bloomberg_technoz",
+   "tier": 3,
+   "title": "Iran Ancam Serang Terminal Minyak di Teluk Persia",
+   "link": "https://www.bloombergtechnoz.com/detail-news/132148/iran-ancam-serang-terminal-minyak-di-teluk-persia",
+   "score": 3,
+   "categories": [
+    "global"
+   ],
+   "tickers": [],
+   "flags": [],
+   "also_in": []
+  },
+  {
+   "published": "2027-01-02T13:15+07:00",
+   "source": "cnbc_indonesia_news",
+   "tier": 3,
+   "title": "Iran Serang Balik Israel, Warga Tel Aviv Berlarian Cari Tempat Aman",
+   "link": "https://www.cnbcindonesia.com/news/20270102104708-7-799169/iran-serang-balik-israel-warga-tel-aviv-berlarian-cari-tempat-aman",
    "score": 3,
    "categories": [
     "global"

@@ -1,16 +1,13 @@
 # Digest berita (disaring otomatis)
 
-Berita terbaru: 2027-01-02T08:45+07:00 WIB | jendela 36 jam | dipindai 161, lolos 49, dibuang sebagai noise 3.
+Berita terbaru: 2027-01-02T15:45+07:00 WIB | jendela 36 jam | dipindai 170, lolos 60, dibuang sebagai noise 4.
 Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 3 = media lokal. `petunjuk` = rekomendasi pihak lain, bukan dasar keputusan. Judul saja; buka tautan untuk isi.
 
 ## Teratas
-- **8** T3 12-31 21:06 bloomberg_technoz: Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023 (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023>
-- **8** T3 12-31 21:06 bloomberg_technoz: Perang & Suku Bunga Naik Buat Emas Alami Periode Buruk Sejak 2023 (kebijakan/global/komoditas) <https://www.bloombergtechnoz.com/detail-news/132091/perang-suku-bunga-naik-buat-emas-alami-periode-buruk-sejak-2023>
+- **6** T3 01-02 14:45 cnbc_indonesia_news: Krisis Listrik di Negeri Kaya Minyak, Pasrah Menunggu Bantuan Asing (global/pasar) <https://www.cnbcindonesia.com/news/20270102132638-4-799190/krisis-listrik-di-negeri-kaya-minyak-pasrah-menunggu-bantuan-asing>
 - **6** T3 01-01 13:00 cnbc_indonesia_market: Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027 (pasar/kurs) <https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027>
 - **6** T3 01-01 12:45 cnbc_indonesia_market: Ekspor Satu Pintu via NADI Resmi Berlaku, DSI Cek 58.000 Ton Batu Bara (komoditas; terkonfirmasi, juga di bloomberg_technoz/cnbc_indonesia_news) <https://www.cnbcindonesia.com/market/20270101121203-17-799063/ekspor-satu-pintu-via-nadi-resmi-berlaku-dsi-cek-58000-ton-batu-bara>
 - **6** T3 01-01 12:30 bloomberg_technoz: OJK Sanksi 17 Nama dari 5 Sekuritas, Denda Rp20,88 M (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132116/ojk-sanksi-17-nama-dari-5-sekuritas-denda-rp20-88-m>
-- **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
-- **6** T3 12-31 21:00 bloomberg_technoz: OJK Sanksi 5 Sekuritas, Langgar Aturan Anti-Pencucian Uang (kebijakan/global) <https://www.bloombergtechnoz.com/detail-news/132100/ojk-sanksi-5-sekuritas-langgar-aturan-anti-pencucian-uang>
 - **5** T3 01-01 14:45 kontan_investasi: Prospek Saham Petrokimia 2027: TPIA dan FPNI Berpeluang Bangkit? [FPNI,TPIA] (pasar/emiten) <https://investasi.kontan.co.id/news/prospek-saham-petrokimia-2027-tpia-dan-fpni-berpeluang-bangkit>
 - **5** T3 01-01 14:39 kontan_investasi: Begini Prospek Investasi Emas pada 2027 di Tengah Tingginya Suku Bunga (kebijakan/komoditas) <https://investasi.kontan.co.id/news/begini-prospek-investasi-emas-pada-2027-di-tengah-tingginya-suku-bunga>
 - **5** T3 01-01 13:00 bloomberg_technoz: Pengadilan China Nyatakan Unit Utama Evergrande Pailit (kredit/korporasi) <https://www.bloombergtechnoz.com/detail-news/132118/pengadilan-china-nyatakan-unit-utama-evergrande-pailit>
@@ -25,7 +22,10 @@ Skor = bobot kategori + kode saham + watchlist + konfirmasi lintas sumber. Tier 
 - **4** T3 01-01 13:30 bloomberg_technoz: NADI Resmi Beroperasi, Ekspor 58 Ribu Ton Batu Bara ke Bangladesh (komoditas; terkonfirmasi, juga di cnbc_indonesia_market) <https://www.bloombergtechnoz.com/detail-news/132119/nadi-resmi-beroperasi-ekspor-58-ribu-ton-batu-bara-ke-bangladesh>
 - **4** T3 01-01 09:45 cnbc_indonesia_news: Resmi! Ekspor Batu Bara, CPO-Ferroalloy Via DSI Berlaku 1 Januari 2027 (komoditas; terkonfirmasi, juga di cnbc_indonesia_market) <https://www.cnbcindonesia.com/news/20270101075824-4-799022/resmi-ekspor-batu-bara-cpo-ferroalloy-via-dsi-berlaku-1-januari-2027>
 - **4** T3 01-01 07:00 kontan_investasi: Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.427.000 Per Gram, Jumat (/1/1/2027) [ANTM] (komoditas/emiten) <https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2427000-per-gram-jumat-112027>
-- **3** T3 01-02 08:45 cnbc_indonesia_news: Bunker Mojtaba Khamenei Kena Hantam dalam Serangan AS-Israel ke Iran (global) <https://www.cnbcindonesia.com/news/20270102083053-4-799155/bunker-mojtaba-khamenei-kena-hantam-dalam-serangan-as-israel-ke-iran>
-- **3** T3 01-02 08:30 bloomberg_technoz: AS dan Israel Kembali Serang Iran (global) <https://www.bloombergtechnoz.com/detail-news/132139/as-dan-israel-kembali-serang-iran>
-- **3** T3 01-02 08:19 cnbc_indonesia_news: Breaking! AS Serang Iran, Rudal Seliweran di Timteng: UEA-Yordania (global) <https://www.cnbcindonesia.com/news/20270102081736-4-799153/breaking-as-serang-iran-rudal-seliweran-di-timteng-uea-yordania>
-- **3** T3 01-02 07:20 cnbc_indonesia_news: Perang Iran Meledak Lagi! Trump "Kesetanan"-Krisis Baru di Depan Mata (global) <https://www.cnbcindonesia.com/news/20270102070533-4-799142/perang-iran-meledak-lagi-trump-kesetanan-krisis-baru-di-depan-mata>
+- **3** T3 01-02 15:30 bloomberg_technoz: AS Tangguhkan Pengawalan Tanker yang Lintasi Selat Hormuz (global) <https://www.bloombergtechnoz.com/detail-news/132154/as-tangguhkan-pengawalan-tanker-yang-lintasi-selat-hormuz>
+- **3** T3 01-02 15:30 cnbc_indonesia_news: Potret Perang Saudara di Tanah Arab, Warga Sipil Jadi Korban (global) <https://www.cnbcindonesia.com/news/20270102065041-7-799135/potret-perang-saudara-di-tanah-arab-warga-sipil-jadi-korban>
+- **3** T3 01-02 14:37 cnbc_indonesia_news: Iran Murka, AS - Israel Lakukan Penyerangan Jelang Pertemuan 6 Negara (global) <https://www.cnbcindonesia.com/news/20270102141456-4-799196/iran-murka-as--israel-lakukan-penyerangan-jelang-pertemuan-6-negara>
+- **3** T3 01-02 14:15 bloomberg_technoz: Analis Dunia: Saham Asia Diprediksi Tertekan (pasar) <https://www.bloombergtechnoz.com/detail-news/132150/analis-dunia-saham-asia-diprediksi-tertekan>
+- **3** T3 01-02 13:45 bloomberg_technoz: UEA Tutup Sebagian Wilayah Udara Usai Serangan AS ke Iran (global) <https://www.bloombergtechnoz.com/detail-news/132149/uea-tutup-sebagian-wilayah-udara-usai-serangan-as-ke-iran>
+- **3** T3 01-02 13:30 bloomberg_technoz: Iran Ancam Serang Terminal Minyak di Teluk Persia (global) <https://www.bloombergtechnoz.com/detail-news/132148/iran-ancam-serang-terminal-minyak-di-teluk-persia>
+- **3** T3 01-02 13:15 cnbc_indonesia_news: Iran Serang Balik Israel, Warga Tel Aviv Berlarian Cari Tempat Aman (global) <https://www.cnbcindonesia.com/news/20270102104708-7-799169/iran-serang-balik-israel-warga-tel-aviv-berlarian-cari-tempat-aman>
